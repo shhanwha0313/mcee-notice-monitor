@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-18T14:55:30+09:00",
+  "last_acknowledged_at": "2026-08-18T08:50:56+00:00",
   "seen": {
+    "mcee_notice:1884520": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1884520",
+      "sequence": "11824",
+      "title": "동복댐 증축 계획(안) 주민설명회 공고",
+      "department": "수자원개발과",
+      "author": "심우광",
+      "published_date": "2026-08-18",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1884520&boardMasterId=39",
+      "has_attachment": true
+    },
     "mcee_notice:1880370": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -1590,5 +1602,6 @@
       "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148967358",
       "has_attachment": false
     }
-  }
+  },
+  "last_acknowledged_check": "2026-08-18T08:50:56+00:00"
 }
