@@ -1,0 +1,11 @@
+{
+  "monitor": {
+    "pages": 1,
+    "items_per_page": 50,
+    "korea_pages": 2,
+    "request_timeout_seconds": 25,
+    "retries": 3,
+    "max_seen": 5000,
+    "ca_bundle": ""
+  }
+}

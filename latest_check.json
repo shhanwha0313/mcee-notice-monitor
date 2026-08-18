@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "scan",
+  "checked_at": "2026-08-18T14:55:41+09:00",
+  "source_id": "mcee_monitor",
+  "source_name": "기후에너지환경부 통합 모니터링",
+  "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
+  "notice_count": 0,
+  "notices": [],
+  "current_notice_count": 132,
+  "new_notice_count": 0,
+  "state_updated": false
+}
