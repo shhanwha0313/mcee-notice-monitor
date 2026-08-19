@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""기후에너지환경부 및 정책브리핑 자료 수집·신규 판정 프로그램.
+"""에너지·환경 관련 기관 공지 수집·신규 판정 프로그램.
 
 Python 표준 라이브러리만 사용한다. GitHub Actions에서 Telegram 발송기를
 연결할 수 있도록 수집(scan)과 확인 완료(acknowledge)를 분리한다.
@@ -31,7 +31,7 @@ DEFAULT_STATE_PATH = APP_DIR / "notice_state.json"
 DEFAULT_RESULT_PATH = APP_DIR / "latest_check.json"
 
 COLLECTION_ID = "mcee_monitor"
-COLLECTION_NAME = "기후에너지환경부 통합 모니터링"
+COLLECTION_NAME = "에너지·환경 기관 통합 모니터링"
 SOURCE_ID = "mcee_notice"
 SOURCE_NAME = "기후에너지환경부 공지·공고"
 SOURCE_HOME = "https://www.mcee.go.kr"
@@ -60,10 +60,32 @@ KOREA_SOURCES = (
         "detail_path": "/briefing/actuallyView.do",
     },
 )
+KPX_SOURCE_ID = "kpx_notice"
+KPX_SOURCE_NAME = "전력거래소 공지사항"
+KPX_HOME = "https://www.kpx.or.kr"
+KPX_LIST_URL = f"{KPX_HOME}/board.es?mid=a11201000000&bid=0042"
+
+KEPCO_SOURCE_ID = "kepco_notice"
+KEPCO_SOURCE_NAME = "한국전력 공지사항"
+KEPCO_HOME = "https://www.kepco.co.kr"
+KEPCO_LIST_URL = f"{KEPCO_HOME}/home/media/newsroom/notice/boardList.do"
+
+KEA_SOURCE_ID = "kea_notice"
+KEA_SOURCE_NAME = "한국에너지공단 공지사항"
+KEA_HOME = "https://www.energy.or.kr"
+KEA_LIST_URL = f"{KEA_HOME}/front/board/List2.do"
+
+ALL_SOURCE_IDS = (
+    SOURCE_ID,
+    *(source["source_id"] for source in KOREA_SOURCES),
+    KPX_SOURCE_ID,
+    KEPCO_SOURCE_ID,
+    KEA_SOURCE_ID,
+)
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) "
     "AppleWebKit/537.36 Chrome/151 Safari/537.36 "
-    "MCEE-GitHub-Notice-Checker/1.2"
+    "Energy-Agency-GitHub-Notice-Checker/1.3"
 )
 
 DEFAULT_CONFIG: dict[str, Any] = {
@@ -384,6 +406,302 @@ def parse_korea_notices(page_html: str, source: dict[str, str]) -> list[Notice]:
     return list(unique.values())
 
 
+class KpxNoticeParser(HTMLParser):
+    """전력거래소 공지사항 표를 읽는다."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.table_depth = 0
+        self.in_table = False
+        self.in_row = False
+        self.in_cell = False
+        self.cells: list[str] = []
+        self.cell_parts: list[str] = []
+        self.href = ""
+        self.has_attachment = False
+        self.notices: list[Notice] = []
+
+    def handle_starttag(
+        self, tag: str, attrs: list[tuple[str, str | None]]
+    ) -> None:
+        values = {key: (value or "") for key, value in attrs}
+        if tag == "table":
+            if self.in_table:
+                self.table_depth += 1
+            elif "tstyle_list" in values.get("class", "").split():
+                self.in_table = True
+                self.table_depth = 1
+            return
+        if not self.in_table:
+            return
+        if tag == "tr":
+            self.in_row = True
+            self.cells = []
+            self.href = ""
+            self.has_attachment = False
+        elif tag == "td" and self.in_row:
+            self.in_cell = True
+            self.cell_parts = []
+        elif tag == "a" and self.in_row:
+            href = html.unescape(values.get("href", ""))
+            if "list_no=" in href and "act=view" in href:
+                self.href = href
+        elif tag == "img" and self.in_row:
+            self.has_attachment = True
+
+    def handle_endtag(self, tag: str) -> None:
+        if not self.in_table:
+            return
+        if tag == "td" and self.in_cell:
+            self.cells.append(normalize_text(" ".join(self.cell_parts)))
+            self.cell_parts = []
+            self.in_cell = False
+        elif tag == "tr" and self.in_row:
+            self._finish_row()
+            self.in_row = False
+        elif tag == "table":
+            self.table_depth -= 1
+            if self.table_depth <= 0:
+                self.in_table = False
+                self.table_depth = 0
+
+    def handle_data(self, data: str) -> None:
+        if self.in_table and self.in_row and self.in_cell:
+            self.cell_parts.append(data)
+
+    def _finish_row(self) -> None:
+        ids = parse_qs(urlsplit(self.href).query).get("list_no", [])
+        if not ids or not ids[0].isdigit() or len(self.cells) < 4:
+            return
+        title = re.sub(r"^새글\s*", "", self.cells[1]).strip()
+        if not title:
+            return
+        self.notices.append(
+            Notice(
+                source_id=KPX_SOURCE_ID,
+                source_name=KPX_SOURCE_NAME,
+                notice_id=ids[0],
+                sequence=self.cells[0],
+                title=title,
+                department=self.cells[2],
+                author=self.cells[2],
+                published_date=self.cells[3].replace("/", "-"),
+                url=urljoin(KPX_HOME, self.href),
+                has_attachment=self.has_attachment,
+            )
+        )
+
+
+def parse_kpx_notices(page_html: str) -> list[Notice]:
+    parser = KpxNoticeParser()
+    parser.feed(page_html)
+    return parser.notices
+
+
+class KepcoNoticeParser(HTMLParser):
+    """한국전력 공지사항 카드 목록을 읽는다."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.card_depth = 0
+        self.badge_depth = 0
+        self.title_depth = 0
+        self.badge_parts: list[str] = []
+        self.badges: list[str] = []
+        self.title_parts: list[str] = []
+        self.notice_id = ""
+        self.has_attachment = False
+        self.notices: list[Notice] = []
+
+    def handle_starttag(
+        self, tag: str, attrs: list[tuple[str, str | None]]
+    ) -> None:
+        values = {key: (value or "") for key, value in attrs}
+        classes = values.get("class", "").split()
+        if tag == "div":
+            if self.card_depth:
+                self.card_depth += 1
+            elif "card" in classes and "board" in classes:
+                self.card_depth = 1
+                self.badges = []
+                self.title_parts = []
+                self.notice_id = ""
+                self.has_attachment = "has-file-item" in classes
+            return
+        if not self.card_depth:
+            return
+        if tag == "span" and "badge" in classes:
+            self.badge_depth = 1
+            self.badge_parts = []
+        elif self.badge_depth and tag == "span":
+            self.badge_depth += 1
+        elif tag == "a" and "title" in classes:
+            onclick = html.unescape(values.get("href", ""))
+            match = re.search(
+                r"fn_Detail\(\s*['\"]14['\"]\s*,\s*['\"](\d+)['\"]\s*\)",
+                onclick,
+            )
+            if match:
+                self.notice_id = match.group(1)
+                self.title_depth = 1
+        elif self.title_depth:
+            self.title_depth += 1
+
+    def handle_endtag(self, tag: str) -> None:
+        if not self.card_depth:
+            return
+        if self.title_depth:
+            self.title_depth -= 1
+        if self.badge_depth:
+            if tag == "span":
+                self.badge_depth -= 1
+                if self.badge_depth == 0:
+                    value = normalize_text(" ".join(self.badge_parts))
+                    if value:
+                        self.badges.append(value)
+                    self.badge_parts = []
+        if tag == "div":
+            self.card_depth -= 1
+            if self.card_depth == 0:
+                self._finish_card()
+
+    def handle_data(self, data: str) -> None:
+        if self.badge_depth:
+            self.badge_parts.append(data)
+        if self.title_depth:
+            self.title_parts.append(data)
+
+    def _finish_card(self) -> None:
+        title = normalize_text(" ".join(self.title_parts))
+        if not self.notice_id or not title or len(self.badges) < 3:
+            return
+        sequence = self.badges[0].removeprefix("No.")
+        category = self.badges[1]
+        published_date = self.badges[2].replace(".", "-")
+        self.notices.append(
+            Notice(
+                source_id=KEPCO_SOURCE_ID,
+                source_name=KEPCO_SOURCE_NAME,
+                notice_id=self.notice_id,
+                sequence=sequence,
+                title=title,
+                department=category,
+                author="한국전력공사",
+                published_date=published_date,
+                url=(
+                    f"{KEPCO_HOME}/home/media/newsroom/notice/boardView.do?"
+                    + urlencode({"boardMngNo": "14", "boardNo": self.notice_id})
+                ),
+                has_attachment=self.has_attachment,
+            )
+        )
+
+
+def parse_kepco_notices(page_html: str) -> list[Notice]:
+    parser = KepcoNoticeParser()
+    parser.feed(page_html)
+    return parser.notices
+
+
+class KeaNoticeParser(HTMLParser):
+    """한국에너지공단 공지사항 표를 읽는다."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.table_depth = 0
+        self.in_table = False
+        self.in_row = False
+        self.in_cell = False
+        self.cells: list[str] = []
+        self.cell_parts: list[str] = []
+        self.notice_id = ""
+        self.has_attachment = False
+        self.notices: list[Notice] = []
+
+    def handle_starttag(
+        self, tag: str, attrs: list[tuple[str, str | None]]
+    ) -> None:
+        values = {key: (value or "") for key, value in attrs}
+        if tag == "table":
+            if self.in_table:
+                self.table_depth += 1
+            else:
+                self.in_table = True
+                self.table_depth = 1
+            return
+        if not self.in_table:
+            return
+        if tag == "tr":
+            self.in_row = True
+            self.cells = []
+            self.notice_id = ""
+            self.has_attachment = False
+        elif tag == "td" and self.in_row:
+            self.in_cell = True
+            self.cell_parts = []
+        elif tag == "a" and self.in_row:
+            onclick = html.unescape(values.get("onclick", ""))
+            match = re.search(
+                r"fn_Detail\(\s*['\"]2['\"]\s*,\s*['\"](\d+)['\"]\s*\)",
+                onclick,
+            )
+            if match:
+                self.notice_id = match.group(1)
+        elif self.in_row and tag == "p":
+            if "tb_file" in values.get("class", "").split():
+                self.has_attachment = True
+
+    def handle_endtag(self, tag: str) -> None:
+        if not self.in_table:
+            return
+        if tag == "td" and self.in_cell:
+            self.cells.append(normalize_text(" ".join(self.cell_parts)))
+            self.cell_parts = []
+            self.in_cell = False
+        elif tag == "tr" and self.in_row:
+            self._finish_row()
+            self.in_row = False
+        elif tag == "table":
+            self.table_depth -= 1
+            if self.table_depth <= 0:
+                self.in_table = False
+                self.table_depth = 0
+
+    def handle_data(self, data: str) -> None:
+        if self.in_table and self.in_row and self.in_cell:
+            self.cell_parts.append(data)
+
+    def _finish_row(self) -> None:
+        if not self.notice_id or len(self.cells) < 4:
+            return
+        title = self.cells[1]
+        if not title:
+            return
+        self.notices.append(
+            Notice(
+                source_id=KEA_SOURCE_ID,
+                source_name=KEA_SOURCE_NAME,
+                notice_id=self.notice_id,
+                sequence=self.cells[0].replace(",", ""),
+                title=title,
+                department="",
+                author="한국에너지공단",
+                published_date=self.cells[3],
+                url=(
+                    f"{KEA_HOME}/front/board/View2.do?"
+                    + urlencode({"boardMngNo": "2", "boardNo": self.notice_id})
+                ),
+                has_attachment=self.has_attachment,
+            )
+        )
+
+
+def parse_kea_notices(page_html: str) -> list[Notice]:
+    parser = KeaNoticeParser()
+    parser.feed(page_html)
+    return parser.notices
+
+
 def make_ssl_context(ca_bundle: str = "") -> Any:
     import ssl
 
@@ -492,7 +810,9 @@ def fetch_mcee_notices(monitor_config: dict[str, Any]) -> list[Notice]:
     return notices
 
 
-def fetch_korea_notices(monitor_config: dict[str, Any]) -> list[Notice]:
+def fetch_korea_source_notices(
+    monitor_config: dict[str, Any], source: dict[str, str]
+) -> list[Notice]:
     pages = max(1, min(int(monitor_config.get("korea_pages", 2)), 10))
     timeout_seconds = max(
         5, int(monitor_config.get("request_timeout_seconds", 25))
@@ -500,49 +820,141 @@ def fetch_korea_notices(monitor_config: dict[str, Any]) -> list[Notice]:
     retries = max(1, min(int(monitor_config.get("retries", 3)), 5))
     ssl_context = make_ssl_context(str(monitor_config.get("ca_bundle", "")))
     collected: dict[str, Notice] = {}
-
-    for source in KOREA_SOURCES:
-        source_count = 0
-        for page_index in range(1, pages + 1):
-            form_data = {
-                "pageIndex": str(page_index),
-                "repCodeType": "정부부처",
-                "repCode": TARGET_MINISTRY_CODE,
-                "startDate": "",
-                "endDate": "",
-                "srchWord": "",
-                "period": "",
-                "cateId": "",
-            }
-            page_html = fetch_text(
-                urljoin(KOREA_HOME, source["list_path"]),
-                timeout_seconds=timeout_seconds,
-                retries=retries,
-                ssl_context=ssl_context,
-                form_data=form_data,
+    for page_index in range(1, pages + 1):
+        form_data = {
+            "pageIndex": str(page_index),
+            "repCodeType": "정부부처",
+            "repCode": TARGET_MINISTRY_CODE,
+            "startDate": "",
+            "endDate": "",
+            "srchWord": "",
+            "period": "",
+            "cateId": "",
+        }
+        page_html = fetch_text(
+            urljoin(KOREA_HOME, source["list_path"]),
+            timeout_seconds=timeout_seconds,
+            retries=retries,
+            ssl_context=ssl_context,
+            form_data=form_data,
+        )
+        parsed = parse_korea_notices(page_html, source)
+        if not parsed:
+            raise RuntimeError(
+                f"{source['source_name']} 목록을 해석하지 못했습니다. "
+                "홈페이지 구조 또는 부처 코드 변경 가능성이 있습니다."
             )
-            parsed = parse_korea_notices(page_html, source)
-            if not parsed:
-                raise RuntimeError(
-                    f"{source['source_name']} 목록을 해석하지 못했습니다. "
-                    "홈페이지 구조 또는 부처 코드 변경 가능성이 있습니다."
-                )
-            source_count += len(parsed)
-            for notice in parsed:
-                collected.setdefault(notice.state_key, notice)
-        if source_count == 0:
-            raise RuntimeError(f"{source['source_name']} 수집 결과가 0건입니다.")
+        for notice in parsed:
+            collected.setdefault(notice.state_key, notice)
+    if not collected:
+        raise RuntimeError(f"{source['source_name']} 수집 결과가 0건입니다.")
     return list(collected.values())
 
 
-def fetch_all_notices(monitor_config: dict[str, Any]) -> list[Notice]:
-    notices = fetch_mcee_notices(monitor_config) + fetch_korea_notices(
-        monitor_config
+def fetch_korea_notices(monitor_config: dict[str, Any]) -> list[Notice]:
+    notices: list[Notice] = []
+    for source in KOREA_SOURCES:
+        notices.extend(fetch_korea_source_notices(monitor_config, source))
+    return notices
+
+
+def fetch_institution_page(
+    monitor_config: dict[str, Any],
+    url: str,
+    parser: Any,
+    source_name: str,
+) -> list[Notice]:
+    timeout_seconds = max(
+        5, int(monitor_config.get("request_timeout_seconds", 25))
     )
-    unique = {notice.state_key: notice for notice in notices}
-    if not unique:
-        raise RuntimeError("수집된 자료가 0건입니다.")
-    return list(unique.values())
+    retries = max(1, min(int(monitor_config.get("retries", 3)), 5))
+    ssl_context = make_ssl_context(str(monitor_config.get("ca_bundle", "")))
+    page_html = fetch_text(
+        url,
+        timeout_seconds=timeout_seconds,
+        retries=retries,
+        ssl_context=ssl_context,
+    )
+    notices = parser(page_html)
+    if not notices:
+        raise RuntimeError(
+            f"{source_name} 목록을 해석하지 못했습니다. "
+            "홈페이지 구조 변경 가능성이 있습니다."
+        )
+    return notices
+
+
+def fetch_kpx_notices(monitor_config: dict[str, Any]) -> list[Notice]:
+    return fetch_institution_page(
+        monitor_config, KPX_LIST_URL, parse_kpx_notices, KPX_SOURCE_NAME
+    )
+
+
+def fetch_kepco_notices(monitor_config: dict[str, Any]) -> list[Notice]:
+    return fetch_institution_page(
+        monitor_config, KEPCO_LIST_URL, parse_kepco_notices, KEPCO_SOURCE_NAME
+    )
+
+
+def fetch_kea_notices(monitor_config: dict[str, Any]) -> list[Notice]:
+    return fetch_institution_page(
+        monitor_config, KEA_LIST_URL, parse_kea_notices, KEA_SOURCE_NAME
+    )
+
+
+def collect_notices(monitor_config: dict[str, Any]) -> dict[str, Any]:
+    """출처별로 수집한다. 한 출처의 실패가 다른 출처를 막지 않는다."""
+    collectors: list[tuple[str, str, Any]] = [
+        (SOURCE_ID, SOURCE_NAME, fetch_mcee_notices),
+        *[
+            (
+                source["source_id"],
+                source["source_name"],
+                lambda config, item=source: fetch_korea_source_notices(
+                    config, item
+                ),
+            )
+            for source in KOREA_SOURCES
+        ],
+        (KPX_SOURCE_ID, KPX_SOURCE_NAME, fetch_kpx_notices),
+        (KEPCO_SOURCE_ID, KEPCO_SOURCE_NAME, fetch_kepco_notices),
+        (KEA_SOURCE_ID, KEA_SOURCE_NAME, fetch_kea_notices),
+    ]
+    unique: dict[str, Notice] = {}
+    successful_source_ids: list[str] = []
+    errors: list[dict[str, str]] = []
+    for source_id, source_name, collector in collectors:
+        try:
+            source_notices = collector(monitor_config)
+            if not source_notices:
+                raise RuntimeError("수집 결과가 0건입니다.")
+            for notice in source_notices:
+                unique.setdefault(notice.state_key, notice)
+            successful_source_ids.append(source_id)
+            print(f"수집 성공: {source_name} {len(source_notices)}건")
+        except Exception as exc:
+            errors.append(
+                {
+                    "source_id": source_id,
+                    "source_name": source_name,
+                    "error": str(exc),
+                }
+            )
+            print(f"수집 실패(계속 진행): {source_name}: {exc}", file=sys.stderr)
+    if not successful_source_ids or not unique:
+        details = "; ".join(
+            f"{item['source_name']}: {item['error']}" for item in errors
+        )
+        raise RuntimeError(f"모든 출처 수집에 실패했습니다. {details}")
+    return {
+        "notices": list(unique.values()),
+        "successful_source_ids": successful_source_ids,
+        "errors": errors,
+    }
+
+
+def fetch_all_notices(monitor_config: dict[str, Any]) -> list[Notice]:
+    return collect_notices(monitor_config)["notices"]
 
 
 def atomic_write_json(path: Path, data: dict[str, Any]) -> None:
@@ -629,6 +1041,33 @@ def find_new_notices(
     return [notice for notice in notices if notice.state_key not in seen]
 
 
+def initialized_source_ids(state: dict[str, Any]) -> set[str]:
+    stored = state.get("initialized_source_ids")
+    if isinstance(stored, list):
+        return {str(value) for value in stored if str(value)}
+    derived: set[str] = set()
+    for key, value in state.get("seen", {}).items():
+        if isinstance(value, dict) and value.get("source_id"):
+            derived.add(str(value["source_id"]))
+        elif ":" in str(key):
+            derived.add(str(key).split(":", 1)[0])
+    return derived
+
+
+def add_notices_to_seen(
+    state: dict[str, Any], notices: list[Notice], max_seen: int
+) -> None:
+    merged: dict[str, Any] = {}
+    for notice in notices:
+        merged[notice.state_key] = asdict(notice)
+    for key, value in state["seen"].items():
+        if key not in merged:
+            merged[key] = value
+        if len(merged) >= max_seen:
+            break
+    state["seen"] = merged
+
+
 def print_notices(notices: list[Notice], limit: int) -> None:
     for notice in notices[:limit]:
         attachment = " [첨부]" if notice.has_attachment else ""
@@ -643,11 +1082,16 @@ def print_notices(notices: list[Notice], limit: int) -> None:
 
 def command_check(args: argparse.Namespace) -> int:
     config = load_config(args.config)
-    notices = fetch_all_notices(config["monitor"])
+    collection = collect_notices(config["monitor"])
+    notices = collection["notices"]
     print(f"수집 성공: {COLLECTION_NAME} {len(notices)}건")
+    if collection["errors"]:
+        print(f"일부 출처 실패: {len(collection['errors'])}개", file=sys.stderr)
     print_notices(notices, args.limit)
     if args.output:
-        atomic_write_json(args.output, make_result("check", notices))
+        result = make_result("check", notices)
+        result["source_errors"] = collection["errors"]
+        atomic_write_json(args.output, result)
         print(f"전체 수집 결과 저장: {args.output}")
     return 0
 
@@ -659,7 +1103,8 @@ def command_initialize(args: argparse.Namespace) -> int:
             "사용하세요."
         )
     config = load_config(args.config)
-    notices = fetch_all_notices(config["monitor"])
+    collection = collect_notices(config["monitor"])
+    notices = collection["notices"]
     initialized_at = now_iso()
     state = {
         "schema_version": 1,
@@ -668,11 +1113,15 @@ def command_initialize(args: argparse.Namespace) -> int:
         "source_url": SOURCE_PUBLIC_URL,
         "initialized_at": initialized_at,
         "last_acknowledged_at": initialized_at,
+        "initialized_source_ids": collection["successful_source_ids"],
+        "last_source_errors": collection["errors"],
         "seen": notice_map(notices),
     }
     atomic_write_json(args.state, state)
     result = make_result("initialize", [])
     result["baseline_count"] = len(notices)
+    result["initialized_source_ids"] = collection["successful_source_ids"]
+    result["source_errors"] = collection["errors"]
     atomic_write_json(args.output, result)
     print(f"기준선 생성 완료: 현재 공지 {len(notices)}건")
     print(f"상태 파일: {args.state}")
@@ -682,11 +1131,13 @@ def command_initialize(args: argparse.Namespace) -> int:
 def command_scan(args: argparse.Namespace) -> int:
     config = load_config(args.config)
     state = load_initialized_state(args.state)
-    notices = fetch_all_notices(config["monitor"])
+    collection = collect_notices(config["monitor"])
+    notices = collection["notices"]
     new_notices = find_new_notices(notices, state)
     result = make_result("scan", new_notices)
     result["current_notice_count"] = len(notices)
     result["new_notice_count"] = len(new_notices)
+    result["source_errors"] = collection["errors"]
     result["state_updated"] = False
     atomic_write_json(args.output, result)
 
@@ -747,7 +1198,7 @@ def add_common_paths(parser: argparse.ArgumentParser) -> None:
 
 def build_arg_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="기후에너지환경부 통합 자료 수집 및 신규 판정"
+        description="에너지·환경 기관 통합 자료 수집 및 신규 판정"
     )
     subparsers = parser.add_subparsers(dest="command", required=True)
 

@@ -47,6 +47,27 @@ KOREA_SAMPLE_HTML = """
 </ul></div></body></html>
 """
 
+KPX_SAMPLE_HTML = """
+<table class="tstyle_list"><tbody><tr>
+<td>522</td><td><a href="/board.es?mid=a11201000000&amp;bid=0042&amp;act=view&amp;list_no=77945&amp;nPage=1"><span class="sr_only">새글</span> VPP 설명회 안내</a></td>
+<td>시장정산팀</td><td>2026/08/18</td><td>154</td><td><img alt="pdf파일"></td>
+</tr></tbody></table>
+"""
+
+KEPCO_SAMPLE_HTML = """
+<div class="card board has-file-item col-4">
+  <div><span class="badge gray">No.1,908</span><span class="badge blue">공모</span><span class="badge gray">2026.08.19</span></div>
+  <a href="javascript:fn_Detail('14','2734');" class="title">KEPCO 글로벌 CSR 활동 수행기관 공모</a>
+</div>
+"""
+
+KEA_SAMPLE_HTML = """
+<table><tbody><tr class="cnt_txt">
+<td>1,082</td><td><a onclick="javascript:fn_Detail('2','24621');"><span>산업진단 지원사업 공고</span></a></td>
+<td><p class="tb_file"><span>첨부파일</span></p></td><td>2026-08-18</td><td>162</td>
+</tr></tbody></table>
+"""
+
 
 class NoticeCheckerTests(unittest.TestCase):
     def test_parse_notice_table(self) -> None:
@@ -76,6 +97,30 @@ class NoticeCheckerTests(unittest.TestCase):
         self.assertEqual("기후부 정책뉴스 제목", notices[0].title)
         self.assertEqual("2026-08-18", notices[0].published_date)
         self.assertEqual("기후에너지환경부", notices[0].department)
+
+    def test_parse_kpx_notice(self) -> None:
+        notices = checker.parse_kpx_notices(KPX_SAMPLE_HTML)
+        self.assertEqual(1, len(notices))
+        self.assertEqual("77945", notices[0].notice_id)
+        self.assertEqual("VPP 설명회 안내", notices[0].title)
+        self.assertEqual("2026-08-18", notices[0].published_date)
+        self.assertTrue(notices[0].has_attachment)
+
+    def test_parse_kepco_notice(self) -> None:
+        notices = checker.parse_kepco_notices(KEPCO_SAMPLE_HTML)
+        self.assertEqual(1, len(notices))
+        self.assertEqual("2734", notices[0].notice_id)
+        self.assertEqual("공모", notices[0].department)
+        self.assertIn("boardNo=2734", notices[0].url)
+        self.assertTrue(notices[0].has_attachment)
+
+    def test_parse_kea_notice(self) -> None:
+        notices = checker.parse_kea_notices(KEA_SAMPLE_HTML)
+        self.assertEqual(1, len(notices))
+        self.assertEqual("24621", notices[0].notice_id)
+        self.assertEqual("산업진단 지원사업 공고", notices[0].title)
+        self.assertIn("boardNo=24621", notices[0].url)
+        self.assertTrue(notices[0].has_attachment)
 
     def test_acknowledge_adds_only_scan_result(self) -> None:
         notices = checker.parse_mcee_notices(SAMPLE_HTML)

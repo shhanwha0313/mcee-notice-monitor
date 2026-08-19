@@ -47,7 +47,27 @@ def command_run(args: argparse.Namespace) -> int:
     config = checker.load_config(args.config)
     state = checker.load_initialized_state(args.state)
     token, chat_id = credentials_from_environment()
-    notices = checker.fetch_all_notices(config["monitor"])
+    collection = checker.collect_notices(config["monitor"])
+    notices = collection["notices"]
+    max_seen = max(100, int(config["monitor"].get("max_seen", 5000)))
+
+    initialized_ids = checker.initialized_source_ids(state)
+    successful_ids = set(collection["successful_source_ids"])
+    baseline_ids = successful_ids.difference(initialized_ids)
+    baseline_notices = [
+        notice for notice in notices if notice.source_id in baseline_ids
+    ]
+    if baseline_ids:
+        checker.add_notices_to_seen(state, baseline_notices, max_seen)
+        state["initialized_source_ids"] = sorted(initialized_ids | baseline_ids)
+        state["last_source_errors"] = collection["errors"]
+        checker.atomic_write_json(args.state, state)
+        print(
+            "신규 출처 기준선 자동 생성: "
+            + ", ".join(sorted(baseline_ids))
+            + f" ({len(baseline_notices)}건, Telegram 미전송)"
+        )
+
     new_notices = checker.find_new_notices(notices, state)
     new_notices.sort(
         key=lambda item: (
@@ -56,7 +76,6 @@ def command_run(args: argparse.Namespace) -> int:
             item.notice_id,
         )
     )
-    max_seen = max(100, int(config["monitor"].get("max_seen", 5000)))
     successes: list[checker.Notice] = []
     failures: list[dict[str, str]] = []
 
@@ -90,7 +109,10 @@ def command_run(args: argparse.Namespace) -> int:
             "failed_count": len(failures),
             "sent_state_keys": [notice.state_key for notice in successes],
             "failures": failures,
-            "state_updated": bool(successes),
+            "state_updated": bool(successes or baseline_ids),
+            "baseline_source_ids": sorted(baseline_ids),
+            "baseline_notice_count": len(baseline_notices),
+            "source_errors": collection["errors"],
         }
     )
     checker.atomic_write_json(args.output, result)
@@ -105,12 +127,18 @@ def command_run(args: argparse.Namespace) -> int:
     if failures:
         print("실패 자료는 상태에 기록하지 않아 다음 실행에서 재시도합니다.")
         return 2
+    if collection["errors"]:
+        print(
+            f"일부 출처 수집 실패: {len(collection['errors'])}개. "
+            "나머지 출처는 정상 처리했습니다.",
+            file=sys.stderr,
+        )
     return 0
 
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="기후에너지환경부 신규 자료 Telegram 전송"
+        description="에너지·환경 기관 신규 자료 Telegram 전송"
     )
     subparsers = parser.add_subparsers(dest="command", required=True)
     run = subparsers.add_parser("run", help="신규 자료 확인·전송·상태 갱신")

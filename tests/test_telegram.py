@@ -124,8 +124,12 @@ class TelegramTests(unittest.TestCase):
             with (
                 patch.object(
                     checker,
-                    "fetch_all_notices",
-                    return_value=[old, success, failure],
+                    "collect_notices",
+                    return_value={
+                        "notices": [old, success, failure],
+                        "successful_source_ids": [old.source_id],
+                        "errors": [],
+                    },
                 ),
                 patch.object(
                     monitor,
@@ -146,6 +150,73 @@ class TelegramTests(unittest.TestCase):
             result = checker.load_json(result_path)
             self.assertEqual(1, result["sent_count"])
             self.assertEqual(1, result["failed_count"])
+
+    def test_new_source_is_baselined_without_telegram(self) -> None:
+        old = sample_notice("1")
+        new_source = checker.Notice(
+            source_id=checker.KPX_SOURCE_ID,
+            source_name=checker.KPX_SOURCE_NAME,
+            notice_id="77945",
+            sequence="522",
+            title="기존 전력거래소 공지",
+            department="시장정산팀",
+            author="시장정산팀",
+            published_date="2026-08-18",
+            url="https://www.kpx.or.kr/example",
+            has_attachment=False,
+        )
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            config_path = root / "config.json"
+            state_path = root / "state.json"
+            result_path = root / "result.json"
+            checker.atomic_write_json(config_path, checker.DEFAULT_CONFIG)
+            checker.atomic_write_json(
+                state_path,
+                {
+                    "schema_version": 1,
+                    "source_id": checker.COLLECTION_ID,
+                    "source_name": checker.COLLECTION_NAME,
+                    "source_url": checker.SOURCE_PUBLIC_URL,
+                    "initialized_at": checker.now_iso(),
+                    "last_acknowledged_at": checker.now_iso(),
+                    "seen": {old.state_key: asdict(old)},
+                },
+            )
+            args = type(
+                "Args",
+                (),
+                {
+                    "config": config_path,
+                    "state": state_path,
+                    "output": result_path,
+                },
+            )()
+            with (
+                patch.object(
+                    checker,
+                    "collect_notices",
+                    return_value={
+                        "notices": [old, new_source],
+                        "successful_source_ids": [
+                            old.source_id,
+                            new_source.source_id,
+                        ],
+                        "errors": [],
+                    },
+                ),
+                patch.object(
+                    monitor,
+                    "credentials_from_environment",
+                    return_value=("123:token", "456"),
+                ),
+                patch.object(monitor, "send_message") as send,
+            ):
+                self.assertEqual(0, monitor.command_run(args))
+            send.assert_not_called()
+            state = checker.load_json(state_path)
+            self.assertIn(new_source.state_key, state["seen"])
+            self.assertIn(new_source.source_id, state["initialized_source_ids"])
 
 
 if __name__ == "__main__":
