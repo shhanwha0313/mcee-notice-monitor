@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-19T05:06:24+00:00",
+  "last_acknowledged_at": "2026-08-19T08:52:42+00:00",
   "seen": {
+    "kepco_notice:2735": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2735",
+      "sequence": "1,909",
+      "title": "산업용 지역 전기요금제 공청회",
+      "department": "안내",
+      "author": "한국전력공사",
+      "published_date": "2026-08-19",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2735",
+      "has_attachment": false
+    },
     "korea_fact_check:148970272": {
       "source_id": "korea_fact_check",
       "source_name": "정책브리핑 사실은 이렇습니다",
@@ -2047,7 +2059,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-19T05:06:24+00:00",
+  "last_acknowledged_check": "2026-08-19T08:52:42+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
