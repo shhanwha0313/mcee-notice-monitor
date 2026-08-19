@@ -4,8 +4,56 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-19T01:14:16+00:00",
+  "last_acknowledged_at": "2026-08-19T05:06:24+00:00",
   "seen": {
+    "korea_fact_check:148970272": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148970272",
+      "sequence": "",
+      "title": "(설명) 정부는 환경영향평가를 통해 호남권 반도체 산업단지가 장록습지에 미치는 영향을 심도있게 검토할 예정임",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-19",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148970272",
+      "has_attachment": false
+    },
+    "korea_press_release:156774823": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156774823",
+      "sequence": "",
+      "title": "2026년 대한민국 물산업 혁신 창업대전 공모",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-19",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156774823",
+      "has_attachment": false
+    },
+    "korea_press_release:156774822": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156774822",
+      "sequence": "",
+      "title": "사라진 '먹황새' 다시 우리 하늘로… 국립생태원, 몽골과 손잡고 복원 본격화",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-19",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156774822",
+      "has_attachment": false
+    },
+    "kepco_notice:2726": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2726",
+      "sequence": "1,904",
+      "title": "마포구 공덕1구역 주변 지중화 확정 지역 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-08-14",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2726",
+      "has_attachment": true
+    },
     "korea_fact_check:148970240": {
       "source_id": "korea_fact_check",
       "source_name": "정책브리핑 사실은 이렇습니다",
@@ -1999,7 +2047,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-19T01:14:16+00:00",
+  "last_acknowledged_check": "2026-08-19T05:06:24+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
