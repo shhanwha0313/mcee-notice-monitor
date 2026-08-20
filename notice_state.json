@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-20T04:20:04+00:00",
+  "last_acknowledged_at": "2026-08-20T05:13:10+00:00",
   "seen": {
+    "kea_notice:24623": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24623",
+      "sequence": "1084",
+      "title": "제12차 전력수급기본계획 공개 토론회(6차, 재생에너지 보급전망) 개최 안내",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-08-20",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24623",
+      "has_attachment": true
+    },
+    "kpx_notice:77953": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "77953",
+      "sequence": "523",
+      "title": "2026년도 공공기관 동반성장평가 관련 개인정보 제3자 제공사항 알림",
+      "department": "ESG홍보협력팀",
+      "author": "ESG홍보협력팀",
+      "published_date": "2026-08-20",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=77953&tag=&nPage=1",
+      "has_attachment": false
+    },
     "korea_press_release:156774925": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -2131,7 +2155,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-20T04:20:04+00:00",
+  "last_acknowledged_check": "2026-08-20T05:13:10+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
