@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-20T13:08:01+00:00",
+  "last_acknowledged_at": "2026-08-20T21:38:39+00:00",
   "seen": {
+    "korea_press_release:156775060": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156775060",
+      "sequence": "",
+      "title": "세계 최초로 '제브라피쉬 배아' 활용한 동물대체시험법 국제검증 돌입",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-21",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775060",
+      "has_attachment": false
+    },
+    "korea_press_release:156775059": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156775059",
+      "sequence": "",
+      "title": "제23회 에너지의 날, 불을 끄고 별을 켜다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-21",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775059",
+      "has_attachment": false
+    },
     "korea_policy_news:148970369": {
       "source_id": "korea_policy_news",
       "source_name": "정책브리핑 정책뉴스",
@@ -2215,7 +2239,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-20T13:08:01+00:00",
+  "last_acknowledged_check": "2026-08-20T21:38:39+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
