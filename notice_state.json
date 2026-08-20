@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-20T06:00:58+00:00",
+  "last_acknowledged_at": "2026-08-20T07:54:11+00:00",
   "seen": {
+    "korea_press_release:156774952": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156774952",
+      "sequence": "",
+      "title": "(참고) 북한 평산 우라늄공장 폐수 우려 관련, '26년 3분기 정기모니터링 결과 '이상 없음' 확인",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-20",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156774952",
+      "has_attachment": false
+    },
     "korea_press_release:156774932": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -2167,7 +2179,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-20T06:00:58+00:00",
+  "last_acknowledged_check": "2026-08-20T07:54:11+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
