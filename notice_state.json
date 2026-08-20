@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-20T07:54:11+00:00",
+  "last_acknowledged_at": "2026-08-20T13:08:01+00:00",
   "seen": {
+    "korea_policy_news:148970369": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148970369",
+      "sequence": "",
+      "title": "폐이차전지 재활용 기준 개선…원료물질 인정범위 확대 등",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-20",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148970369",
+      "has_attachment": false
+    },
+    "korea_fact_check:148970353": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148970353",
+      "sequence": "",
+      "title": "(설명) 계통소득 제도는 제도 도입 관련 연구용역이 진행 중인 사안으로, 구체적인 추진방안은 확정된 바 없음",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-20",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148970353",
+      "has_attachment": false
+    },
+    "korea_press_release:156775031": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156775031",
+      "sequence": "",
+      "title": "(참고) 재생에너지 대전환을 위한 기틀 마련 기후에너지환경법안 7개 국회 통과",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-20",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775031",
+      "has_attachment": false
+    },
     "korea_press_release:156774952": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -2179,7 +2215,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-20T07:54:11+00:00",
+  "last_acknowledged_check": "2026-08-20T13:08:01+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
