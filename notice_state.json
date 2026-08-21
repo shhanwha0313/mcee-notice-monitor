@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-21T03:13:54+00:00",
+  "last_acknowledged_at": "2026-08-21T07:55:02+00:00",
   "seen": {
+    "korea_policy_news:148970438": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148970438",
+      "sequence": "",
+      "title": "기후에너지환경법안 7개 국회 통과…재생에너지 대전환 속도",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-21",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148970438",
+      "has_attachment": false
+    },
+    "mcee_notice:1885220": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1885220",
+      "sequence": "11827",
+      "title": "2026 재생에너지의 날 기념 AI 숏폼 공모전",
+      "department": "재생에너지 정책과",
+      "author": "김철홍",
+      "published_date": "2026-08-21",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1885220&boardMasterId=39",
+      "has_attachment": true
+    },
     "mcee_notice:1885100": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -2263,7 +2287,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-21T03:13:54+00:00",
+  "last_acknowledged_check": "2026-08-21T07:55:02+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
