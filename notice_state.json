@@ -4,8 +4,56 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-23T22:34:28+00:00",
+  "last_acknowledged_at": "2026-08-24T01:57:54+00:00",
   "seen": {
+    "kea_notice:24625": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24625",
+      "sequence": "1085",
+      "title": "2026 재생에너지의 날 기념 AI 숏폼 공모전 안내",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-08-24",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24625",
+      "has_attachment": true
+    },
+    "mcee_notice:1885470": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1885470",
+      "sequence": "11831",
+      "title": "2026 환경교육사 양성기관 지정 계획 공고",
+      "department": "기후에너지 환경교육팀",
+      "author": "박명숙",
+      "published_date": "2026-08-24",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1885470&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1885370": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1885370",
+      "sequence": "11830",
+      "title": "「자연발생석면 정밀지질도 작성(XIII) 」 입찰 공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-08-24",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1885370&boardMasterId=39",
+      "has_attachment": true
+    },
+    "korea_fact_check:148970496": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148970496",
+      "sequence": "",
+      "title": "(설명) 친환경차 개별소비세 감면을 재정(예산) 지원방식으로 전환하여 국내 친환경차 생태계 육성을 적극 지원하겠습니다.",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-21",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148970496",
+      "has_attachment": false
+    },
     "kepco_notice:2717": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -2371,7 +2419,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-23T22:34:28+00:00",
+  "last_acknowledged_check": "2026-08-24T01:57:54+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
