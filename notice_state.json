@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-25T03:09:10+00:00",
+  "last_acknowledged_at": "2026-08-25T04:21:02+00:00",
   "seen": {
+    "korea_press_release:156775391": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156775391",
+      "sequence": "",
+      "title": "기후부, 세계적인 반도체 기업들과재생에너지 조달 해법 논의",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-25",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775391",
+      "has_attachment": false
+    },
+    "korea_press_release:156775390": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156775390",
+      "sequence": "",
+      "title": "불법시설물 걷어낸 팔공산 계곡… 멸종위기 야생생물 담비·참매 돌아왔다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-25",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775390",
+      "has_attachment": false
+    },
     "korea_press_release:156775349": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -2551,7 +2575,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-25T03:09:10+00:00",
+  "last_acknowledged_check": "2026-08-25T04:21:02+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
