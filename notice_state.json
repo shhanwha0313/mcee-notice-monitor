@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-25T04:21:02+00:00",
+  "last_acknowledged_at": "2026-08-25T07:05:38+00:00",
   "seen": {
+    "mcee_notice:1885860": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1885860",
+      "sequence": "11834",
+      "title": "삼척 평산풍력 발전사업 등 6개 발전사업 허가취소 처분 공고",
+      "department": "사무국",
+      "author": "변재택",
+      "published_date": "2026-08-25",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1885860&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156775391": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -2575,7 +2587,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-25T04:21:02+00:00",
+  "last_acknowledged_check": "2026-08-25T07:05:38+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
