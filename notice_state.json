@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-24T21:39:48+00:00",
+  "last_acknowledged_at": "2026-08-25T03:09:10+00:00",
   "seen": {
+    "korea_press_release:156775349": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156775349",
+      "sequence": "",
+      "title": "세계 최초 환경·해양위성 계보, 더 정밀해진 천리안위성 6호가 잇는다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-25",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775349",
+      "has_attachment": false
+    },
+    "mcee_notice:1885740": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1885740",
+      "sequence": "11833",
+      "title": "신기술인증(제545호) 기술검증(제239호) 유효기간 연장 평가결과",
+      "department": "환경정책 기술담당관",
+      "author": "홍승환",
+      "published_date": "2026-08-25",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1885740&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1885730": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1885730",
+      "sequence": "11832",
+      "title": "2026년 녹색금융 우수기업 시상 공모 안내",
+      "department": "녹색전환정책과",
+      "author": "박준영",
+      "published_date": "2026-08-25",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1885730&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156775337": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -2515,7 +2551,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-24T21:39:48+00:00",
+  "last_acknowledged_check": "2026-08-25T03:09:10+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
