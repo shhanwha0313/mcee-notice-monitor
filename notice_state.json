@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-25T07:05:38+00:00",
+  "last_acknowledged_at": "2026-08-25T09:00:56+00:00",
   "seen": {
+    "kpx_notice:77979": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "77979",
+      "sequence": "524",
+      "title": "[발전사업자 대상 계통해석 모델 제출 사전안내 공지문]",
+      "department": "재생e성능팀",
+      "author": "재생e성능팀",
+      "published_date": "2026-08-25",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=77979&tag=&nPage=1",
+      "has_attachment": true
+    },
     "mcee_notice:1885860": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -2587,7 +2599,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-25T07:05:38+00:00",
+  "last_acknowledged_check": "2026-08-25T09:00:56+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
