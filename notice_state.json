@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-26T08:58:06+00:00",
+  "last_acknowledged_at": "2026-08-26T10:49:56+00:00",
   "seen": {
+    "korea_policy_news:148970678": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148970678",
+      "sequence": "",
+      "title": "산업용 전기요금, 11개 지역별 차등 반영…남부 최대 10% 저렴",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-26",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148970678",
+      "has_attachment": false
+    },
     "kea_notice:24629": {
       "source_id": "kea_notice",
       "source_name": "한국에너지공단 공지사항",
@@ -2671,7 +2683,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-26T08:58:06+00:00",
+  "last_acknowledged_check": "2026-08-26T10:49:56+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
