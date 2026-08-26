@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-25T09:00:56+00:00",
+  "last_acknowledged_at": "2026-08-26T01:54:45+00:00",
   "seen": {
+    "korea_press_release:156775509": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156775509",
+      "sequence": "",
+      "title": "반도체 산단 공업용수, 기업투자 일정에 맞춰 적기에 공급",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-26",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775509",
+      "has_attachment": false
+    },
+    "mcee_notice:1886050": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1886050",
+      "sequence": "11836",
+      "title": "2027년 할당관세 적용 신청품목(안) 의견수렴 공고",
+      "department": "수소경제기획과",
+      "author": "임희택",
+      "published_date": "2026-08-26",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1886050&boardMasterId=39",
+      "has_attachment": true
+    },
     "kpx_notice:77979": {
       "source_id": "kpx_notice",
       "source_name": "전력거래소 공지사항",
@@ -2599,7 +2623,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-25T09:00:56+00:00",
+  "last_acknowledged_check": "2026-08-26T01:54:45+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
