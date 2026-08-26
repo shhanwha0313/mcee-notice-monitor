@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-26T01:54:45+00:00",
+  "last_acknowledged_at": "2026-08-26T05:09:06+00:00",
   "seen": {
+    "kepco_notice:2739": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2739",
+      "sequence": "1,906",
+      "title": "기장 철마초등학교 통학로 지중화 확정지역 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-08-26",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2739",
+      "has_attachment": true
+    },
+    "korea_press_release:156775556": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156775556",
+      "sequence": "",
+      "title": "지역 균형발전과 산업경쟁력 강화를 위한 산업용 지역 전기요금제 설계안 공개",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-26",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775556",
+      "has_attachment": false
+    },
     "korea_press_release:156775509": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -2623,7 +2647,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-26T01:54:45+00:00",
+  "last_acknowledged_check": "2026-08-26T05:09:06+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
