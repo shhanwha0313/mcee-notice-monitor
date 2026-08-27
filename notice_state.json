@@ -4,8 +4,56 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-26T10:49:56+00:00",
+  "last_acknowledged_at": "2026-08-27T03:33:59+00:00",
   "seen": {
+    "korea_press_release:156775699": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156775699",
+      "sequence": "",
+      "title": "기후부, 신규댐 7곳 추진 여부 확정… 필요한 곳은 짓고, 대안이 효과적인 곳은 바꾼다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-27",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775699",
+      "has_attachment": false
+    },
+    "korea_press_release:156775685": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156775685",
+      "sequence": "",
+      "title": "(참고) 에너지산업 미래 인재 양성을 위한 수도전기공고 발전방안 논의",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-27",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775685",
+      "has_attachment": false
+    },
+    "korea_press_release:156775629": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156775629",
+      "sequence": "",
+      "title": "한-베트남 정상외교 성과 후속으로 양국 에너지 협력 구체화",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-27",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775629",
+      "has_attachment": false
+    },
+    "kepco_notice:2736": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2736",
+      "sequence": "1,905",
+      "title": "345kV 화성-신시흥 기설송전선로 권원확보사업 보상계획 열람공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-08-20",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2736",
+      "has_attachment": true
+    },
     "korea_policy_news:148970678": {
       "source_id": "korea_policy_news",
       "source_name": "정책브리핑 정책뉴스",
@@ -2683,7 +2731,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-26T10:49:56+00:00",
+  "last_acknowledged_check": "2026-08-27T03:33:59+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
