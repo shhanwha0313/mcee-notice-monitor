@@ -4,8 +4,80 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-27T03:33:59+00:00",
+  "last_acknowledged_at": "2026-08-27T14:37:42+00:00",
   "seen": {
+    "kepco_notice:2740": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2740",
+      "sequence": "1,907",
+      "title": "용인시장 주변 지중화 확정 지역 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-08-27",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2740",
+      "has_attachment": true
+    },
+    "korea_policy_news:148970733": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148970733",
+      "sequence": "",
+      "title": "신규댐 7곳 추진여부 확정…5곳 짓고 2곳은 대안 추진",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-27",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148970733",
+      "has_attachment": false
+    },
+    "korea_press_release:156775756": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156775756",
+      "sequence": "",
+      "title": "인공지능 데이터센터 전력망 안정적으로 연결한다… 연구회 본격 가동",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-27",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775756",
+      "has_attachment": false
+    },
+    "korea_press_release:156775736": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156775736",
+      "sequence": "",
+      "title": "폐가전 속 희토류, 국내 산업 원료로 되살린다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-27",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775736",
+      "has_attachment": false
+    },
+    "korea_press_release:156775724": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156775724",
+      "sequence": "",
+      "title": "재생에너지 사고팔 기업, 이제 한곳에서 만난다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-27",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775724",
+      "has_attachment": false
+    },
+    "mcee_notice:1886730": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1886730",
+      "sequence": "11837",
+      "title": "동복댐 증축 계획(안) 주민설명회 변경 공고",
+      "department": "수자원개발과",
+      "author": "심우광",
+      "published_date": "2026-08-27",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1886730&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156775699": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -2731,7 +2803,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-27T03:33:59+00:00",
+  "last_acknowledged_check": "2026-08-27T14:37:42+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
