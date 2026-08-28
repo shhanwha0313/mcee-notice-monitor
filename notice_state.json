@@ -4,8 +4,56 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-27T14:37:42+00:00",
+  "last_acknowledged_at": "2026-08-28T11:17:20+00:00",
   "seen": {
+    "korea_fact_check:148970835": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148970835",
+      "sequence": "",
+      "title": "(설명) 7개 댐 추진 방안은 일상화된 기후 위기에도 대응할 수 있도록 다양한 대안에 대한 검토 결과를 제시한 것임",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-28",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148970835",
+      "has_attachment": false
+    },
+    "korea_press_release:156775920": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156775920",
+      "sequence": "",
+      "title": "(참고) 용인 반도체 산단, 지역사회 합리적 소통을 기반으로 추진… 장관 현장점검·간담회 개최",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-28",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775920",
+      "has_attachment": false
+    },
+    "korea_press_release:156775840": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156775840",
+      "sequence": "",
+      "title": "기후부 장관, 시화·화옹지구 대규모 재생에너지 보급을 위한 현장 방문",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-28",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775840",
+      "has_attachment": false
+    },
+    "mcee_notice:1886890": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1886890",
+      "sequence": "11838",
+      "title": "환경오염피해 구제급여 선지급 시범사업 신규 신청(접수) 종료 및 구제급여 지급 기준 공고",
+      "department": "환경피해구제과",
+      "author": "신훈철",
+      "published_date": "2026-08-28",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1886890&boardMasterId=39",
+      "has_attachment": true
+    },
     "kepco_notice:2740": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -2803,7 +2851,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-27T14:37:42+00:00",
+  "last_acknowledged_check": "2026-08-28T11:17:20+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
