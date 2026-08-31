@@ -4,8 +4,80 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-31T06:09:16+00:00",
+  "last_acknowledged_at": "2026-08-31T13:38:08+00:00",
   "seen": {
+    "mcee_notice:1887190": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1887190",
+      "sequence": "공지",
+      "title": "산업계 녹색화학 실천 우수사례 공모전 공고",
+      "department": "화학물질정책과",
+      "author": "이근옥",
+      "published_date": "2026-09-01",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1887190&boardMasterId=39",
+      "has_attachment": true
+    },
+    "kepco_notice:2741": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2741",
+      "sequence": "1,908",
+      "title": "'26년도 4차 사외공모 기초연구 수행기관 모집",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-08-31",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2741",
+      "has_attachment": false
+    },
+    "korea_press_release:156776228": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156776228",
+      "sequence": "",
+      "title": "가습기살균제 배상체계 전환 앞두고 피해자 의견 듣는다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-31",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156776228",
+      "has_attachment": false
+    },
+    "korea_press_release:156776168": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156776168",
+      "sequence": "",
+      "title": "유해물질의 원천적 사용저감 사례 찾는다… 산업계 녹색화학 공모전 개최",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-31",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156776168",
+      "has_attachment": false
+    },
+    "korea_press_release:156776167": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156776167",
+      "sequence": "",
+      "title": "층간소음, 대화형 자동상담(챗봇)으로 편리하게",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-31",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156776167",
+      "has_attachment": false
+    },
+    "korea_press_release:156776088": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156776088",
+      "sequence": "",
+      "title": "한-미, 에너지 안보 협력 강화",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-08-31",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156776088",
+      "has_attachment": false
+    },
     "kea_notice:24631": {
       "source_id": "kea_notice",
       "source_name": "한국에너지공단 공지사항",
@@ -2923,7 +2995,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-31T06:09:16+00:00",
+  "last_acknowledged_check": "2026-08-31T13:38:08+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
