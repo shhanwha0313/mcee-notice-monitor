@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-08-31T00:30:50+00:00",
+  "last_acknowledged_at": "2026-08-31T06:09:16+00:00",
   "seen": {
+    "kea_notice:24631": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24631",
+      "sequence": "1091",
+      "title": "2026년 제로에너지건축 전문인력 양성교육 교육생 모집 안내",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-08-31",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24631",
+      "has_attachment": true
+    },
+    "kea_notice:24630": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24630",
+      "sequence": "1090",
+      "title": "2026년 KEA 협력중소기업 우수 장기재직인력 포상 공고",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-08-31",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24630",
+      "has_attachment": true
+    },
     "korea_press_release:156776041": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -2899,7 +2923,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-08-31T00:30:50+00:00",
+  "last_acknowledged_check": "2026-08-31T06:09:16+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
