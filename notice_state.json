@@ -4,8 +4,68 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-01T04:59:21+00:00",
+  "last_acknowledged_at": "2026-09-01T10:00:37+00:00",
   "seen": {
+    "kea_notice:24632": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24632",
+      "sequence": "1092",
+      "title": "2026년 에너지 산업발전 및 효율향상 유공 포상 후보자 공개검증",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-09-01",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24632",
+      "has_attachment": true
+    },
+    "korea_policy_news:148970994": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148970994",
+      "sequence": "",
+      "title": "내년 전기차 보조금 역대 최대…첨단산업 전력·용수 공급엔 1.9조",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-01",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148970994",
+      "has_attachment": false
+    },
+    "mcee_notice:1887610": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1887610",
+      "sequence": "11843",
+      "title": "「2026년 하반기 사육곰 보호·관리 지원사업」 지원 대상 모집 공고",
+      "department": "생물다양성과",
+      "author": "노동인",
+      "published_date": "2026-09-01",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1887610&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1887280": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1887280",
+      "sequence": "11841",
+      "title": "「식용수분야 사고대응 기술지원 사업」 입찰 재공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-09-01",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1887280&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1887270": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1887270",
+      "sequence": "11840",
+      "title": "「제11차 생태관광지역 운영평가 및 컨설팅」 입찰 공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-09-01",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1887270&boardMasterId=39",
+      "has_attachment": true
+    },
     "mcee_notice:1887290": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -3007,7 +3067,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-01T04:59:21+00:00",
+  "last_acknowledged_check": "2026-09-01T10:00:37+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
