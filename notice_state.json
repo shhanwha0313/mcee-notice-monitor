@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-02T01:22:03+00:00",
+  "last_acknowledged_at": "2026-09-02T06:28:51+00:00",
   "seen": {
+    "kepco_notice:2742": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2742",
+      "sequence": "1,910",
+      "title": "2026년도 제7차 주력연구과제 공동 연구기관 공모",
+      "department": "공모",
+      "author": "한국전력공사",
+      "published_date": "2026-09-02",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2742",
+      "has_attachment": true
+    },
+    "kea_notice:24633": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24633",
+      "sequence": "1093",
+      "title": "「2026년 에너지분야 온실가스 국제감축사업」 모집(2차) 변경 공고",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-09-02",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24633",
+      "has_attachment": true
+    },
+    "kpx_notice:78042": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78042",
+      "sequence": "525",
+      "title": "2026년 공감과 혁신 특강(빛가람페스티벌 연계 행사) 개최 알림",
+      "department": "ESG홍보협력팀",
+      "author": "ESG홍보협력팀",
+      "published_date": "2026-09-02",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78042&tag=&nPage=1",
+      "has_attachment": true
+    },
     "mcee_notice:1887850": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -3115,7 +3151,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-02T01:22:03+00:00",
+  "last_acknowledged_check": "2026-09-02T06:28:51+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
