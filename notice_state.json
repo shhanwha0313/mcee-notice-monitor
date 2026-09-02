@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-01T23:32:40+00:00",
+  "last_acknowledged_at": "2026-09-02T01:22:03+00:00",
   "seen": {
+    "mcee_notice:1887850": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1887850",
+      "sequence": "11845",
+      "title": "2026년 9월 배출권 유상할당 입찰계획 공고",
+      "department": "기후경제과",
+      "author": "박종호",
+      "published_date": "2026-09-02",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1887850&boardMasterId=39",
+      "has_attachment": true
+    },
     "mcee_notice:1886710": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -3103,7 +3115,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-01T23:32:40+00:00",
+  "last_acknowledged_check": "2026-09-02T01:22:03+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
