@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-03T09:46:21+00:00",
+  "last_acknowledged_at": "2026-09-03T14:28:42+00:00",
   "seen": {
+    "korea_policy_news:148971176": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148971176",
+      "sequence": "",
+      "title": "전기차 충전요금, 가을철 주말 낮시간 '최대 32%' 할인",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-03",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148971176",
+      "has_attachment": false
+    },
+    "mcee_notice:1888490": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1888490",
+      "sequence": "11847",
+      "title": "「기후위기 시대 조류 독소 관리를 위한 사회적 대응방안 마련」 입찰 재공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-09-03",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1888490&boardMasterId=39",
+      "has_attachment": true
+    },
     "kea_notice:24634": {
       "source_id": "kea_notice",
       "source_name": "한국에너지공단 공지사항",
@@ -3199,7 +3223,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-03T09:46:21+00:00",
+  "last_acknowledged_check": "2026-09-03T14:28:42+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
