@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-04T06:31:33+00:00",
+  "last_acknowledged_at": "2026-09-06T17:20:37+00:00",
   "seen": {
+    "korea_press_release:156780368": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156780368",
+      "sequence": "",
+      "title": "세계 석학 모여 초미세먼지, 오존 등 통합적 대기질 관리방안 찾는다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-06",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156780368",
+      "has_attachment": false
+    },
+    "korea_press_release:156780367": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156780367",
+      "sequence": "",
+      "title": "제7회 푸른 하늘의 날 \"우리 모두의 행동으로 만드는 맑고 푸른 하늘\"",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-06",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156780367",
+      "has_attachment": false
+    },
     "korea_press_release:156780268": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -3439,7 +3463,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-04T06:31:33+00:00",
+  "last_acknowledged_check": "2026-09-06T17:20:37+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
