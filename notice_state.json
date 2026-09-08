@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-08T11:43:05+00:00",
+  "last_acknowledged_at": "2026-09-08T19:34:51+00:00",
   "seen": {
+    "mcee_notice:1889530": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1889530",
+      "sequence": "11855",
+      "title": "(기후에너지환경부 고시 제2026-232호) 신재생에너지 공급의무화제도 및 연료 혼합의무화제도 관리운영지침",
+      "department": "재생에너지 정책과",
+      "author": "원중필",
+      "published_date": "2026-09-09",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1889530&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1889120": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1889120",
+      "sequence": "11850",
+      "title": "'26년 제4차 전력산업정책개발 신규지원 대상과제 재공고",
+      "department": "전력산업정책과",
+      "author": "이정아",
+      "published_date": "2026-09-09",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1889120&boardMasterId=39",
+      "has_attachment": true
+    },
     "kepco_notice:2746": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -3643,7 +3667,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-08T11:43:05+00:00",
+  "last_acknowledged_check": "2026-09-08T19:34:51+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
