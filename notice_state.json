@@ -4,8 +4,104 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-08T01:08:57+00:00",
+  "last_acknowledged_at": "2026-09-08T11:43:05+00:00",
   "seen": {
+    "kepco_notice:2746": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2746",
+      "sequence": "1,910",
+      "title": "2026. 8월 구역전기사업자 부하시간대별 역송단가(SMP)",
+      "department": "단가",
+      "author": "한국전력공사",
+      "published_date": "2026-09-08",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2746",
+      "has_attachment": false
+    },
+    "korea_press_release:156780705": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156780705",
+      "sequence": "",
+      "title": "기후부-천주교서울대교구, 탈탄소 녹색 대전환 및 기후행동 확산에 맞손",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-08",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156780705",
+      "has_attachment": false
+    },
+    "korea_press_release:156780642": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156780642",
+      "sequence": "",
+      "title": "물·에너지·인공지능으로 여는 물관리의 미래… 대한민국 국제물주간 2026 개막",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-08",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156780642",
+      "has_attachment": false
+    },
+    "korea_press_release:156780641": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156780641",
+      "sequence": "",
+      "title": "우리 마을에서 만든 전기, 이웃과 나눠요… 제주 '에너지제로 마을' 조성 본격 착수",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-08",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156780641",
+      "has_attachment": false
+    },
+    "korea_press_release:156780620": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156780620",
+      "sequence": "",
+      "title": "전기안전, 국민 생명·재산 지키는 기본 안전망… 제29회 대한민국 전기안전대상 개최",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-08",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156780620",
+      "has_attachment": false
+    },
+    "kpx_notice:78086": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78086",
+      "sequence": "527",
+      "title": "2026 기후산업국제박람회(WCE) 개최 알림",
+      "department": "ESG홍보협력팀",
+      "author": "ESG홍보협력팀",
+      "published_date": "2026-09-08",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78086&tag=&nPage=1",
+      "has_attachment": true
+    },
+    "mcee_notice:1889410": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1889410",
+      "sequence": "11853",
+      "title": "「2026년 녹색산업 수주지원단 운영 사업」 입찰 공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-09-08",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1889410&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1889380": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1889380",
+      "sequence": "11852",
+      "title": "소프트웨어사업 영향평가 결과서 공개('27-'28년 환경공간정보시스템 통합유지관리)",
+      "department": "정보화담당관",
+      "author": "신윤경",
+      "published_date": "2026-09-08",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1889380&boardMasterId=39",
+      "has_attachment": true
+    },
     "kepco_notice:2745": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -3547,7 +3643,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-08T01:08:57+00:00",
+  "last_acknowledged_check": "2026-09-08T11:43:05+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
