@@ -4,8 +4,128 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-09T10:10:15+00:00",
+  "last_acknowledged_at": "2026-09-09T14:32:22+00:00",
   "seen": {
+    "korea_policy_news:148971590": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148971590",
+      "sequence": "",
+      "title": "기후부, '1000만 기후시민 프로젝트' 가동…10일 통합누리집 개통",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-09",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148971590",
+      "has_attachment": false
+    },
+    "korea_press_release:156780872": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156780872",
+      "sequence": "",
+      "title": "버려진 경찰제복에 새 삶을 선물하다··· 경찰제복 순환이용 시범사업 추진",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-09",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156780872",
+      "has_attachment": false
+    },
+    "korea_press_release:156780842": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156780842",
+      "sequence": "",
+      "title": "재생에너지 확대 등 지역 탄소중립 우수사례 확산시킨다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-09",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156780842",
+      "has_attachment": false
+    },
+    "korea_press_release:156780841": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156780841",
+      "sequence": "",
+      "title": "에이펙(APEC) 에너지장관회의, 에너지 안보 공조와 인공지능 시대 에너지 혁신 논의",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-09",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156780841",
+      "has_attachment": false
+    },
+    "korea_press_release:156780840": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156780840",
+      "sequence": "",
+      "title": "지구를 지키는 기후시민이 되어주세요… 10가지 기후행동 실천 확산",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-09",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156780840",
+      "has_attachment": false
+    },
+    "korea_press_release:156780829": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156780829",
+      "sequence": "",
+      "title": "(참고) 제12차 전기본 수립을 위한 2040년 석탄발전 조기폐지 방안 정책토론회(7차) 개최",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-09",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156780829",
+      "has_attachment": false
+    },
+    "mcee_notice:1889580": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1889580",
+      "sequence": "11857",
+      "title": "「사업장 대기오염물질 시료채취 및 분석 용역 」 입찰 공고 (긴급)",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-09-09",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1889580&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1889500": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1889500",
+      "sequence": "11855",
+      "title": "「하수도분야 침수위험지도 작성에 관한 지침 마련」 입찰 공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-09-09",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1889500&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1889630": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1889630",
+      "sequence": "11859",
+      "title": "2026년 산업기술R&D 연구기획사업 신규지원대상 연구개발과제 공고 (정정)",
+      "department": "기후에너지 기술과",
+      "author": "박민우",
+      "published_date": "2026-09-07",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1889630&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1889610": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1889610",
+      "sequence": "11858",
+      "title": "2026년 산업기술R&D 연구기획사업 신규지원대상 연구개발과제 공고",
+      "department": "기후에너지 기술과",
+      "author": "박민우",
+      "published_date": "2026-09-03",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1889610&boardMasterId=39",
+      "has_attachment": true
+    },
     "kepco_notice:2747": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -3751,7 +3871,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-09T10:10:15+00:00",
+  "last_acknowledged_check": "2026-09-09T14:32:22+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
