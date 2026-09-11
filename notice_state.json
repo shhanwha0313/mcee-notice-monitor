@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-11T04:32:49+00:00",
+  "last_acknowledged_at": "2026-09-11T09:11:24+00:00",
   "seen": {
+    "kepco_notice:2751": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2751",
+      "sequence": "1,913",
+      "title": "「갑하산 산불예방 현충원로 지중화공사」 지중화 확정지역 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-09-11",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2751",
+      "has_attachment": true
+    },
+    "kepco_notice:2750": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2750",
+      "sequence": "1,912",
+      "title": "「선화동 힐스테이트 선화 더 와이즈 지중화공사」 지중화 확정지역 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-09-11",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2750",
+      "has_attachment": true
+    },
+    "kepco_notice:2749": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2749",
+      "sequence": "1,911",
+      "title": "「전주솔내고 통학로 지중화공사」 사업취소 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-09-10",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2749",
+      "has_attachment": true
+    },
     "kea_notice:24636": {
       "source_id": "kea_notice",
       "source_name": "한국에너지공단 공지사항",
@@ -4039,7 +4075,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-11T04:32:49+00:00",
+  "last_acknowledged_check": "2026-09-11T09:11:24+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
