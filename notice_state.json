@@ -4,8 +4,128 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-14T16:56:31+00:00",
+  "last_acknowledged_at": "2026-09-15T04:48:03+00:00",
   "seen": {
+    "kepco_notice:2755": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2755",
+      "sequence": "1,914",
+      "title": "청주시 서원구 모충동 지중화 확정지역 공고(청년문화스트리트 조성 및 서원대학교 주변)",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-09-15",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2755",
+      "has_attachment": true
+    },
+    "korea_fact_check:148971891": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148971891",
+      "sequence": "",
+      "title": "(설명) 환경오염피해 구제체계의 지속가능성 제고를 위한 제도개선 추진 업로드",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-15",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148971891",
+      "has_attachment": false
+    },
+    "korea_press_release:156781699": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156781699",
+      "sequence": "",
+      "title": "송전망 건설, 주민 피해는 최소화… 주민 지원은 확대하고 주민 소통은 늘린다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-15",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156781699",
+      "has_attachment": false
+    },
+    "korea_press_release:156781689": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156781689",
+      "sequence": "",
+      "title": "정부-기업, 취약계층 어린이 실내환경 개선에 힘 모아",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-15",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156781689",
+      "has_attachment": false
+    },
+    "korea_press_release:156781688": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156781688",
+      "sequence": "",
+      "title": "재생에너지 보급 제도 15년만에 전면 개편 경쟁입찰 기반 장기고정가격 계약시장 일원화",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-15",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156781688",
+      "has_attachment": false
+    },
+    "korea_press_release:156781687": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156781687",
+      "sequence": "",
+      "title": "미래폐자원 내 핵심광물 확보, 기획형 규제특례로 지원한다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-15",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156781687",
+      "has_attachment": false
+    },
+    "kpx_notice:78124": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78124",
+      "sequence": "536",
+      "title": "2026년 가을철 전력계통 안정화 대책기간 운영 안내",
+      "department": "수급계획팀",
+      "author": "수급계획팀",
+      "published_date": "2026-09-15",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78124&tag=&nPage=1",
+      "has_attachment": false
+    },
+    "mcee_notice:1890910": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1890910",
+      "sequence": "11864",
+      "title": "에너지기술개발과제 환수금/제재부가금 체납사실 및 재산압류 공시송달 공고",
+      "department": "기후에너지 기술과",
+      "author": "박민우",
+      "published_date": "2026-09-15",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1890910&boardMasterId=39",
+      "has_attachment": true
+    },
+    "korea_fact_check:148971879": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148971879",
+      "sequence": "",
+      "title": "(설명) AI 분산전력망 사업, 실집행률 제고와 성과관리에 만전을 기할 예정",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-14",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148971879",
+      "has_attachment": false
+    },
+    "kepco_notice:2748": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2748",
+      "sequence": "1,907",
+      "title": "154kV 고림분기 송전선로 건설사업 보상협의공고(게시공고)",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-09-10",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2748",
+      "has_attachment": true
+    },
     "kepco_notice:2753": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -4255,7 +4375,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-14T16:56:31+00:00",
+  "last_acknowledged_check": "2026-09-15T04:48:03+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
