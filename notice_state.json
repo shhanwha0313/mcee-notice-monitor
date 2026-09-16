@@ -4,8 +4,68 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-15T10:00:55+00:00",
+  "last_acknowledged_at": "2026-09-16T00:46:31+00:00",
   "seen": {
+    "korea_fact_check:148971959": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148971959",
+      "sequence": "",
+      "title": "(설명) 동복댐 증축으로 하루 30만톤 추가 용수공급은 충분하며, 비상도수로 등 가뭄 대책도 마련",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-16",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148971959",
+      "has_attachment": false
+    },
+    "mcee_notice:1891070": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1891070",
+      "sequence": "11866",
+      "title": "순환경제 기획형 규제샌드박스 사업자 모집 공고",
+      "department": "자원순환정책과",
+      "author": "임하솜",
+      "published_date": "2026-09-16",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1891070&boardMasterId=39",
+      "has_attachment": true
+    },
+    "kepco_notice:2757": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2757",
+      "sequence": "1,916",
+      "title": "「논산 반월초등학교 통학로 지중화공사」 지중화 확정지역 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-09-15",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2757",
+      "has_attachment": true
+    },
+    "kepco_notice:2756": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2756",
+      "sequence": "1,915",
+      "title": "「논산대교~오거리 지중화공사」 지중화 확정지역 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-09-15",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2756",
+      "has_attachment": true
+    },
+    "korea_press_release:156781816": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156781816",
+      "sequence": "",
+      "title": "기후·에너지·환경 국제 협력, 중앙아시아로 지평 넓힌다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-15",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156781816",
+      "has_attachment": false
+    },
     "kea_notice:24638": {
       "source_id": "kea_notice",
       "source_name": "한국에너지공단 공지사항",
@@ -4423,7 +4483,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-15T10:00:55+00:00",
+  "last_acknowledged_check": "2026-09-16T00:46:31+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
