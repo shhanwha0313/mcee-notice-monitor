@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-17T10:24:12+00:00",
+  "last_acknowledged_at": "2026-09-17T19:14:35+00:00",
   "seen": {
+    "mcee_notice:1891390": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1891390",
+      "sequence": "11868",
+      "title": "(기후에너지환경부 고시 제2026-233호) 신재생에너지 공급의무화제도 및 연료 혼합의무화제도 관리운영지침",
+      "department": "재생에너지 정책과",
+      "author": "원중필",
+      "published_date": "2026-09-18",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1891390&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_policy_news:148972096": {
       "source_id": "korea_policy_news",
       "source_name": "정책브리핑 정책뉴스",
@@ -4723,7 +4735,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-17T10:24:12+00:00",
+  "last_acknowledged_check": "2026-09-17T19:14:35+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
