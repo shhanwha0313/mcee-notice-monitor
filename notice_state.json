@@ -4,8 +4,56 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-17T05:19:01+00:00",
+  "last_acknowledged_at": "2026-09-17T10:24:12+00:00",
   "seen": {
+    "korea_policy_news:148972096": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148972096",
+      "sequence": "",
+      "title": "한-IEA, 아시아 에너지 안보·기후위기 대응 본격화…'RISE ASIA' 추진",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-17",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148972096",
+      "has_attachment": false
+    },
+    "korea_press_release:156782228": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156782228",
+      "sequence": "",
+      "title": "국민성장펀드에 더 많은 전문가들이 참여하여의사결정의 객관성과 투명성을 강화합니다.",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-17",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782228",
+      "has_attachment": false
+    },
+    "korea_press_release:156782218": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156782218",
+      "sequence": "",
+      "title": "재생에너지 100GW 달성, 범부처가 나선다… 보급 혁신 전담조직(TF) 출범",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-17",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782218",
+      "has_attachment": false
+    },
+    "korea_press_release:156782187": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156782187",
+      "sequence": "",
+      "title": "기후부-국제에너지기구(IEA), 아시아 기후위기·에너지 안보 동시 해결 나선다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-17",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782187",
+      "has_attachment": false
+    },
     "korea_press_release:156782163": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -4675,7 +4723,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-17T05:19:01+00:00",
+  "last_acknowledged_check": "2026-09-17T10:24:12+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
