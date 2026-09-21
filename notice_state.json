@@ -4,8 +4,104 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-21T01:41:25+00:00",
+  "last_acknowledged_at": "2026-09-21T07:10:25+00:00",
   "seen": {
+    "kepco_notice:2760": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2760",
+      "sequence": "1,912",
+      "title": "「도마변동9구역 지장이설공사」 지중화 확정지역 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-09-21",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2760",
+      "has_attachment": true
+    },
+    "korea_press_release:156782706": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156782706",
+      "sequence": "",
+      "title": "기후부-국토부, '모두의 그린카드' 출시를 위한 업무협약 체결",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-21",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782706",
+      "has_attachment": false
+    },
+    "korea_press_release:156782661": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156782661",
+      "sequence": "",
+      "title": "산업계의 물 재이용 확대를 위해 정부와 기업이 함께 뛴다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-21",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782661",
+      "has_attachment": false
+    },
+    "korea_press_release:156782660": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156782660",
+      "sequence": "",
+      "title": "대중교통 타고 기후행동, 친환경운전으로 함께하는 귀성길 만든다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-21",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782660",
+      "has_attachment": false
+    },
+    "korea_press_release:156782638": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156782638",
+      "sequence": "",
+      "title": "김성환 기후부 장관, 차세대 태양전지 기술개발 현장점검",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-21",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782638",
+      "has_attachment": false
+    },
+    "korea_press_release:156782604": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156782604",
+      "sequence": "",
+      "title": "종이팩, 쓰레기가 아닌 '자원의 맥' 잇는다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-21",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782604",
+      "has_attachment": false
+    },
+    "kpx_notice:78153": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78153",
+      "sequence": "539",
+      "title": "K-뉴딜 아카데미 참여자 모집",
+      "department": "KPX교육원",
+      "author": "KPX교육원",
+      "published_date": "2026-09-21",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78153&tag=&nPage=1",
+      "has_attachment": true
+    },
+    "mcee_notice:1892350": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1892350",
+      "sequence": "11872",
+      "title": "신기술인증(제654호) 평가결과",
+      "department": "환경정책 기술담당관",
+      "author": "홍승환",
+      "published_date": "2026-09-21",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1892350&boardMasterId=39",
+      "has_attachment": true
+    },
     "kpx_notice:78152": {
       "source_id": "kpx_notice",
       "source_name": "전력거래소 공지사항",
@@ -4831,7 +4927,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-21T01:41:25+00:00",
+  "last_acknowledged_check": "2026-09-21T07:10:25+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
