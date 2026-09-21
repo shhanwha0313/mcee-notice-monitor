@@ -4,8 +4,80 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-21T07:10:25+00:00",
+  "last_acknowledged_at": "2026-09-21T14:31:55+00:00",
   "seen": {
+    "mcee_notice:1893010": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1893010",
+      "sequence": "11874",
+      "title": "「2026년 환경영향평가제도 고객만족도 조사」 입찰 공고",
+      "department": "운영지원과",
+      "author": "윤신영",
+      "published_date": "2026-09-22",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1893010&boardMasterId=39",
+      "has_attachment": true
+    },
+    "kepco_notice:2762": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2762",
+      "sequence": "1,913",
+      "title": "전기자동차 충전전력 추석연휴 할인 안내",
+      "department": "안내",
+      "author": "한국전력공사",
+      "published_date": "2026-09-21",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2762",
+      "has_attachment": false
+    },
+    "kea_notice:24640": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24640",
+      "sequence": "1100",
+      "title": "2026년 AI 활용 ESS 구축지원 사업 2차 공고",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-09-21",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24640",
+      "has_attachment": true
+    },
+    "kea_notice:24639": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24639",
+      "sequence": "1099",
+      "title": "한국에너지공단 「2026년 커뮤니티 에너지 국제 컨퍼런스」 참여 안내",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-09-21",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24639",
+      "has_attachment": true
+    },
+    "korea_policy_news:148972359": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148972359",
+      "sequence": "",
+      "title": "추석 연휴 전기차 공공충전기 요금 '50% 할인'",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-21",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148972359",
+      "has_attachment": false
+    },
+    "mcee_notice:1892990": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1892990",
+      "sequence": "11873",
+      "title": "2026년 AI 활용 ESS 구축지원 사업 2차 공고",
+      "department": "분산에너지과",
+      "author": "김다향",
+      "published_date": "2026-09-21",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1892990&boardMasterId=39",
+      "has_attachment": true
+    },
     "kepco_notice:2760": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -4927,7 +4999,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-21T07:10:25+00:00",
+  "last_acknowledged_check": "2026-09-21T14:31:55+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
