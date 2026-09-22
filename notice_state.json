@@ -4,8 +4,104 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-22T01:49:49+00:00",
+  "last_acknowledged_at": "2026-09-22T07:40:05+00:00",
   "seen": {
+    "korea_fact_check:148972387": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148972387",
+      "sequence": "",
+      "title": "(설명) 반도체 용수공급 시에도 섬진강 하류의 수량 감소는 발생하지 않음",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-22",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148972387",
+      "has_attachment": false
+    },
+    "korea_press_release:156782937": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156782937",
+      "sequence": "",
+      "title": "에너지저장장치(ESS) 중앙계약시장 개설, 1,180MW 입찰 공고",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-22",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782937",
+      "has_attachment": false
+    },
+    "korea_press_release:156782918": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156782918",
+      "sequence": "",
+      "title": "폐자동차 구동모터 속 희토류, 순환이용 체계 구축 착수",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-22",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782918",
+      "has_attachment": false
+    },
+    "korea_press_release:156782917": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156782917",
+      "sequence": "",
+      "title": "이호현 기후부 제2차관, 추석 연휴 경부하기 전력 수급 사전 점검 나선다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-22",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782917",
+      "has_attachment": false
+    },
+    "korea_press_release:156782882": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156782882",
+      "sequence": "",
+      "title": "국립생태원, 멸종위기 Ⅱ급 큰바늘꽃 이식 개체 현지 적응 성공 확인",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-22",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782882",
+      "has_attachment": false
+    },
+    "korea_press_release:156782881": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156782881",
+      "sequence": "",
+      "title": "국립생태원에서 세계 최대의 도마뱀 '코모도왕도마뱀'을 만나다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-22",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782881",
+      "has_attachment": false
+    },
+    "korea_press_release:156782880": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156782880",
+      "sequence": "",
+      "title": "국립공원공단, 추석 연휴 맞아 산양, 수달 등 야생동물 활동영상 공개",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-22",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782880",
+      "has_attachment": false
+    },
+    "korea_press_release:156782868": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156782868",
+      "sequence": "",
+      "title": "가습기살균제 피해구제, 국가·사업자 공동책임 배상체계로 전환",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-22",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782868",
+      "has_attachment": false
+    },
     "korea_fact_check:148972378": {
       "source_id": "korea_fact_check",
       "source_name": "정책브리핑 사실은 이렇습니다",
@@ -5083,7 +5179,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-22T01:49:49+00:00",
+  "last_acknowledged_check": "2026-09-22T07:40:05+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
