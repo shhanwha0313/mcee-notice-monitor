@@ -4,8 +4,68 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-21T23:14:42+00:00",
+  "last_acknowledged_at": "2026-09-22T01:49:49+00:00",
   "seen": {
+    "korea_fact_check:148972378": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148972378",
+      "sequence": "",
+      "title": "(설명) 기업의 반도체 팹 준공시기에 맞춰 용수·전력 적기 공급할 예정",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-22",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148972378",
+      "has_attachment": false
+    },
+    "korea_press_release:156782855": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156782855",
+      "sequence": "",
+      "title": "미래 전력수급에서 원전의 역할, 국민과 함께 논의한다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-22",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782855",
+      "has_attachment": false
+    },
+    "mcee_notice:1893070": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1893070",
+      "sequence": "11875",
+      "title": "광양(Ⅳ)공업용수도사업 전략환경영향평가(초안) 주민 등의 의견수렴 결과 및 반영 여부 공개",
+      "department": "수도기획과",
+      "author": "이철재",
+      "published_date": "2026-09-22",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1893070&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1891560": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1891560",
+      "sequence": "공지",
+      "title": "제1차 순환경제기본계획(2027~2036) 전략환경영향평가(기후변화영향평가 포함) 항목 등의 결정내용 공개",
+      "department": "자원순환정책과",
+      "author": "김무성",
+      "published_date": "2026-09-22",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1891560&boardMasterId=39",
+      "has_attachment": true
+    },
+    "korea_press_release:156782809": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156782809",
+      "sequence": "",
+      "title": "2025년도 국가 온실가스 잠정배출량 6억 8,571만톤",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-20",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782809",
+      "has_attachment": false
+    },
     "korea_press_release:156782791": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -5023,7 +5083,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-21T23:14:42+00:00",
+  "last_acknowledged_check": "2026-09-22T01:49:49+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
