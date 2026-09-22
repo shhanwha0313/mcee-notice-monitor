@@ -4,8 +4,56 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-22T07:40:05+00:00",
+  "last_acknowledged_at": "2026-09-22T13:22:32+00:00",
   "seen": {
+    "korea_policy_news:148972447": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148972447",
+      "sequence": "",
+      "title": "'가습기살균제 피해 구제' 국가·사업자 공동책임 배상으로 전환",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-22",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148972447",
+      "has_attachment": false
+    },
+    "kpx_notice:78165": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78165",
+      "sequence": "541",
+      "title": "2026년 ESS 중앙계약시장(제주) 경쟁입찰 공고",
+      "department": "선도시장팀",
+      "author": "선도시장팀",
+      "published_date": "2026-09-22",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78165&tag=&nPage=1",
+      "has_attachment": true
+    },
+    "kpx_notice:78164": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78164",
+      "sequence": "540",
+      "title": "2026년 ESS 중앙계약시장(육지) 경쟁입찰 공고",
+      "department": "선도시장팀",
+      "author": "선도시장팀",
+      "published_date": "2026-09-22",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78164&tag=&nPage=1",
+      "has_attachment": true
+    },
+    "mcee_notice:1894050": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1894050",
+      "sequence": "11876",
+      "title": "2026년 재생에너지의 날 업무유공 장관표창 계획",
+      "department": "재생에너지 정책과",
+      "author": "고진희",
+      "published_date": "2026-09-22",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1894050&boardMasterId=39",
+      "has_attachment": false
+    },
     "korea_fact_check:148972387": {
       "source_id": "korea_fact_check",
       "source_name": "정책브리핑 사실은 이렇습니다",
@@ -5179,7 +5227,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-22T07:40:05+00:00",
+  "last_acknowledged_check": "2026-09-22T13:22:32+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
