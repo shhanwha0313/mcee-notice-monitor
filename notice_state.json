@@ -4,8 +4,68 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-23T04:39:07+00:00",
+  "last_acknowledged_at": "2026-09-23T09:55:13+00:00",
   "seen": {
+    "kepco_notice:2765": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2765",
+      "sequence": "1,915",
+      "title": "'26년도 5차 사외공모 기초연구 수행기관 모집",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-09-23",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2765",
+      "has_attachment": false
+    },
+    "korea_policy_news:148972528": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148972528",
+      "sequence": "",
+      "title": "폐전기·하이브리드차 모터 희토류 재활용…연 최대 15톤 회수",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-23",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148972528",
+      "has_attachment": false
+    },
+    "korea_policy_news:148972516": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148972516",
+      "sequence": "",
+      "title": "생활화학제품 2213개 안전성 조사…해외직구 21% '부적합'",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-23",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148972516",
+      "has_attachment": false
+    },
+    "korea_fact_check:148972557": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148972557",
+      "sequence": "",
+      "title": "(설명) 전력시장·계통 의무를 이행한 발전기는 발전원 구분 없이 정당하게 보상",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-23",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148972557",
+      "has_attachment": false
+    },
+    "korea_fact_check:148972550": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148972550",
+      "sequence": "",
+      "title": "(설명) 햇빛소득마을의 전국 확산을 위해 범정부가 총력 지원해 나가고 있습니다.",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-23",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148972550",
+      "has_attachment": false
+    },
     "kepco_notice:2764": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -5335,7 +5395,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-23T04:39:07+00:00",
+  "last_acknowledged_check": "2026-09-23T09:55:13+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
