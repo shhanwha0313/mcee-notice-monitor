@@ -4,8 +4,116 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-22T13:22:32+00:00",
+  "last_acknowledged_at": "2026-09-23T04:39:07+00:00",
   "seen": {
+    "kepco_notice:2764": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2764",
+      "sequence": "1,914",
+      "title": "『345kV 신해남-신장성 송전선로 건설사업』 주민설명회 생략 및 공청회 개최 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-09-23",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2764",
+      "has_attachment": true
+    },
+    "kepco_notice:2763": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2763",
+      "sequence": "1,913",
+      "title": "『345kV 신해남-신강진 송전선로 건설사업』 주민설명회 생략 및 공청회 개최 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-09-23",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2763",
+      "has_attachment": true
+    },
+    "kea_notice:24641": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24641",
+      "sequence": "1101",
+      "title": "(한국관광공사 × 한국에너지공단) 2026년 여름맞이 <에너지채움 여행> 이벤트 당첨자 발표",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-09-23",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24641",
+      "has_attachment": false
+    },
+    "korea_press_release:156783057": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156783057",
+      "sequence": "",
+      "title": "포항지진 아픔 위에 '지진안전 거점' 세운다… 기후부·기상청·경북도·포항시 업무협약 체결",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-23",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156783057",
+      "has_attachment": false
+    },
+    "korea_press_release:156783025": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156783025",
+      "sequence": "",
+      "title": "생활화학제품 2,213개 안전성 조사… 해외직구 향·도색·접착 제품에 부적합 집중",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-23",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156783025",
+      "has_attachment": false
+    },
+    "kpx_notice:78169": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78169",
+      "sequence": "545",
+      "title": "'26년 ESS 중앙계약시장 사업자 설명회 개최",
+      "department": "선도시장팀",
+      "author": "선도시장팀",
+      "published_date": "2026-09-23",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78169&tag=&nPage=1",
+      "has_attachment": true
+    },
+    "kpx_notice:78168": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78168",
+      "sequence": "544",
+      "title": "라오스(비엔티안) 전력기자재 사절단 참가 공고(연장)",
+      "department": "ESG홍보협력팀",
+      "author": "ESG홍보협력팀",
+      "published_date": "2026-09-23",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78168&tag=&nPage=1",
+      "has_attachment": true
+    },
+    "kpx_notice:78167": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78167",
+      "sequence": "543",
+      "title": "2026년 한국전력거래소 창업·벤처기업 지원사업 참여기업 모집 공고(연장)",
+      "department": "ESG홍보협력팀",
+      "author": "ESG홍보협력팀",
+      "published_date": "2026-09-23",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78167&tag=&nPage=1",
+      "has_attachment": true
+    },
+    "kpx_notice:78166": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78166",
+      "sequence": "542",
+      "title": "2026년도 협력사 및 중소기업 ESG 지원사업 모집 공고(연장)",
+      "department": "ESG홍보협력팀",
+      "author": "ESG홍보협력팀",
+      "published_date": "2026-09-23",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78166&tag=&nPage=1",
+      "has_attachment": true
+    },
     "korea_policy_news:148972447": {
       "source_id": "korea_policy_news",
       "source_name": "정책브리핑 정책뉴스",
@@ -5227,7 +5335,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-22T13:22:32+00:00",
+  "last_acknowledged_check": "2026-09-23T04:39:07+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
