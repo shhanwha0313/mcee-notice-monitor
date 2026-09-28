@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-27T15:38:23+00:00",
+  "last_acknowledged_at": "2026-09-28T01:36:02+00:00",
   "seen": {
+    "mcee_notice:1894520": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1894520",
+      "sequence": "11878",
+      "title": "「2026년 유전자원 및 관련 정보 국제적 논의동향 연구」 입찰 공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-09-28",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1894520&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1894230": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1894230",
+      "sequence": "11877",
+      "title": "2026년도 환경분야 특성화대학원 모집 통합공고",
+      "department": "환경정책 기술담당관",
+      "author": "홍민강",
+      "published_date": "2026-09-28",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1894230&boardMasterId=39",
+      "has_attachment": true
+    },
+    "kepco_notice:2761": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2761",
+      "sequence": "1,912",
+      "title": "2026 ELECCON 사이버공격 방어훈련 개최",
+      "department": "알림",
+      "author": "한국전력공사",
+      "published_date": "2026-09-21",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2761",
+      "has_attachment": true
+    },
     "korea_press_release:156783197": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -5419,7 +5455,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-27T15:38:23+00:00",
+  "last_acknowledged_check": "2026-09-28T01:36:02+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
