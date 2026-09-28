@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-28T07:37:17+00:00",
+  "last_acknowledged_at": "2026-09-28T15:58:37+00:00",
   "seen": {
+    "mcee_notice:1894540": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1894540",
+      "sequence": "11880",
+      "title": "2026년도 3차 「전력정보화 및 정책지원사업 (재생에너지 분야)」 신규지원 대상과제 공고",
+      "department": "재생에너지 정책과",
+      "author": "고진희",
+      "published_date": "2026-09-29",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1894540&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1894500": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1894500",
+      "sequence": "11878",
+      "title": "2026년도 제3차 혁신제품 지정기간 연장(2차 연장) 공고",
+      "department": "환경정책 기술담당관",
+      "author": "권예진",
+      "published_date": "2026-09-29",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1894500&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1894750": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1894750",
+      "sequence": "11881",
+      "title": "「환경범죄 단속 및 환경범죄 등의 단속 및 가중처벌에 관한 법률」 위반사항 공표",
+      "department": "환경조사담당관",
+      "author": "강동균",
+      "published_date": "2026-09-28",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1894750&boardMasterId=39",
+      "has_attachment": true
+    },
     "kea_notice:24642": {
       "source_id": "kea_notice",
       "source_name": "한국에너지공단 공지사항",
@@ -5491,7 +5527,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-28T07:37:17+00:00",
+  "last_acknowledged_check": "2026-09-28T15:58:37+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
