@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-28T01:36:02+00:00",
+  "last_acknowledged_at": "2026-09-28T07:37:17+00:00",
   "seen": {
+    "kea_notice:24642": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24642",
+      "sequence": "1102",
+      "title": "2026년도 제4차 재생에너지산업 해외진출지원사업 지원계획 공고",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-09-28",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24642",
+      "has_attachment": true
+    },
+    "korea_press_release:156783329": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156783329",
+      "sequence": "",
+      "title": "투명성이 이끄는 기후행동 주제로 기후위기 대응 전담 연구기관 역할 논의",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-28",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156783329",
+      "has_attachment": false
+    },
+    "korea_press_release:156783323": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156783323",
+      "sequence": "",
+      "title": "하수열로 지역난방, 하수처리장 에너지 자립 기반 다진다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-28",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156783323",
+      "has_attachment": false
+    },
     "mcee_notice:1894520": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -5455,7 +5491,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-28T01:36:02+00:00",
+  "last_acknowledged_check": "2026-09-28T07:37:17+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
