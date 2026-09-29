@@ -4,8 +4,92 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-29T08:27:44+00:00",
+  "last_acknowledged_at": "2026-09-29T15:04:08+00:00",
   "seen": {
+    "korea_policy_news:148972753": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148972753",
+      "sequence": "",
+      "title": "2030년 재생에너지 100GW 이상 수용…전력망 체계 전면 혁신",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-29",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148972753",
+      "has_attachment": false
+    },
+    "korea_fact_check:148972749": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148972749",
+      "sequence": "",
+      "title": "(설명) 수소차·수소충전소 예산은 실제 수요와 집행 실적에 맞춰 지속 지원중임",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-29",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148972749",
+      "has_attachment": false
+    },
+    "korea_fact_check:148972745": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148972745",
+      "sequence": "",
+      "title": "(설명) 증고와 증축은 동일한 댐 확장 방식으로 반도체 산단 용수공급에 차질이 없도록 할 계획임",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-29",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148972745",
+      "has_attachment": false
+    },
+    "korea_press_release:156783472": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156783472",
+      "sequence": "",
+      "title": "2030년 재생에너지 100GW 이상 수용하도록 전력망 체계 혁신한다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-29",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156783472",
+      "has_attachment": false
+    },
+    "korea_press_release:156783457": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156783457",
+      "sequence": "",
+      "title": "녹색산업의 새 주역, 우수환경산업체 9개사 선정",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-29",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156783457",
+      "has_attachment": false
+    },
+    "korea_press_release:156783456": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156783456",
+      "sequence": "",
+      "title": "상괭이 탐사부터 숲속 명상까지… 국립공원 '명품 탐방해설 22선' 공개",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-09-29",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156783456",
+      "has_attachment": false
+    },
+    "mcee_notice:1895150": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1895150",
+      "sequence": "11882",
+      "title": "(기후에너지환경부고시 제2026-245호) 정부승인차액계약 운영기준",
+      "department": "전력시장과",
+      "author": "박희범",
+      "published_date": "2026-09-29",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1895150&boardMasterId=39",
+      "has_attachment": true
+    },
     "kpx_notice:78195": {
       "source_id": "kpx_notice",
       "source_name": "전력거래소 공지사항",
@@ -5551,7 +5635,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-29T08:27:44+00:00",
+  "last_acknowledged_check": "2026-09-29T15:04:08+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
