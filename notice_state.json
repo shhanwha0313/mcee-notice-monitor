@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-28T15:58:37+00:00",
+  "last_acknowledged_at": "2026-09-29T01:51:58+00:00",
   "seen": {
+    "kea_notice:24643": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24643",
+      "sequence": "1103",
+      "title": "2026년도 3차「전력정보화 및 정책지원사업 (재생에너지 분야)」 신규지원 대상과제 공고",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-09-28",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24643",
+      "has_attachment": true
+    },
     "mcee_notice:1894540": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -5527,7 +5539,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-28T15:58:37+00:00",
+  "last_acknowledged_check": "2026-09-29T01:51:58+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
