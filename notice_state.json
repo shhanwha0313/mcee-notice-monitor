@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-09-30T05:26:15+00:00",
+  "last_acknowledged_at": "2026-09-30T16:59:41+00:00",
   "seen": {
+    "mcee_notice:1895530": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1895530",
+      "sequence": "11885",
+      "title": "2026년 에너지특화기업 지정 신청 공고",
+      "department": "기후에너지 신산업과",
+      "author": "양준석",
+      "published_date": "2026-10-01",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1895530&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156783737": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -5779,7 +5791,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-09-30T05:26:15+00:00",
+  "last_acknowledged_check": "2026-09-30T16:59:41+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
