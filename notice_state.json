@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-01T20:19:45+00:00",
+  "last_acknowledged_at": "2026-10-02T06:08:29+00:00",
   "seen": {
+    "korea_press_release:156784167": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156784167",
+      "sequence": "",
+      "title": "민관이 함께 기후에너지 연구개발 방향 논의… 기후에너지기술 전략기획투자협의회 개최",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-02",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784167",
+      "has_attachment": false
+    },
+    "korea_press_release:156784101": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156784101",
+      "sequence": "",
+      "title": "(참고) '전력수급기본계획을 위한 원전 공론화위원회' 출범",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-02",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784101",
+      "has_attachment": false
+    },
+    "mcee_notice:1895540": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1895540",
+      "sequence": "11886",
+      "title": "바이오가스 생산실적 집중매매 지원계획 공고",
+      "department": "폐자원에너지과",
+      "author": "송미정",
+      "published_date": "2026-10-02",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1895540&boardMasterId=39",
+      "has_attachment": true
+    },
     "kepco_notice:2772": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -5983,7 +6019,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-01T20:19:45+00:00",
+  "last_acknowledged_check": "2026-10-02T06:08:29+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
