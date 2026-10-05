@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-02T13:07:31+00:00",
+  "last_acknowledged_at": "2026-10-05T06:56:53+00:00",
   "seen": {
+    "kepco_notice:2779": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2779",
+      "sequence": "1,916",
+      "title": "개인정보 노출 사실 및 보호조치 결과 추가 안내",
+      "department": "안내",
+      "author": "한국전력공사",
+      "published_date": "2026-10-05",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2779",
+      "has_attachment": false
+    },
+    "korea_press_release:156784264": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156784264",
+      "sequence": "",
+      "title": "환경영향평가 공탁제 첫 시범사업 추진",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-05",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784264",
+      "has_attachment": false
+    },
+    "korea_press_release:156784263": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156784263",
+      "sequence": "",
+      "title": "기업 에너지효율 투자 부담 낮춘다… 정책융자 금리 0.5%p 인하",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-05",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784263",
+      "has_attachment": false
+    },
     "korea_fact_check:148972984": {
       "source_id": "korea_fact_check",
       "source_name": "정책브리핑 사실은 이렇습니다",
@@ -6043,7 +6079,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-02T13:07:31+00:00",
+  "last_acknowledged_check": "2026-10-05T06:56:53+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
