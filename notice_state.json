@@ -4,8 +4,56 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-05T06:56:53+00:00",
+  "last_acknowledged_at": "2026-10-05T15:56:28+00:00",
   "seen": {
+    "kepco_notice:2778": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2778",
+      "sequence": "1,919",
+      "title": "154kV 선산-고아 기설송전선로 권원확보사업<2차> 보상협의공고(공시송달)",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-10-01",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2778",
+      "has_attachment": true
+    },
+    "kepco_notice:2776": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2776",
+      "sequence": "1,917",
+      "title": "154kV 구고 기설송전선로 권원확보사업 보상협의 공고(공시송달)",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-10-01",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2776",
+      "has_attachment": true
+    },
+    "kepco_notice:2775": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2775",
+      "sequence": "1,916",
+      "title": "154kV 선금 기설송전선로 권원확보사업 보상협의 공고(공시송달)",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-10-01",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2775",
+      "has_attachment": true
+    },
+    "kepco_notice:2773": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2773",
+      "sequence": "1,914",
+      "title": "345kV 선산 기설송전선로 권원확보사업 보상협의 공고(공시송달)",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-10-01",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2773",
+      "has_attachment": true
+    },
     "kepco_notice:2779": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -6079,7 +6127,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-05T06:56:53+00:00",
+  "last_acknowledged_check": "2026-10-05T15:56:28+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
