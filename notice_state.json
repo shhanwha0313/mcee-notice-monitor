@@ -4,8 +4,80 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-06T02:30:26+00:00",
+  "last_acknowledged_at": "2026-10-06T09:23:48+00:00",
   "seen": {
+    "kea_notice:24645": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24645",
+      "sequence": "1105",
+      "title": "2026년 기후변화 대응 및 온실가스 감축 유공 이사장표창 추천(신청) 접수기간 연장 공고",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-10-06",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24645",
+      "has_attachment": true
+    },
+    "korea_press_release:156784374": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156784374",
+      "sequence": "",
+      "title": "겨울철새 남하 시작… 조류인플루엔자 유입 차단 총력",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-06",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784374",
+      "has_attachment": false
+    },
+    "kpx_notice:78263": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78263",
+      "sequence": "549",
+      "title": "2026년 한국전력거래소 창업·벤처기업 지원사업 참여기업 추가모집 공고",
+      "department": "ESG홍보협력팀",
+      "author": "ESG홍보협력팀",
+      "published_date": "2026-10-06",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78263&tag=&nPage=1",
+      "has_attachment": true
+    },
+    "mcee_notice:1896850": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1896850",
+      "sequence": "11894",
+      "title": "「제1기 기후에너지환경기술 자금 전담은행」 선정 공고",
+      "department": "기후에너지 기술과",
+      "author": "이명주",
+      "published_date": "2026-10-06",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1896850&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1896770": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1896770",
+      "sequence": "11893",
+      "title": "2026년 10월 배출권 유상할당 입찰계획 공고",
+      "department": "기후경제과",
+      "author": "박종호",
+      "published_date": "2026-10-06",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1896770&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1896750": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1896750",
+      "sequence": "11892",
+      "title": "기후에너지환경부 고문변호사 모집 공고",
+      "department": "규제개혁 법무담당관",
+      "author": "이영민",
+      "published_date": "2026-10-06",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1896750&boardMasterId=39",
+      "has_attachment": true
+    },
     "kpx_notice:78252": {
       "source_id": "kpx_notice",
       "source_name": "전력거래소 공지사항",
@@ -6163,7 +6235,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-06T02:30:26+00:00",
+  "last_acknowledged_check": "2026-10-06T09:23:48+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
