@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-05T15:56:28+00:00",
+  "last_acknowledged_at": "2026-10-06T02:30:26+00:00",
   "seen": {
+    "kpx_notice:78252": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78252",
+      "sequence": "548",
+      "title": "가상환경 기반 VPP용 분산자원연계장치 설명회 안내(10.15)",
+      "department": "계통시스템팀",
+      "author": "계통시스템팀",
+      "published_date": "2026-10-06",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78252&tag=&nPage=1",
+      "has_attachment": false
+    },
+    "mcee_notice:1896650": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1896650",
+      "sequence": "11891",
+      "title": "「새만금유역 제3단계 수질개선대책 중장기대책 중간평가 및 개선방안 마련」 입찰 공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-10-06",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1896650&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1896640": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1896640",
+      "sequence": "11890",
+      "title": "「사업장 대기오염물질 시료채취 및 분석 용역 」 입찰 재공고 (긴급)",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-10-06",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1896640&boardMasterId=39",
+      "has_attachment": true
+    },
     "kepco_notice:2778": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -6127,7 +6163,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-05T15:56:28+00:00",
+  "last_acknowledged_check": "2026-10-06T02:30:26+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
