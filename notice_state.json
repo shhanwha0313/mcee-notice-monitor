@@ -4,8 +4,56 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-07T07:11:09+00:00",
+  "last_acknowledged_at": "2026-10-07T14:44:36+00:00",
   "seen": {
+    "kepco_notice:2789": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2789",
+      "sequence": "1,921",
+      "title": "2026년 제2차 사외공모 위탁연구개발과제 수행기관 모집",
+      "department": "공모",
+      "author": "한국전력공사",
+      "published_date": "2026-10-07",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2789",
+      "has_attachment": true
+    },
+    "kea_notice:24646": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24646",
+      "sequence": "1106",
+      "title": "제로에너지건축물(ZEB) 대지외 재생에너지 활용 시범사업 추가 선정 2차 공고",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-10-07",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24646",
+      "has_attachment": true
+    },
+    "kpx_notice:78280": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78280",
+      "sequence": "551",
+      "title": "'26년 수소발전 입찰시장 사업자 설명회 개최 알림",
+      "department": "수소시장팀",
+      "author": "수소시장팀",
+      "published_date": "2026-10-07",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78280&tag=&nPage=1",
+      "has_attachment": true
+    },
+    "mcee_notice:1897310": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1897310",
+      "sequence": "11898",
+      "title": "「지하수 보전·관리 재원 확보 방안 마련 연구」 입찰 재공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-10-07",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1897310&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_fact_check:148973142": {
       "source_id": "korea_fact_check",
       "source_name": "정책브리핑 사실은 이렇습니다",
@@ -6379,7 +6427,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-07T07:11:09+00:00",
+  "last_acknowledged_check": "2026-10-07T14:44:36+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
