@@ -4,8 +4,128 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-07T01:00:46+00:00",
+  "last_acknowledged_at": "2026-10-07T07:11:09+00:00",
   "seen": {
+    "korea_fact_check:148973142": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148973142",
+      "sequence": "",
+      "title": "(설명) 전기차 구매보조금은 전기차 성능 향상 등을 통해 전기차 보급 확대 및 관련 산업 경쟁력 강화를 유도하도록 설계",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-07",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148973142",
+      "has_attachment": false
+    },
+    "korea_press_release:156784526": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156784526",
+      "sequence": "",
+      "title": "탄소 감축을 넘어 신성장동력으로, 정부 1,000조원 투자로 K-GX 본격 가동",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-07",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784526",
+      "has_attachment": false
+    },
+    "korea_press_release:156784523": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156784523",
+      "sequence": "",
+      "title": "가습기살균제 배상제도 시행, 국가 주도 배상체계 본격 가동",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-07",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784523",
+      "has_attachment": false
+    },
+    "korea_press_release:156784502": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156784502",
+      "sequence": "",
+      "title": "아세안+3 에너지장관회의, 역내 에너지 안보 공조와 전력망 협력 논의",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-07",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784502",
+      "has_attachment": false
+    },
+    "kpx_notice:78273": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78273",
+      "sequence": "550",
+      "title": "한국전력거래소 법률고문 추가위촉 공개모집",
+      "department": "법무팀",
+      "author": "법무팀",
+      "published_date": "2026-10-07",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78273&tag=&nPage=1",
+      "has_attachment": true
+    },
+    "mcee_notice:1897240": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1897240",
+      "sequence": "11897",
+      "title": "제5기 환경책임보험 사업 보험자 모집 공고",
+      "department": "환경피해구제과",
+      "author": "신훈철",
+      "published_date": "2026-10-07",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1897240&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1897210": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1897210",
+      "sequence": "11896",
+      "title": "2026년 온실가스 국제감축사업 심화포럼 개최 알림",
+      "department": "기후에너지 국제협력팀",
+      "author": "이윤지",
+      "published_date": "2026-10-07",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1897210&boardMasterId=39",
+      "has_attachment": true
+    },
+    "kepco_notice:2787": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2787",
+      "sequence": "1,922",
+      "title": "2026. 9월 구역전기사업자 부하시간대별 역송단가(SMP)",
+      "department": "단가",
+      "author": "한국전력공사",
+      "published_date": "2026-10-06",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2787",
+      "has_attachment": false
+    },
+    "korea_fact_check:148973116": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148973116",
+      "sequence": "",
+      "title": "(설명) 자동차 온실가스 배출허용기준은 2030 NDC 수송부문 목표 달성이라는 원칙 하에 개정 중임",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-05",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148973116",
+      "has_attachment": false
+    },
+    "korea_fact_check:148973115": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148973115",
+      "sequence": "",
+      "title": "(설명) 폐주사기류 배출 방법을 적극 홍보하겠음",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-03",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148973115",
+      "has_attachment": false
+    },
     "korea_press_release:156784450": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -6259,7 +6379,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-07T01:00:46+00:00",
+  "last_acknowledged_check": "2026-10-07T07:11:09+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
