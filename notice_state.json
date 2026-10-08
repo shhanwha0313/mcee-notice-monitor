@@ -4,8 +4,92 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-08T06:42:02+00:00",
+  "last_acknowledged_at": "2026-10-08T14:02:20+00:00",
   "seen": {
+    "kepco_notice:2791": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2791",
+      "sequence": "1,924",
+      "title": "개인정보 유출사실 안내",
+      "department": "안내",
+      "author": "한국전력공사",
+      "published_date": "2026-10-08",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2791",
+      "has_attachment": false
+    },
+    "kepco_notice:2790": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2790",
+      "sequence": "1,923",
+      "title": "개인정보 유출사실 정정 및 추가 안내",
+      "department": "안내",
+      "author": "한국전력공사",
+      "published_date": "2026-10-08",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2790",
+      "has_attachment": false
+    },
+    "korea_press_release:156784647": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156784647",
+      "sequence": "",
+      "title": "(참고) 한-이집트, 청정에너지에서 전력 기반시설까지 협력 확대",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-08",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784647",
+      "has_attachment": false
+    },
+    "korea_press_release:156784621": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156784621",
+      "sequence": "",
+      "title": "가습기살균제 참사 배상재원, 기후에너지환경부와 기업이 함께 책임진다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-08",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784621",
+      "has_attachment": false
+    },
+    "korea_press_release:156784608": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156784608",
+      "sequence": "",
+      "title": "원전 공론화위원회, 1차 회의 열고 운영 원칙과 시민참여 방식 논의",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-08",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784608",
+      "has_attachment": false
+    },
+    "mcee_notice:1898470": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1898470",
+      "sequence": "11900",
+      "title": "2026 재생에너지의 날 기념 AI 숏폼 공모전 입상작 발표",
+      "department": "재생에너지 정책과",
+      "author": "김철홍",
+      "published_date": "2026-10-08",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1898470&boardMasterId=39",
+      "has_attachment": false
+    },
+    "mcee_notice:1898190": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1898190",
+      "sequence": "11899",
+      "title": "2026년 재생원료 종량제봉투 제작 지원사업 공모(3차)",
+      "department": "생활폐기물과",
+      "author": "박종호",
+      "published_date": "2026-10-08",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1898190&boardMasterId=39",
+      "has_attachment": true
+    },
     "kepco_notice:2788": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -6439,7 +6523,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-08T06:42:02+00:00",
+  "last_acknowledged_check": "2026-10-08T14:02:20+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
