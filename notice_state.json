@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-07T14:44:36+00:00",
+  "last_acknowledged_at": "2026-10-08T06:42:02+00:00",
   "seen": {
+    "kepco_notice:2788": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2788",
+      "sequence": "1,921",
+      "title": "한국전력공사 속초연수원 설악동 리모델링 설계공모",
+      "department": "설계공모",
+      "author": "한국전력공사",
+      "published_date": "2026-10-06",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2788",
+      "has_attachment": true
+    },
     "kepco_notice:2789": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -6427,7 +6439,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-07T14:44:36+00:00",
+  "last_acknowledged_check": "2026-10-08T06:42:02+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
