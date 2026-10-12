@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-11T18:26:22+00:00",
+  "last_acknowledged_at": "2026-10-12T01:44:15+00:00",
   "seen": {
+    "mcee_notice:1898550": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1898550",
+      "sequence": "11901",
+      "title": "「2026년도 에너지기술 수용성 제고 및 사업화 촉진」 사업 신규지원 대상 연구개발과제 공고",
+      "department": "기후에너지 기술과",
+      "author": "석재원",
+      "published_date": "2026-10-12",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1898550&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156784751": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -6607,7 +6619,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-11T18:26:22+00:00",
+  "last_acknowledged_check": "2026-10-12T01:44:15+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
