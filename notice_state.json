@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-14T05:22:24+00:00",
+  "last_acknowledged_at": "2026-10-14T10:34:24+00:00",
   "seen": {
+    "kpx_notice:78313": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78313",
+      "sequence": "554",
+      "title": "올가을, 주말·공휴일 낮 경부하기 전기차 충전 챌린지에 참여하세요",
+      "department": "수요자원시장팀",
+      "author": "수요자원시장팀",
+      "published_date": "2026-10-14",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78313&tag=&nPage=1",
+      "has_attachment": false
+    },
     "kea_notice:24647": {
       "source_id": "kea_notice",
       "source_name": "한국에너지공단 공지사항",
@@ -6775,7 +6787,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-14T05:22:24+00:00",
+  "last_acknowledged_check": "2026-10-14T10:34:24+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
