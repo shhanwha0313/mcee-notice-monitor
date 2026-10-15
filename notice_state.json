@@ -4,8 +4,128 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-15T01:47:53+00:00",
+  "last_acknowledged_at": "2026-10-15T07:21:30+00:00",
   "seen": {
+    "korea_fact_check:148973552": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148973552",
+      "sequence": "",
+      "title": "(설명) 예비 발전사업자의 사업준비를 위해 필요한 계통정보를 공개하고 있음",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-15",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148973552",
+      "has_attachment": false
+    },
+    "korea_press_release:156785297": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156785297",
+      "sequence": "",
+      "title": "물 많이 쓰는 시설부터 제대로 관리한다… 세종에 물 절약 모범사례 구축",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-15",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785297",
+      "has_attachment": false
+    },
+    "korea_press_release:156785296": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156785296",
+      "sequence": "",
+      "title": "친환경 가방 다시 쓰고, 잔반 줄이고… 미래세대의 탄소중립 제안 시범 적용",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-15",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785296",
+      "has_attachment": false
+    },
+    "korea_press_release:156785295": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156785295",
+      "sequence": "",
+      "title": "환경유전자 분석으로 희귀 수서곤충 '배물방개붙이' 새 서식지 찾았다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-15",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785295",
+      "has_attachment": false
+    },
+    "korea_press_release:156785294": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156785294",
+      "sequence": "",
+      "title": "에너지저장장치 시설물 분류 기준 일원화, 인·허가 기간 및 비용 대폭 감축",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-15",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785294",
+      "has_attachment": false
+    },
+    "kpx_notice:78317": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78317",
+      "sequence": "556",
+      "title": "재생에너지 100GW 시대를 위한 전력산업 선진화 포럼 개최 알림",
+      "department": "분산에너지SG팀",
+      "author": "분산에너지SG팀",
+      "published_date": "2026-10-15",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78317&tag=&nPage=1",
+      "has_attachment": false
+    },
+    "kpx_notice:78316": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78316",
+      "sequence": "555",
+      "title": "전력시장 지역별 한계가격제 사업자 설명회 개최 알림",
+      "department": "가격제도팀",
+      "author": "가격제도팀",
+      "published_date": "2026-10-15",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78316&tag=&nPage=1",
+      "has_attachment": true
+    },
+    "mcee_notice:1899760": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1899760",
+      "sequence": "11907",
+      "title": "발전사업 양수인가 공고(영양 포산풍력 발전사업)",
+      "department": "사무국",
+      "author": "김경록",
+      "published_date": "2026-10-15",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1899760&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1899740": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1899740",
+      "sequence": "11906",
+      "title": "재생에너지 출력기준 자율접속제도 시범사업 공모",
+      "department": "계통운영혁신과",
+      "author": "허헌",
+      "published_date": "2026-10-15",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1899740&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1899710": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1899710",
+      "sequence": "11905",
+      "title": "2026년도 공급망안정화 선도사업자 제2차 선정계획 공고",
+      "department": "탈탄소녹색 산업혁신과",
+      "author": "오현희",
+      "published_date": "2026-10-15",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1899710&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156785268": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -6799,7 +6919,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-15T01:47:53+00:00",
+  "last_acknowledged_check": "2026-10-15T07:21:30+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
