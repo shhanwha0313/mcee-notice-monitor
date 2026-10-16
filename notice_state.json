@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-15T21:18:14+00:00",
+  "last_acknowledged_at": "2026-10-16T09:16:05+00:00",
   "seen": {
+    "kea_notice:24648": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24648",
+      "sequence": "1108",
+      "title": "2026년도 10월 재생에너지종합서비스기업(ReSCO) 모집 공고",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-10-16",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24648",
+      "has_attachment": true
+    },
+    "korea_policy_news:148973658": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148973658",
+      "sequence": "",
+      "title": "단풍철 국립공원 안전산행 비법?…체력에 맞는 탐방로 선택!",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-16",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148973658",
+      "has_attachment": false
+    },
     "korea_press_release:156785383": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -6943,7 +6967,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-15T21:18:14+00:00",
+  "last_acknowledged_check": "2026-10-16T09:16:05+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
