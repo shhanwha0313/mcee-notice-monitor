@@ -4,8 +4,56 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-19T05:16:10+00:00",
+  "last_acknowledged_at": "2026-10-19T11:13:03+00:00",
   "seen": {
+    "korea_fact_check:148973784": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148973784",
+      "sequence": "",
+      "title": "(설명) 정부는 해상풍력 보급 확대와 비용절감, 산업 경쟁력 강화를 차질없이 추진해 나가고 있음",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-19",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148973784",
+      "has_attachment": false
+    },
+    "korea_press_release:156785690": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156785690",
+      "sequence": "",
+      "title": "기후부·세종시, 다회용 컵 전환 위해 맞손",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-19",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785690",
+      "has_attachment": false
+    },
+    "mcee_notice:1900520": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1900520",
+      "sequence": "11914",
+      "title": "2026년 가정형(베란다) 태양광 보급사업 지원 변경 공고",
+      "department": "태양광보급추진단",
+      "author": "태양광보급추진단",
+      "published_date": "2026-10-19",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1900520&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1900490": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1900490",
+      "sequence": "11913",
+      "title": "제5기 환경교육위원회 위촉직 청년위원 모집",
+      "department": "기후에너지 환경교육팀",
+      "author": "고은빛",
+      "published_date": "2026-10-19",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1900490&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156785670": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -7063,7 +7111,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-19T05:16:10+00:00",
+  "last_acknowledged_check": "2026-10-19T11:13:03+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
