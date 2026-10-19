@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-19T11:13:03+00:00",
+  "last_acknowledged_at": "2026-10-19T22:17:54+00:00",
   "seen": {
+    "mcee_notice:1900630": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1900630",
+      "sequence": "11916",
+      "title": "345kV 신강진-광양 송전선로 건설사업 환경영향평가항목등의 결정내용 공고",
+      "department": "전력망정책과",
+      "author": "권한임",
+      "published_date": "2026-10-20",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1900630&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1900620": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1900620",
+      "sequence": "11915",
+      "title": "345kV 남청주-신청주 송전선로 건설사업 환경영향평가항목등의 결정내용 공고",
+      "department": "전력망정책과",
+      "author": "권한임",
+      "published_date": "2026-10-20",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1900620&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1900700": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1900700",
+      "sequence": "11917",
+      "title": "'26년 제3차 순환경제 신기술·서비스 심의위원회(순환경제 규제샌드박스)' 규제특례 승인 공고",
+      "department": "자원순환정책과",
+      "author": "임하솜",
+      "published_date": "2026-10-19",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1900700&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_fact_check:148973784": {
       "source_id": "korea_fact_check",
       "source_name": "정책브리핑 사실은 이렇습니다",
@@ -7111,7 +7147,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-19T11:13:03+00:00",
+  "last_acknowledged_check": "2026-10-19T22:17:54+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
