@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-20T12:06:32+00:00",
+  "last_acknowledged_at": "2026-10-20T16:59:25+00:00",
   "seen": {
+    "mcee_notice:1900920": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1900920",
+      "sequence": "11920",
+      "title": "「전기산업발전유공」 정부포상 계획 공고",
+      "department": "전력산업정책과",
+      "author": "이정아",
+      "published_date": "2026-10-21",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1900920&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_fact_check:148973963": {
       "source_id": "korea_fact_check",
       "source_name": "정책브리핑 사실은 이렇습니다",
@@ -7267,7 +7279,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-20T12:06:32+00:00",
+  "last_acknowledged_check": "2026-10-20T16:59:25+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
