@@ -4,8 +4,68 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-20T01:14:26+00:00",
+  "last_acknowledged_at": "2026-10-20T06:33:30+00:00",
   "seen": {
+    "kea_notice:24649": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24649",
+      "sequence": "1109",
+      "title": "「2026년도 온실가스 감축 MRV 역량 강화교육(심화과정)」 안내",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-10-20",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24649",
+      "has_attachment": true
+    },
+    "korea_press_release:156785809": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156785809",
+      "sequence": "",
+      "title": "(참고) 순천만 야생조류 분변에서 고병원성 조류인플루엔자(AI) 첫 검출… 전국 방역 강화",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-20",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785809",
+      "has_attachment": false
+    },
+    "korea_press_release:156785806": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156785806",
+      "sequence": "",
+      "title": "기후부-산업계, 인공지능 시대 녹색 경쟁력 함께 만든다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-20",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785806",
+      "has_attachment": false
+    },
+    "korea_press_release:156785805": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156785805",
+      "sequence": "",
+      "title": "기후위기 시대, 위성 융합으로 해법 찾는다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-20",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785805",
+      "has_attachment": false
+    },
+    "mcee_notice:1900850": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1900850",
+      "sequence": "11919",
+      "title": "정선 임계솔라파크 태양광 발전사업 등 4개 발전사업 허가취소 처분 공고",
+      "department": "사무국",
+      "author": "최성환",
+      "published_date": "2026-10-20",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1900850&boardMasterId=39",
+      "has_attachment": true
+    },
     "mcee_notice:1900830": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -7195,7 +7255,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-20T01:14:26+00:00",
+  "last_acknowledged_check": "2026-10-20T06:33:30+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
