@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-21T07:30:37+00:00",
+  "last_acknowledged_at": "2026-10-21T13:13:14+00:00",
   "seen": {
+    "korea_policy_news:148974055": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148974055",
+      "sequence": "",
+      "title": "송전망 주변마을 '햇빛소득' 지원…입지 선정 때 주민참여 확대",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-21",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148974055",
+      "has_attachment": false
+    },
+    "korea_policy_news:148974051": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148974051",
+      "sequence": "",
+      "title": "순천만 야생조류 AI 첫 검출…전국 위기경보 '심각' 상향",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-21",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148974051",
+      "has_attachment": false
+    },
     "korea_press_release:156785990": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -7339,7 +7363,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-21T07:30:37+00:00",
+  "last_acknowledged_check": "2026-10-21T13:13:14+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
