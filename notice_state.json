@@ -4,8 +4,68 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-20T16:59:25+00:00",
+  "last_acknowledged_at": "2026-10-21T07:30:37+00:00",
   "seen": {
+    "korea_press_release:156785990": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156785990",
+      "sequence": "",
+      "title": "한국형 녹색 대전환(K-GX), 새로운 사업기회 연다… 대한민국 친환경대전 개최",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-21",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785990",
+      "has_attachment": false
+    },
+    "korea_press_release:156785967": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156785967",
+      "sequence": "",
+      "title": "송전망 주변마을의 햇빛소득을 지원하고, 입지선정 과정의 주민참여를 넓힌다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-21",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785967",
+      "has_attachment": false
+    },
+    "korea_press_release:156785966": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156785966",
+      "sequence": "",
+      "title": "인도네시아 발리에 최초로 공공 전기버스 및 충전시설 들어섰다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-21",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785966",
+      "has_attachment": false
+    },
+    "korea_press_release:156785965": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156785965",
+      "sequence": "",
+      "title": "석탄발전 폐지에 대응한 고용 안정과 일자리 전환 방안 논의",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-21",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785965",
+      "has_attachment": false
+    },
+    "kpx_notice:78345": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78345",
+      "sequence": "557",
+      "title": "전력시장 지역별 한계가격제 사업자 설명회 추가 개최 알림(10/26, 14시)",
+      "department": "가격제도팀",
+      "author": "가격제도팀",
+      "published_date": "2026-10-21",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78345&tag=&nPage=1",
+      "has_attachment": true
+    },
     "mcee_notice:1900920": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -7279,7 +7339,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-20T16:59:25+00:00",
+  "last_acknowledged_check": "2026-10-21T07:30:37+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
