@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-22T00:39:09+00:00",
+  "last_acknowledged_at": "2026-10-22T06:04:03+00:00",
   "seen": {
+    "kea_notice:24650": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24650",
+      "sequence": "1110",
+      "title": "2026년 분산에너지 국제인증 지원사업 수정(지원기간 및 범위 등) 공고 안내",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-10-22",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24650",
+      "has_attachment": true
+    },
+    "korea_press_release:156786124": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156786124",
+      "sequence": "",
+      "title": "풍력발전 유지·보수는 안전수칙 확인부터",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-22",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156786124",
+      "has_attachment": false
+    },
+    "korea_press_release:156786100": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156786100",
+      "sequence": "",
+      "title": "원전 공론화위원회, 전문위원회 구성 및 시민참여단 숙의토론 12월 11일~13일 개최 확정",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-22",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156786100",
+      "has_attachment": false
+    },
     "mcee_notice:1901370": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -7387,7 +7423,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-22T00:39:09+00:00",
+  "last_acknowledged_check": "2026-10-22T06:04:03+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
