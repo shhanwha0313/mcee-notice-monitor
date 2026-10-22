@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-21T13:13:14+00:00",
+  "last_acknowledged_at": "2026-10-22T00:39:09+00:00",
   "seen": {
+    "mcee_notice:1901370": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1901370",
+      "sequence": "11921",
+      "title": "「새만금유역 제3단계 수질개선대책 중장기대책 중간평가 및 개선방안 마련」 입찰 재공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-10-22",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1901370&boardMasterId=39",
+      "has_attachment": true
+    },
+    "kepco_notice:2795": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2795",
+      "sequence": "1,924",
+      "title": "한전 사장 모집 재공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-10-21",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2795",
+      "has_attachment": true
+    },
     "korea_policy_news:148974055": {
       "source_id": "korea_policy_news",
       "source_name": "정책브리핑 정책뉴스",
@@ -7363,7 +7387,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-21T13:13:14+00:00",
+  "last_acknowledged_check": "2026-10-22T00:39:09+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
