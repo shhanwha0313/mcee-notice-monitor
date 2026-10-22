@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-22T06:04:03+00:00",
+  "last_acknowledged_at": "2026-10-22T17:05:29+00:00",
   "seen": {
+    "mcee_notice:1901380": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1901380",
+      "sequence": "11922",
+      "title": "2026년도 제4차 혁신제품 지정기간 연장(1차 연장) 공고",
+      "department": "환경정책 기술담당관",
+      "author": "권예진",
+      "published_date": "2026-10-23",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1901380&boardMasterId=39",
+      "has_attachment": true
+    },
     "kea_notice:24650": {
       "source_id": "kea_notice",
       "source_name": "한국에너지공단 공지사항",
@@ -7423,7 +7435,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-22T06:04:03+00:00",
+  "last_acknowledged_check": "2026-10-22T17:05:29+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
