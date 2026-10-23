@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-22T23:34:40+00:00",
+  "last_acknowledged_at": "2026-10-23T07:24:18+00:00",
   "seen": {
+    "korea_fact_check:148974196": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148974196",
+      "sequence": "",
+      "title": "(설명) '27년 가동예정인 용인 일반산단에는 이미 전력공급 체계를 구축하여 전력공급 중임",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-23",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148974196",
+      "has_attachment": false
+    },
+    "korea_press_release:156786308": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156786308",
+      "sequence": "",
+      "title": "'재생에너지의 날' 법정기념일 지정 후 첫 기념식 개최",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-23",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156786308",
+      "has_attachment": false
+    },
+    "korea_press_release:156786289": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156786289",
+      "sequence": "",
+      "title": "에너지·환경분야 창업기업 행정 부담 경감을 위한 행정서류 간소화 추진",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-23",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156786289",
+      "has_attachment": false
+    },
     "korea_press_release:156786215": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -7447,7 +7483,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-22T23:34:40+00:00",
+  "last_acknowledged_check": "2026-10-23T07:24:18+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
