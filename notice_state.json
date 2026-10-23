@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-23T07:24:18+00:00",
+  "last_acknowledged_at": "2026-10-23T12:51:20+00:00",
   "seen": {
+    "korea_policy_news:148974201": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148974201",
+      "sequence": "",
+      "title": "경주·북한산·팔공산 국립공원 '야경 관광' 첫 선…한 달간 운영",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-23",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148974201",
+      "has_attachment": false
+    },
     "korea_fact_check:148974196": {
       "source_id": "korea_fact_check",
       "source_name": "정책브리핑 사실은 이렇습니다",
@@ -7483,7 +7495,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-23T07:24:18+00:00",
+  "last_acknowledged_check": "2026-10-23T12:51:20+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
