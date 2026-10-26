@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-25T20:45:33+00:00",
+  "last_acknowledged_at": "2026-10-26T01:44:06+00:00",
   "seen": {
+    "kea_notice:24651": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24651",
+      "sequence": "1111",
+      "title": "「2026년 국제감축 Business Day(1차)」 안내",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-10-26",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24651",
+      "has_attachment": true
+    },
     "korea_press_release:156786354": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -7507,7 +7519,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-25T20:45:33+00:00",
+  "last_acknowledged_check": "2026-10-26T01:44:06+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
