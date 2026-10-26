@@ -4,8 +4,80 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-26T01:44:06+00:00",
+  "last_acknowledged_at": "2026-10-26T07:43:58+00:00",
   "seen": {
+    "kepco_notice:2797": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2797",
+      "sequence": "1,920",
+      "title": "『345kV 신임실 개폐소 건설사업』 국가기간 전력망 건설사업 주민열람 및 설명회 개최 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-10-26",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2797",
+      "has_attachment": true
+    },
+    "korea_press_release:156786456": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156786456",
+      "sequence": "",
+      "title": "자동차 연료첨가제, 민간 전문기관과 함께 철저히 관리한다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-26",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156786456",
+      "has_attachment": false
+    },
+    "mcee_notice:1902130": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1902130",
+      "sequence": "11925",
+      "title": "행정처분 사전통지(의견제출통지) 공시송달 공고",
+      "department": "탈탄소녹색 산업혁신과",
+      "author": "고경현",
+      "published_date": "2026-10-26",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1902130&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1902090": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1902090",
+      "sequence": "11924",
+      "title": "권역형 환경보건센터 지정 공모",
+      "department": "환경보건정책과",
+      "author": "문현진",
+      "published_date": "2026-10-26",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1902090&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1902070": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1902070",
+      "sequence": "11923",
+      "title": "환경보건 건강영향 분야 환경보건센터 지정 공모",
+      "department": "환경보건정책과",
+      "author": "문현진",
+      "published_date": "2026-10-26",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1902070&boardMasterId=39",
+      "has_attachment": true
+    },
+    "korea_fact_check:148974259": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148974259",
+      "sequence": "",
+      "title": "(설명) 정부는 전기품질 강화를 통해 안정적으로 전력계통을 운영해 나갈 계획",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-24",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148974259",
+      "has_attachment": false
+    },
     "kea_notice:24651": {
       "source_id": "kea_notice",
       "source_name": "한국에너지공단 공지사항",
@@ -7519,7 +7591,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-26T01:44:06+00:00",
+  "last_acknowledged_check": "2026-10-26T07:43:58+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
