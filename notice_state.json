@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-27T10:55:39+00:00",
+  "last_acknowledged_at": "2026-10-27T16:35:27+00:00",
   "seen": {
+    "kepco_notice:2796": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2796",
+      "sequence": "1,920",
+      "title": "154kV 신경산-자인 기설송전선로 권원확보 사업 보상협의 공고(공시송달)",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-10-26",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2796",
+      "has_attachment": true
+    },
     "korea_policy_news:148974366": {
       "source_id": "korea_policy_news",
       "source_name": "정책브리핑 정책뉴스",
@@ -7711,7 +7723,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-27T10:55:39+00:00",
+  "last_acknowledged_check": "2026-10-27T16:35:27+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
