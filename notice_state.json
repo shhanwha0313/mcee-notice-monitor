@@ -4,8 +4,80 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-26T15:08:06+00:00",
+  "last_acknowledged_at": "2026-10-27T05:32:48+00:00",
   "seen": {
+    "korea_fact_check:148974348": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148974348",
+      "sequence": "",
+      "title": "(설명) 정부는 주어진 여건 하에서 전력수요를 합리적으로 전망하려고 노력중이며, 메가프로젝트는 정상 추진 중입니다.",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-27",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148974348",
+      "has_attachment": false
+    },
+    "korea_press_release:156786638": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156786638",
+      "sequence": "",
+      "title": "찻길 야생동물 출현, 인공지능으로 운전자에게 미리 알린다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-27",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156786638",
+      "has_attachment": false
+    },
+    "mcee_notice:1902410": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1902410",
+      "sequence": "11931",
+      "title": "「2027년 기후부 홈페이지 운영 및 유지관리」입찰 공고(긴급)",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-10-27",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1902410&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1902400": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1902400",
+      "sequence": "11930",
+      "title": "「바이오메탄 공급의 온실가스 배출 분석을 통한 지속가능성 증명 체계 구축 연구」 입찰 공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-10-27",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1902400&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1902390": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1902390",
+      "sequence": "11929",
+      "title": "「2027년 이지업(e-知 UP) 서비스」 입찰 공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-10-27",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1902390&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1902380": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1902380",
+      "sequence": "11928",
+      "title": "「산업부문 질소수지 인벤토리 구축 및 통합환경관리제도 연계 방안」 입찰 공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-10-27",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1902380&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_fact_check:148974308": {
       "source_id": "korea_fact_check",
       "source_name": "정책브리핑 사실은 이렇습니다",
@@ -7627,7 +7699,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-26T15:08:06+00:00",
+  "last_acknowledged_check": "2026-10-27T05:32:48+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
