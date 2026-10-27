@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-27T16:35:27+00:00",
+  "last_acknowledged_at": "2026-10-27T20:56:32+00:00",
   "seen": {
+    "mcee_notice:1902320": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1902320",
+      "sequence": "공지",
+      "title": "[공고]신규원전(대형) 전원개발사업 예정구역 지정 전략환경영향평가서(초안) 및 기후변화영향평가서(초안) 공람 및 주민설명회 개최 공고",
+      "department": "원전산업정책과",
+      "author": "신종환",
+      "published_date": "2026-10-28",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1902320&boardMasterId=39",
+      "has_attachment": true
+    },
     "kepco_notice:2796": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -7723,7 +7735,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-27T16:35:27+00:00",
+  "last_acknowledged_check": "2026-10-27T20:56:32+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
