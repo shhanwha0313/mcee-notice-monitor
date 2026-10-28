@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-28T06:14:58+00:00",
+  "last_acknowledged_at": "2026-10-28T13:29:55+00:00",
   "seen": {
+    "kepco_notice:2798": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2798",
+      "sequence": "1,922",
+      "title": "『345kV 신해남-신장성 송전선로 건설사업』 실시계획 공청회 개최 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-10-28",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2798",
+      "has_attachment": true
+    },
+    "kea_notice:24652": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24652",
+      "sequence": "1112",
+      "title": "풍력발전 설비 유지·보수 안전작업 OPS 게시",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-10-28",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24652",
+      "has_attachment": true
+    },
+    "korea_press_release:156786848": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156786848",
+      "sequence": "",
+      "title": "기후대응위, 민관 협력으로 철강산업 저탄소 전환 해법 모색",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-28",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156786848",
+      "has_attachment": false
+    },
     "korea_press_release:156786778": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -7795,7 +7831,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-28T06:14:58+00:00",
+  "last_acknowledged_check": "2026-10-28T13:29:55+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
