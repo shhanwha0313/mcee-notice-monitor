@@ -4,8 +4,80 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-10-29T02:48:53+00:00",
+  "last_acknowledged_at": "2026-10-29T09:50:19+00:00",
   "seen": {
+    "kepco_notice:2799": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2799",
+      "sequence": "1,916",
+      "title": "개인정보 유출 사실 추가 안내",
+      "department": "안내",
+      "author": "한국전력공사",
+      "published_date": "2026-10-29",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2799",
+      "has_attachment": false
+    },
+    "korea_fact_check:148974581": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148974581",
+      "sequence": "",
+      "title": "(설명) 정부와 한전은 메가프로젝트 적기 전력공급 및 전력망 인프라 신속구축을 위한 다양한 대책을 추진 중",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-29",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148974581",
+      "has_attachment": false
+    },
+    "korea_fact_check:148974545": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148974545",
+      "sequence": "",
+      "title": "(설명) 정부는 현장 수요에 맞춰 수소차 보급과 충전소 구축을 추진하고 있습니다.",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-29",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148974545",
+      "has_attachment": false
+    },
+    "korea_press_release:156787112": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156787112",
+      "sequence": "",
+      "title": "한국형 녹색대전환 이끌 기후테크 혁신기업, 기술부터 시장까지 전방위 육성",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-29",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787112",
+      "has_attachment": false
+    },
+    "korea_press_release:156787052": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156787052",
+      "sequence": "",
+      "title": "집중호우에도 안전한 도시 만든다… 하수도정비 중점관리지역 11곳 추가지정",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-10-29",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787052",
+      "has_attachment": false
+    },
+    "mcee_notice:1903000": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1903000",
+      "sequence": "11935",
+      "title": "「천변 저류지 활용 이?치수능력 증대방안 연구」입찰 재공고(긴급)",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-10-29",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1903000&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156787001": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -7879,7 +7951,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-10-29T02:48:53+00:00",
+  "last_acknowledged_check": "2026-10-29T09:50:19+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
