@@ -4,8 +4,92 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-01T18:32:25+00:00",
+  "last_acknowledged_at": "2026-11-02T09:22:03+00:00",
   "seen": {
+    "kea_notice:24653": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24653",
+      "sequence": "1113",
+      "title": "한국에너지공단 자문변호사 모집 공고(11.3.(화) ~ 11.17.(화))",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-11-02",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24653",
+      "has_attachment": true
+    },
+    "korea_press_release:156787556": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156787556",
+      "sequence": "",
+      "title": "지방정부 10곳 2026년도 환경교육도시로 선정… 지역 중심 탄소중립 사회 실현에 기여",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-02",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787556",
+      "has_attachment": false
+    },
+    "korea_press_release:156787555": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156787555",
+      "sequence": "",
+      "title": "제21회 생물다양성 세밀화·인공지능 이미지 공모전 수상작 41점 공개",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-02",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787555",
+      "has_attachment": false
+    },
+    "kpx_notice:78449": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78449",
+      "sequence": "561",
+      "title": "제주 시범사업 추가등록 안내",
+      "department": "고객총괄실",
+      "author": "고객총괄실",
+      "published_date": "2026-11-02",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78449&tag=&nPage=1",
+      "has_attachment": true
+    },
+    "mcee_notice:1903590": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1903590",
+      "sequence": "11939",
+      "title": "2026년 가정형(베란다) 태양광 보급사업 지원 변경 공고",
+      "department": "태양광보급추진단",
+      "author": "태양광보급추진단",
+      "published_date": "2026-11-02",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1903590&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1903560": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1903560",
+      "sequence": "11938",
+      "title": "2026년도 분산에너지 분야 유공 장관표창 후보자 공모",
+      "department": "분산에너지과",
+      "author": "이진규",
+      "published_date": "2026-11-02",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1903560&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1903470": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1903470",
+      "sequence": "11937",
+      "title": "2026년 환경교육도시 지정 공고",
+      "department": "기후에너지 환경교육팀",
+      "author": "정혜린",
+      "published_date": "2026-11-02",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1903470&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156787420": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -8095,7 +8179,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-01T18:32:25+00:00",
+  "last_acknowledged_check": "2026-11-02T09:22:03+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
