@@ -4,8 +4,68 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-03T02:14:11+00:00",
+  "last_acknowledged_at": "2026-11-03T10:00:37+00:00",
   "seen": {
+    "mcee_notice:1903870": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1903870",
+      "sequence": "11942",
+      "title": "2027년 물관리 유공(세계 물의 날) 포상자 공모",
+      "department": "물관리총괄과",
+      "author": "전태숙",
+      "published_date": "2026-11-04",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1903870&boardMasterId=39",
+      "has_attachment": true
+    },
+    "korea_press_release:156787738": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156787738",
+      "sequence": "",
+      "title": "제3차 고준위 방사성폐기물 관리 기본계획 수립을 위한 국민 의견수렴 추진",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-03",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787738",
+      "has_attachment": false
+    },
+    "korea_press_release:156787737": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156787737",
+      "sequence": "",
+      "title": "숨은 물그릇 확보, 홍수예측 고도화로 올여름 홍수 대응 역량 높였다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-03",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787737",
+      "has_attachment": false
+    },
+    "korea_press_release:156787736": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156787736",
+      "sequence": "",
+      "title": "11월 멸종위기 야생생물로 고니 선정",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-03",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787736",
+      "has_attachment": false
+    },
+    "kepco_notice:2803": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2803",
+      "sequence": "1,917",
+      "title": "「예천군 개심사지교차로 ~ 예천교 지중화 사업」 지중화 확정지역 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-11-02",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2803",
+      "has_attachment": true
+    },
     "kepco_notice:2805": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -8263,7 +8323,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-03T02:14:11+00:00",
+  "last_acknowledged_check": "2026-11-03T10:00:37+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
