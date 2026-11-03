@@ -4,8 +4,92 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-02T09:22:03+00:00",
+  "last_acknowledged_at": "2026-11-03T02:14:11+00:00",
   "seen": {
+    "kepco_notice:2805": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2805",
+      "sequence": "1,918",
+      "title": "한국전력공사 속초연수원 설악동 리모델링 설계공모 질의회신",
+      "department": "설계공모",
+      "author": "한국전력공사",
+      "published_date": "2026-11-03",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2805",
+      "has_attachment": true
+    },
+    "mcee_notice:1903760": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1903760",
+      "sequence": "11941",
+      "title": "2026년 AX실증밸리조성(R&D) 사업 신규지원 대상과제 재공고",
+      "department": "기후에너지 신산업과",
+      "author": "손경환",
+      "published_date": "2026-11-03",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1903760&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1903450": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1903450",
+      "sequence": "11937",
+      "title": "「공공하수도 AIoT 기반 실시간 안전보건통합관리시스템 연구」 입찰 공고 (긴급)",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-11-03",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1903450&boardMasterId=39",
+      "has_attachment": true
+    },
+    "kepco_notice:2804": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2804",
+      "sequence": "1,917",
+      "title": "한국전력공사 동래지사 사옥 신축 설계공모",
+      "department": "설계공모",
+      "author": "한국전력공사",
+      "published_date": "2026-11-02",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2804",
+      "has_attachment": true
+    },
+    "korea_press_release:156787693": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156787693",
+      "sequence": "",
+      "title": "(참고) 충남 서산 야생포유류 삵에서 고병원성 조류인플루엔자(AI) 검출… 예찰·방역 강화",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-02",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787693",
+      "has_attachment": false
+    },
+    "korea_press_release:156787692": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156787692",
+      "sequence": "",
+      "title": "우리의(지구를 위한) 기후행동, 전기차 전환 서명에 동참해 주세요",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-02",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787692",
+      "has_attachment": false
+    },
+    "korea_press_release:156787676": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156787676",
+      "sequence": "",
+      "title": "(참고) 원전 공론화위원회, 시민참여단 선정 위한 국민기초조사 시작",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-02",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787676",
+      "has_attachment": false
+    },
     "kea_notice:24653": {
       "source_id": "kea_notice",
       "source_name": "한국에너지공단 공지사항",
@@ -8179,7 +8263,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-02T09:22:03+00:00",
+  "last_acknowledged_check": "2026-11-03T02:14:11+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
