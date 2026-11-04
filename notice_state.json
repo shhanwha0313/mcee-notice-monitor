@@ -4,8 +4,80 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-04T03:12:44+00:00",
+  "last_acknowledged_at": "2026-11-04T11:31:33+00:00",
   "seen": {
+    "kepco_notice:2807": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2807",
+      "sequence": "1,918",
+      "title": "2026. 10월 구역전기사업자 부하시간대별 역송단가(SMP)",
+      "department": "단가",
+      "author": "한국전력공사",
+      "published_date": "2026-11-04",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2807",
+      "has_attachment": false
+    },
+    "korea_press_release:156787931": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156787931",
+      "sequence": "",
+      "title": "기후부, 소속·산하기관과 인공지능 활용으로 업무혁신 함께 이룬다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-04",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787931",
+      "has_attachment": false
+    },
+    "korea_press_release:156787906": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156787906",
+      "sequence": "",
+      "title": "기후에너지환경부, 경제협력개발기구 화학·생명공학위원회 의장단으로 활동",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-04",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787906",
+      "has_attachment": false
+    },
+    "korea_press_release:156787905": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156787905",
+      "sequence": "",
+      "title": "중소·중견기업 녹색금융 현장과 소통하고, 우수기업 성과 알린다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-04",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787905",
+      "has_attachment": false
+    },
+    "korea_press_release:156787904": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156787904",
+      "sequence": "",
+      "title": "'녹조 예측력 향상' 위한 담수 조류 탄소량 산정기법 개발",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-04",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787904",
+      "has_attachment": false
+    },
+    "mcee_notice:1904300": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1904300",
+      "sequence": "11944",
+      "title": "2026년 11월 배출권 유상할당 입찰계획 공고",
+      "department": "기후경제과",
+      "author": "박종호",
+      "published_date": "2026-11-04",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1904300&boardMasterId=39",
+      "has_attachment": true
+    },
     "kea_notice:24654": {
       "source_id": "kea_notice",
       "source_name": "한국에너지공단 공지사항",
@@ -8383,7 +8455,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-04T03:12:44+00:00",
+  "last_acknowledged_check": "2026-11-04T11:31:33+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
