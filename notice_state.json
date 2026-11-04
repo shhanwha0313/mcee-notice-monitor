@@ -4,8 +4,68 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-03T10:00:37+00:00",
+  "last_acknowledged_at": "2026-11-04T03:12:44+00:00",
   "seen": {
+    "kea_notice:24654": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24654",
+      "sequence": "1114",
+      "title": "2025년도 에너지바우처 수급자 개인정보 제3자 제공사항 알림",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-11-04",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24654",
+      "has_attachment": false
+    },
+    "korea_press_release:156787898": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156787898",
+      "sequence": "",
+      "title": "수소는 탈탄소를 이끄는 핵심수단… 제5회 수소의 날 기념식 개최",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-04",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787898",
+      "has_attachment": false
+    },
+    "korea_press_release:156787848": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156787848",
+      "sequence": "",
+      "title": "전국 동물원 질병관리 실무자 한자리에 모여 선진 관리 체계 모색",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-04",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787848",
+      "has_attachment": false
+    },
+    "mcee_notice:1904100": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1904100",
+      "sequence": "11943",
+      "title": "「국가하천 지정 효과 분석 및 국가하천 추가(안) 마련」 입찰 재공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-11-04",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1904100&boardMasterId=39",
+      "has_attachment": true
+    },
+    "korea_fact_check:148974939": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148974939",
+      "sequence": "",
+      "title": "(설명) 지역별 전력 수요·공급 상황을 반영한 전력시장 가격체계 정상화 추진 중",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-03",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148974939",
+      "has_attachment": false
+    },
     "mcee_notice:1903870": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -8323,7 +8383,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-03T10:00:37+00:00",
+  "last_acknowledged_check": "2026-11-04T03:12:44+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
