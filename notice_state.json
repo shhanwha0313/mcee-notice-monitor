@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-05T00:20:13+00:00",
+  "last_acknowledged_at": "2026-11-05T07:20:45+00:00",
   "seen": {
+    "korea_fact_check:148975111": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148975111",
+      "sequence": "",
+      "title": "(설명) 기존 기후대응기금 사업예산규모, 타 회계·기금 이관사업 제외시 177억 증액",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-05",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148975111",
+      "has_attachment": false
+    },
+    "korea_press_release:156788080": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156788080",
+      "sequence": "",
+      "title": "라이즈 아시아 이니셔티브, 민관 손잡고 아시아 에너지 안보 새 판 짠다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-05",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156788080",
+      "has_attachment": false
+    },
+    "mcee_notice:1905280": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1905280",
+      "sequence": "11945",
+      "title": "「환경분야 사이버안전센터 정보자원 이전」 입찰 재공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-11-05",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1905280&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156788000": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -8479,7 +8515,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-05T00:20:13+00:00",
+  "last_acknowledged_check": "2026-11-05T07:20:45+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
