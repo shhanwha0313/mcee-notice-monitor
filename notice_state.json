@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-06T02:19:46+00:00",
+  "last_acknowledged_at": "2026-11-06T09:49:52+00:00",
   "seen": {
+    "kepco_notice:2811": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2811",
+      "sequence": "1,920",
+      "title": "한국전력공사 동래지사 사옥 신축 설계공모 현장설명 일정 정정 안내",
+      "department": "설계공모",
+      "author": "한국전력공사",
+      "published_date": "2026-11-06",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2811",
+      "has_attachment": true
+    },
+    "kepco_notice:2810": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2810",
+      "sequence": "1,919",
+      "title": "2026년 10월 SMP단가",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-11-06",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2810",
+      "has_attachment": false
+    },
+    "mcee_notice:1905630": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1905630",
+      "sequence": "11947",
+      "title": "신기술인증(제547호) 기술검증(제226호) 유효기간 연장 평가결과",
+      "department": "환경정책 기술담당관",
+      "author": "이상범",
+      "published_date": "2026-11-06",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1905630&boardMasterId=39",
+      "has_attachment": true
+    },
     "kepco_notice:2809": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -8551,7 +8587,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-06T02:19:46+00:00",
+  "last_acknowledged_check": "2026-11-06T09:49:52+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
