@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-05T07:20:45+00:00",
+  "last_acknowledged_at": "2026-11-06T02:19:46+00:00",
   "seen": {
+    "kepco_notice:2809": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2809",
+      "sequence": "1,918",
+      "title": "『345kV 신임실 개폐소 건설사업』국가기간 전력망 건설사업 주민설명회 생략 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-11-06",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2809",
+      "has_attachment": true
+    },
+    "kpx_notice:78475": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78475",
+      "sequence": "562",
+      "title": "2026년 한국전력거래소 창업·벤처기업 지원사업 참여기업 모집 공고(연장)",
+      "department": "ESG홍보협력팀",
+      "author": "ESG홍보협력팀",
+      "published_date": "2026-11-06",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78475&tag=&nPage=1",
+      "has_attachment": true
+    },
+    "mcee_notice:1905530": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1905530",
+      "sequence": "11946",
+      "title": "「건설기계등 전동화 시범개조 인프라 실증」 입찰 공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-11-06",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1905530&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_fact_check:148975111": {
       "source_id": "korea_fact_check",
       "source_name": "정책브리핑 사실은 이렇습니다",
@@ -8515,7 +8551,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-05T07:20:45+00:00",
+  "last_acknowledged_check": "2026-11-06T02:19:46+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
