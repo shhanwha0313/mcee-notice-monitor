@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-06T09:49:52+00:00",
+  "last_acknowledged_at": "2026-11-08T18:29:17+00:00",
   "seen": {
+    "mcee_notice:1905590": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1905590",
+      "sequence": "11947",
+      "title": "혁신제품 심의예정 공고",
+      "department": "환경정책 기술담당관",
+      "author": "권예진",
+      "published_date": "2026-11-09",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1905590&boardMasterId=39",
+      "has_attachment": true
+    },
+    "korea_press_release:156788330": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156788330",
+      "sequence": "",
+      "title": "파리협정 발효 10주년, 기후목표 이행 가속화 위한 제31차 유엔기후변화협약 총회 개막",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-08",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156788330",
+      "has_attachment": false
+    },
     "kepco_notice:2811": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -8587,7 +8611,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-06T09:49:52+00:00",
+  "last_acknowledged_check": "2026-11-08T18:29:17+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
