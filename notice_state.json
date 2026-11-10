@@ -4,8 +4,80 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-09T20:39:57+00:00",
+  "last_acknowledged_at": "2026-11-10T03:29:02+00:00",
   "seen": {
+    "kepco_notice:2812": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2812",
+      "sequence": "1,919",
+      "title": "『서해안 지역 해양환경 정화 및 개선사업』 사회공헌사업 수행기관 공모",
+      "department": "공모",
+      "author": "한국전력공사",
+      "published_date": "2026-11-10",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2812",
+      "has_attachment": true
+    },
+    "korea_press_release:156788565": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156788565",
+      "sequence": "",
+      "title": "올겨울, 먼저 찾아가는 에너지바우처로 따뜻한 겨울나기를 지원합니다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-10",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156788565",
+      "has_attachment": false
+    },
+    "korea_press_release:156788564": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156788564",
+      "sequence": "",
+      "title": "자생 생물자원으로 한국형 화장품 소재 개발 지원 앞장선다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-10",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156788564",
+      "has_attachment": false
+    },
+    "korea_press_release:156788563": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156788563",
+      "sequence": "",
+      "title": "겉모습 구별 어려운 습지플라나리아, 유전정보·형태 분석으로 신종 3종 규명",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-10",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156788563",
+      "has_attachment": false
+    },
+    "mcee_notice:1906000": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1906000",
+      "sequence": "11950",
+      "title": "2026년 히트펌프 시장 확대 공로상 장관표창 계획",
+      "department": "열산업혁신과",
+      "author": "박소이",
+      "published_date": "2026-11-10",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1906000&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1905990": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1905990",
+      "sequence": "11949",
+      "title": "「복류수 실증 실험시설 운영사례 기반 현장 적용 가능성 연구」 입찰 공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-11-10",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1905990&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_fact_check:148975334": {
       "source_id": "korea_fact_check",
       "source_name": "정책브리핑 사실은 이렇습니다",
@@ -8647,7 +8719,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-09T20:39:57+00:00",
+  "last_acknowledged_check": "2026-11-10T03:29:02+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
