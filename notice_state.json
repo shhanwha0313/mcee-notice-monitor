@@ -4,8 +4,68 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-10T03:29:02+00:00",
+  "last_acknowledged_at": "2026-11-10T11:42:50+00:00",
   "seen": {
+    "kepco_notice:2813": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2813",
+      "sequence": "1,920",
+      "title": "하동군 「진교초등학교(진교리 426-3) 지중화사업」 지중화 확정지역 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-11-10",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2813",
+      "has_attachment": true
+    },
+    "kea_notice:24655": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24655",
+      "sequence": "1115",
+      "title": "2027년 소상공인 에너지효율향상 지원사업 신규 품목(설비·시스템) 수요조사 공고",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-11-10",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24655",
+      "has_attachment": true
+    },
+    "korea_policy_news:148975389": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148975389",
+      "sequence": "",
+      "title": "에너지바우처 끊긴 2만 5000가구, 정부가 찾아 재신청 돕는다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-10",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148975389",
+      "has_attachment": false
+    },
+    "korea_press_release:156788582": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156788582",
+      "sequence": "",
+      "title": "'유출지하수, 하·폐수, 공업용수'까지 수열에너지 범위 대폭 넓힌다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-10",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156788582",
+      "has_attachment": false
+    },
+    "mcee_notice:1906100": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1906100",
+      "sequence": "11951",
+      "title": "2027년 국립공원의 날 기념 유공 정부포상 및 장관표창 후보자 공모",
+      "department": "자연공원과",
+      "author": "김예지",
+      "published_date": "2026-11-10",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1906100&boardMasterId=39",
+      "has_attachment": true
+    },
     "kepco_notice:2812": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -8719,7 +8779,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-10T03:29:02+00:00",
+  "last_acknowledged_check": "2026-11-10T11:42:50+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
