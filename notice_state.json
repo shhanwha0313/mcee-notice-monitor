@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-10T11:42:50+00:00",
+  "last_acknowledged_at": "2026-11-11T00:37:08+00:00",
   "seen": {
+    "korea_press_release:156788657": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156788657",
+      "sequence": "",
+      "title": "전국 겨울철새 서식지 100곳, 27년간의 생태기록으로 과학적 관리체계 구축",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-11",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156788657",
+      "has_attachment": false
+    },
+    "mcee_notice:1906260": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1906260",
+      "sequence": "11952",
+      "title": "「배출권선물 도입을 위한 배출권거래법령 마련 및 자본시장법 정합성 확보 연구」 입찰 공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-11-11",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1906260&boardMasterId=39",
+      "has_attachment": true
+    },
     "kepco_notice:2813": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -8779,7 +8803,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-10T11:42:50+00:00",
+  "last_acknowledged_check": "2026-11-11T00:37:08+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
