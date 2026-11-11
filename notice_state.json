@@ -4,8 +4,104 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-11T00:37:08+00:00",
+  "last_acknowledged_at": "2026-11-11T07:08:41+00:00",
   "seen": {
+    "kea_notice:24656": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24656",
+      "sequence": "1116",
+      "title": "2026년 마이크로그리드 구축(농공단지/캠퍼스) 2차 사업 공고",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-11-11",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24656",
+      "has_attachment": true
+    },
+    "korea_press_release:156788772": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156788772",
+      "sequence": "",
+      "title": "김성환 기후부 장관, 나주 에너지 특화도시 조성을 위해 현장 방문",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-11",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156788772",
+      "has_attachment": false
+    },
+    "korea_press_release:156788761": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156788761",
+      "sequence": "",
+      "title": "주민주도 재생에너지 확산… 김성환 기후부 장관, 햇빛소득마을 현장 방문",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-11",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156788761",
+      "has_attachment": false
+    },
+    "korea_press_release:156788732": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156788732",
+      "sequence": "",
+      "title": "제주에서 열대·아열대성 어류 연이어 발견… 기후변화와 남방계 어류 유입에 주목",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-11",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156788732",
+      "has_attachment": false
+    },
+    "korea_press_release:156788683": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156788683",
+      "sequence": "",
+      "title": "김성환 기후부 장관, 호남권 반도체 산단 전력·용수 공급 현장점검",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-11",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156788683",
+      "has_attachment": false
+    },
+    "mcee_notice:1906470": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1906470",
+      "sequence": "11954",
+      "title": "에너지기술개발과제 제재처분 사전통지 및 의견제출 요구에 대한 공시송달",
+      "department": "기후에너지 기술과",
+      "author": "박민우",
+      "published_date": "2026-11-11",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1906470&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1906310": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1906310",
+      "sequence": "11953",
+      "title": "2026년 제2차 AI 기반 마이크로그리드 구축 사업 공고",
+      "department": "분산에너지과",
+      "author": "김현규",
+      "published_date": "2026-11-11",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1906310&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1906280": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1906280",
+      "sequence": "공지",
+      "title": "병원급 가습기살균제피해관리센터 지정 공모",
+      "department": "환경피해구제과",
+      "author": "최보영",
+      "published_date": "2026-11-11",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1906280&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156788657": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -8803,7 +8899,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-11T00:37:08+00:00",
+  "last_acknowledged_check": "2026-11-11T07:08:41+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
