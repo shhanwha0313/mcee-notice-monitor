@@ -4,8 +4,56 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-13T07:51:32+00:00",
+  "last_acknowledged_at": "2026-11-15T15:51:36+00:00",
   "seen": {
+    "korea_press_release:156789258": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156789258",
+      "sequence": "",
+      "title": "국립공원공단, 겨울철 대설·한파 대비 안전관리 강화",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-15",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789258",
+      "has_attachment": false
+    },
+    "korea_press_release:156789257": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156789257",
+      "sequence": "",
+      "title": "생활화학제품 정보, 큰 글씨로 보고 휴대폰 카메라로 확인하세요",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-15",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789257",
+      "has_attachment": false
+    },
+    "korea_press_release:156789256": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156789256",
+      "sequence": "",
+      "title": "하나 된 뜻으로 함께 만드는 화학안전… 제7회 화학안전주간 개최",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-15",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789256",
+      "has_attachment": false
+    },
+    "korea_press_release:156789255": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156789255",
+      "sequence": "",
+      "title": "대규모 전력수요의 합리적 분산을 위한 전력계통영향평가 제도 본격 시행",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-15",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789255",
+      "has_attachment": false
+    },
     "kea_notice:24658": {
       "source_id": "kea_notice",
       "source_name": "한국에너지공단 공지사항",
@@ -9139,7 +9187,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-13T07:51:32+00:00",
+  "last_acknowledged_check": "2026-11-15T15:51:36+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
