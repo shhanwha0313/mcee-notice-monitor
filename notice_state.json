@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-15T15:51:36+00:00",
+  "last_acknowledged_at": "2026-11-16T00:57:45+00:00",
   "seen": {
+    "korea_press_release:156789277": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156789277",
+      "sequence": "",
+      "title": "국립생물자원관, 아세안 4개국과 생물다양성 공동연구의 길 넓힌다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-16",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789277",
+      "has_attachment": false
+    },
+    "korea_press_release:156789276": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156789276",
+      "sequence": "",
+      "title": "산업계 녹색화학 공모전 8개 기업 시상, '유해물질 원천 저감 노력' 산업계 확산 기대",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-16",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789276",
+      "has_attachment": false
+    },
     "korea_press_release:156789258": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -9187,7 +9211,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-15T15:51:36+00:00",
+  "last_acknowledged_check": "2026-11-16T00:57:45+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
