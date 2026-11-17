@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-17T02:03:52+00:00",
+  "last_acknowledged_at": "2026-11-17T10:38:03+00:00",
   "seen": {
+    "korea_policy_news:148975909": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148975909",
+      "sequence": "",
+      "title": "한국, '탄소시장연합' 회원국 공식 가입…\"탈탄소 녹색문명 선도\"",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-17",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148975909",
+      "has_attachment": false
+    },
+    "korea_policy_news:148975905": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148975905",
+      "sequence": "",
+      "title": "홍수·가뭄 대응 물관리 전면 개편…홍수예보 지점, 270곳으로 확대",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-17",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148975905",
+      "has_attachment": false
+    },
+    "korea_press_release:156789563": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156789563",
+      "sequence": "",
+      "title": "기후위기 시대, 홍수와 가뭄에도 흔들림 없는 물관리 체계 만든다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-17",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789563",
+      "has_attachment": false
+    },
     "kea_notice:24659": {
       "source_id": "kea_notice",
       "source_name": "한국에너지공단 공지사항",
@@ -9367,7 +9403,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-17T02:03:52+00:00",
+  "last_acknowledged_check": "2026-11-17T10:38:03+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
