@@ -4,8 +4,92 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-18T02:22:23+00:00",
+  "last_acknowledged_at": "2026-11-18T10:40:26+00:00",
   "seen": {
+    "kepco_notice:2815": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2815",
+      "sequence": "1,916",
+      "title": "한국전력공사 속초연수원 설악동 리모델링 설계공모 추가공지",
+      "department": "설계공모",
+      "author": "한국전력공사",
+      "published_date": "2026-11-18",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2815",
+      "has_attachment": true
+    },
+    "kea_notice:24660": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24660",
+      "sequence": "1118",
+      "title": "2026년 사회복지시설 전기화 사업 3차 공고",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-11-18",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24660",
+      "has_attachment": true
+    },
+    "korea_policy_news:148975995": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148975995",
+      "sequence": "",
+      "title": "한-호주, 전기화·청정에너지·산업 탈탄소 협력 강화",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-18",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148975995",
+      "has_attachment": false
+    },
+    "korea_press_release:156789804": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156789804",
+      "sequence": "",
+      "title": "2035년까지 전 세계 전기화 35% 목표, 라이즈 아시아로 이행 협력 본격화",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-18",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789804",
+      "has_attachment": false
+    },
+    "korea_press_release:156789738": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156789738",
+      "sequence": "",
+      "title": "방류수 수질관리도 인공지능으로 고도화",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-18",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789738",
+      "has_attachment": false
+    },
+    "mcee_notice:1908350": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1908350",
+      "sequence": "11967",
+      "title": "발전사업 양수인가 공고(용인열병합)",
+      "department": "열산업혁신과",
+      "author": "이한솔",
+      "published_date": "2026-11-18",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1908350&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1908250": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1908250",
+      "sequence": "11966",
+      "title": "국가하천(하천구역)의 자연공존지역 등록에 대한 이해관계자 의견수렴 공고",
+      "department": "자연생태정책과",
+      "author": "김송현",
+      "published_date": "2026-11-18",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1908250&boardMasterId=39",
+      "has_attachment": true
+    },
     "mcee_notice:1908070": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -9439,7 +9523,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-18T02:22:23+00:00",
+  "last_acknowledged_check": "2026-11-18T10:40:26+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
