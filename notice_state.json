@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-19T01:27:30+00:00",
+  "last_acknowledged_at": "2026-11-19T09:28:15+00:00",
   "seen": {
+    "korea_press_release:156789894": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156789894",
+      "sequence": "",
+      "title": "기후와 생물의 상호작용 연구할 융합형 미래 전문인재 키운다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-19",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789894",
+      "has_attachment": false
+    },
+    "korea_press_release:156789893": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156789893",
+      "sequence": "",
+      "title": "아프리카돼지열병(ASF) 차단 광역울타리 철거 올해 목표 달성… 야생동물 이동성 회복",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-19",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789893",
+      "has_attachment": false
+    },
+    "mcee_notice:1908630": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1908630",
+      "sequence": "11968",
+      "title": "「낙동강 유역 안전한 먹는 물 공급체계 구축사업(하류) 타당성조사 및 기본계획 수립 용역(보완)(I)」 입찰 공고(긴급)",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-11-19",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1908630&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156789829": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -9535,7 +9571,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-19T01:27:30+00:00",
+  "last_acknowledged_check": "2026-11-19T09:28:15+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
