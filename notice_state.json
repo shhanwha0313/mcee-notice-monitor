@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-20T01:13:32+00:00",
+  "last_acknowledged_at": "2026-11-20T09:08:05+00:00",
   "seen": {
+    "korea_policy_news:148976192": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148976192",
+      "sequence": "",
+      "title": "IEA \"한국, 재생에너지 보급계획 이행시 수입의존도·탄소배출 낮춰\"",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-20",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976192",
+      "has_attachment": false
+    },
+    "korea_press_release:156790061": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156790061",
+      "sequence": "",
+      "title": "과기정통부-기후부, AI 데이터센터 신속 구축을 위한 전력계통영향평가 제도 개선 추진",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-20",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790061",
+      "has_attachment": false
+    },
+    "kpx_notice:78557": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78557",
+      "sequence": "564",
+      "title": "한국전력거래소 2026년 임시총회 개최 공고",
+      "department": "기획실",
+      "author": "기획실",
+      "published_date": "2026-11-20",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78557&tag=&nPage=1",
+      "has_attachment": true
+    },
     "korea_press_release:156790017": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -9631,7 +9667,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-20T01:13:32+00:00",
+  "last_acknowledged_check": "2026-11-20T09:08:05+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
