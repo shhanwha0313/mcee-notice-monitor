@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-20T09:08:05+00:00",
+  "last_acknowledged_at": "2026-11-22T17:04:44+00:00",
   "seen": {
+    "kepco_notice:2826": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2826",
+      "sequence": "1,918",
+      "title": "(전자조달시스템) 개인정보 유출사실 안내",
+      "department": "안내",
+      "author": "한국전력공사",
+      "published_date": "2026-11-22",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2826",
+      "has_attachment": false
+    },
+    "kepco_notice:2823": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2823",
+      "sequence": "1,917",
+      "title": "(한전ON) 개인정보 유출사실 안내",
+      "department": "안내",
+      "author": "한국전력공사",
+      "published_date": "2026-11-22",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2823",
+      "has_attachment": false
+    },
+    "kepco_notice:2822": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2822",
+      "sequence": "1,916",
+      "title": "사이버 침해로 인한 개인정보 유출 관련 대국민 사과문",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-11-22",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2822",
+      "has_attachment": false
+    },
     "korea_policy_news:148976192": {
       "source_id": "korea_policy_news",
       "source_name": "정책브리핑 정책뉴스",
@@ -9667,7 +9703,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-20T09:08:05+00:00",
+  "last_acknowledged_check": "2026-11-22T17:04:44+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
