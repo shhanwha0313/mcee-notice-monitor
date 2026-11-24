@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-24T10:24:39+00:00",
+  "last_acknowledged_at": "2026-11-24T20:51:40+00:00",
   "seen": {
+    "kepco_notice:2829": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2829",
+      "sequence": "1,921",
+      "title": "선금관리시스템 서비스 일시중단 안내",
+      "department": "안내",
+      "author": "한국전력공사",
+      "published_date": "2026-11-24",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2829",
+      "has_attachment": false
+    },
+    "kepco_notice:2828": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2828",
+      "sequence": "1,920",
+      "title": "한국전력공사 동래지사 사옥 신축 설계공모 질의회신 및 추가공지",
+      "department": "설계공모",
+      "author": "한국전력공사",
+      "published_date": "2026-11-24",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2828",
+      "has_attachment": true
+    },
     "kea_notice:24661": {
       "source_id": "kea_notice",
       "source_name": "한국에너지공단 공지사항",
@@ -9943,7 +9967,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-24T10:24:39+00:00",
+  "last_acknowledged_check": "2026-11-24T20:51:40+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
