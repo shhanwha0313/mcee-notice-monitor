@@ -4,8 +4,92 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-24T00:18:37+00:00",
+  "last_acknowledged_at": "2026-11-24T10:24:39+00:00",
   "seen": {
+    "kea_notice:24661": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24661",
+      "sequence": "1119",
+      "title": "2026년도 에너지바우처 수급자 개인정보 제3자 제공사항 알림",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-11-24",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24661",
+      "has_attachment": false
+    },
+    "korea_press_release:156790605": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156790605",
+      "sequence": "",
+      "title": "한 총리, \"맑고 깨끗한 공기와 푸른 하늘, 국민의 삶에 꼭 필요\"",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-24",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790605",
+      "has_attachment": false
+    },
+    "korea_press_release:156790604": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156790604",
+      "sequence": "",
+      "title": "전기택시 전환 활성화 위해 기후부-국토부-택시업계 맞손",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-24",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790604",
+      "has_attachment": false
+    },
+    "korea_press_release:156790504": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156790504",
+      "sequence": "",
+      "title": "투명한 환경정보, 앞선 환경경영이 경쟁력… 우수기업 11곳 시상",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-24",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790504",
+      "has_attachment": false
+    },
+    "korea_press_release:156790503": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156790503",
+      "sequence": "",
+      "title": "인공지능 활용, 안전한 지하수 이용을 위한 관리 기반 다진다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-24",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790503",
+      "has_attachment": false
+    },
+    "mcee_notice:1909720": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1909720",
+      "sequence": "11978",
+      "title": "발전사업 양수인가 공고 (새만금 수상태양광 발전사업 등 2건)",
+      "department": "사무국",
+      "author": "박동춘",
+      "published_date": "2026-11-24",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1909720&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1909550": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1909550",
+      "sequence": "11977",
+      "title": "「건설기계등 전동화 시범개조 인프라 실증」 입찰 재공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-11-24",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1909550&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156790453": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -9859,7 +9943,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-24T00:18:37+00:00",
+  "last_acknowledged_check": "2026-11-24T10:24:39+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
