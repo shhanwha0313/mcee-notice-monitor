@@ -4,8 +4,80 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-25T04:06:40+00:00",
+  "last_acknowledged_at": "2026-11-25T14:16:03+00:00",
   "seen": {
+    "mcee_notice:1910320": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1910320",
+      "sequence": "11979",
+      "title": "2027년 한-스페인 에너지국제공동연구사업 신규지원대상 연구개발과제 공고",
+      "department": "기후에너지 기술과",
+      "author": "김덕형",
+      "published_date": "2026-11-26",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1910320&boardMasterId=39",
+      "has_attachment": true
+    },
+    "kepco_notice:2832": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2832",
+      "sequence": "1,924",
+      "title": "중소벤처 협력연구개발사업 접수과제 이의제기 공고(BK동영테크)",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-11-25",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2832",
+      "has_attachment": false
+    },
+    "kepco_notice:2831": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2831",
+      "sequence": "1,923",
+      "title": "「2027 핀란드 에너지 스타트업 글로벌 진출 프로그램」 참가기업 모집 공고 (~12.3)",
+      "department": "공모",
+      "author": "한국전력공사",
+      "published_date": "2026-11-25",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2831",
+      "has_attachment": true
+    },
+    "korea_fact_check:148976478": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148976478",
+      "sequence": "",
+      "title": "(설명) 정부는 미래 전력수급에 대해 국민들의 다양한 의견을 충분히 듣기 위해 공론화를 추진 중입니다.",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-25",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148976478",
+      "has_attachment": false
+    },
+    "korea_press_release:156790765": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156790765",
+      "sequence": "",
+      "title": "(참고) 동서울변환소 사업 협의서(안) 합의… 감일지구 주민투표 거쳐 최종 확정 예정",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-25",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790765",
+      "has_attachment": false
+    },
+    "korea_press_release:156790745": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156790745",
+      "sequence": "",
+      "title": "동물대체시험 전문인력 양성 정부·공공기관·대학이 함께 나선다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-25",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790745",
+      "has_attachment": false
+    },
     "kepco_notice:2830": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -10015,7 +10087,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-25T04:06:40+00:00",
+  "last_acknowledged_check": "2026-11-25T14:16:03+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
