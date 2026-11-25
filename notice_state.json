@@ -4,8 +4,56 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-24T20:51:40+00:00",
+  "last_acknowledged_at": "2026-11-25T04:06:40+00:00",
   "seen": {
+    "kepco_notice:2830": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2830",
+      "sequence": "1,922",
+      "title": "남부순환로 남서울중학교 일대 지중화 확정지역 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-11-25",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2830",
+      "has_attachment": true
+    },
+    "korea_press_release:156790705": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156790705",
+      "sequence": "",
+      "title": "\"공사장 소음부터 밭 옆 가로등까지\" 생활 속 환경분쟁, 이야기로 쉽게 푼다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-25",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790705",
+      "has_attachment": false
+    },
+    "korea_press_release:156790704": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156790704",
+      "sequence": "",
+      "title": "제31차 유엔기후변화협약 당사국총회가 남긴 과제, 국민과 함께 답을 찾다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-25",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790704",
+      "has_attachment": false
+    },
+    "korea_press_release:156790703": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156790703",
+      "sequence": "",
+      "title": "자동차 온실가스 전과정평가, 민관이 함께 준비한다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-25",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790703",
+      "has_attachment": false
+    },
     "kepco_notice:2829": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -9967,7 +10015,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-24T20:51:40+00:00",
+  "last_acknowledged_check": "2026-11-25T04:06:40+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
