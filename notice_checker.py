@@ -8,7 +8,7 @@ Python 표준 라이브러리만 사용한다. GitHub Actions에서 Telegram 발
 from __future__ import annotations
 
 import argparse
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
 from datetime import datetime, timezone
 import html
 from html.parser import HTMLParser
@@ -75,12 +75,21 @@ KEA_SOURCE_NAME = "한국에너지공단 공지사항"
 KEA_HOME = "https://www.energy.or.kr"
 KEA_LIST_URL = f"{KEA_HOME}/front/board/List2.do"
 
+KNREC_SOURCE_ID = "knrec_notice"
+KNREC_SOURCE_NAME = "한국에너지공단 재생에너지센터 공지사항"
+KNREC_HOME = "https://www.knrec.or.kr"
+KNREC_LIST_URL = f"{KNREC_HOME}/biz/pds/notice/list.do"
+KNREC_VIEW_URL = f"{KNREC_HOME}/biz/pds/notice/view.do"
+KNREC_TITLE_PREFIX = "재생에너지센터 | 자료실 | 알림/뉴스 | 공지사항 |"
+KNREC_MAX_TITLE_LOOKUPS = 10
+
 ALL_SOURCE_IDS = (
     SOURCE_ID,
     *(source["source_id"] for source in KOREA_SOURCES),
     KPX_SOURCE_ID,
     KEPCO_SOURCE_ID,
     KEA_SOURCE_ID,
+    KNREC_SOURCE_ID,
 )
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) "
@@ -702,6 +711,105 @@ def parse_kea_notices(page_html: str) -> list[Notice]:
     return parser.notices
 
 
+class KnrecNoticeParser(HTMLParser):
+    """재생에너지센터 공지사항 표를 읽는다.
+
+    열 구성: 번호(또는 '공지') | 진행여부 | 분류 | 제목 | 담당부서 | 등록일 |
+    첨부파일 | 조회수. 같은 페이지의 메일 구독 신청 표에는 view.do 링크가
+    없으므로 상세 링크가 있는 행만 공지로 인정한다.
+    """
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.in_row = False
+        self.in_cell = False
+        self.cells: list[str] = []
+        self.cell_parts: list[str] = []
+        self.notice_id = ""
+        self.has_attachment = False
+        self.notices: list[Notice] = []
+
+    def handle_starttag(
+        self, tag: str, attrs: list[tuple[str, str | None]]
+    ) -> None:
+        values = {key: (value or "") for key, value in attrs}
+        if tag == "tr":
+            self.in_row = True
+            self.cells = []
+            self.notice_id = ""
+            self.has_attachment = False
+        elif tag == "td" and self.in_row:
+            self.in_cell = True
+            self.cell_parts = []
+        elif tag == "a" and self.in_row:
+            href = html.unescape(values.get("href", ""))
+            if "view.do" in href and not self.notice_id:
+                ids = parse_qs(urlsplit(href).query).get("no", [])
+                if ids and ids[0].isdigit():
+                    self.notice_id = ids[0]
+            if "file_down(" in values.get("onclick", ""):
+                self.has_attachment = True
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == "td" and self.in_cell:
+            self.cells.append(normalize_text(" ".join(self.cell_parts)))
+            self.cell_parts = []
+            self.in_cell = False
+        elif tag == "tr" and self.in_row:
+            self._finish_row()
+            self.in_row = False
+
+    def handle_data(self, data: str) -> None:
+        if self.in_row and self.in_cell:
+            self.cell_parts.append(data)
+
+    def _finish_row(self) -> None:
+        if not self.notice_id or len(self.cells) < 6:
+            return
+        title = self.cells[3]
+        published_date = self.cells[5].replace(".", "-")
+        if not title or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", published_date):
+            return
+        self.notices.append(
+            Notice(
+                source_id=KNREC_SOURCE_ID,
+                source_name=KNREC_SOURCE_NAME,
+                notice_id=self.notice_id,
+                sequence=self.cells[0] or "공지",
+                title=title,
+                department=self.cells[4],
+                author="한국에너지공단 재생에너지센터",
+                published_date=published_date,
+                url=f"{KNREC_VIEW_URL}?" + urlencode({"no": self.notice_id}),
+                has_attachment=self.has_attachment,
+            )
+        )
+
+
+def parse_knrec_notices(page_html: str) -> list[Notice]:
+    parser = KnrecNoticeParser()
+    parser.feed(page_html)
+    unique: dict[str, Notice] = {}
+    for notice in parser.notices:
+        unique.setdefault(notice.notice_id, notice)
+    return list(unique.values())
+
+
+def is_truncated_title(title: str) -> bool:
+    return title.endswith("...") or title.endswith("…")
+
+
+def parse_knrec_detail_title(page_html: str) -> str:
+    """상세 페이지 <title>에서 전체 제목을 꺼낸다. 실패 시 빈 문자열."""
+    match = re.search(r"<title>(.*?)</title>", page_html, re.S | re.I)
+    if not match:
+        return ""
+    value = normalize_text(match.group(1))
+    if not value.startswith(KNREC_TITLE_PREFIX):
+        return ""
+    return value[len(KNREC_TITLE_PREFIX):].strip()
+
+
 def make_ssl_context(ca_bundle: str = "") -> Any:
     import ssl
 
@@ -902,6 +1010,45 @@ def fetch_kea_notices(monitor_config: dict[str, Any]) -> list[Notice]:
     )
 
 
+def fetch_knrec_notices(monitor_config: dict[str, Any]) -> list[Notice]:
+    """목록 1페이지(상단 고정 공지 + 최신 일반 공지 10건)를 수집한다.
+
+    목록에서 '...'으로 잘린 제목은 상세 페이지 제목으로 보완하며, 보완에
+    실패해도 수집 자체는 실패로 처리하지 않는다.
+    """
+    notices = fetch_institution_page(
+        monitor_config, KNREC_LIST_URL, parse_knrec_notices, KNREC_SOURCE_NAME
+    )
+    timeout_seconds = max(
+        5, int(monitor_config.get("request_timeout_seconds", 25))
+    )
+    ssl_context = make_ssl_context(str(monitor_config.get("ca_bundle", "")))
+    completed: list[Notice] = []
+    lookups = 0
+    for notice in notices:
+        if is_truncated_title(notice.title) and lookups < KNREC_MAX_TITLE_LOOKUPS:
+            lookups += 1
+            try:
+                full_title = parse_knrec_detail_title(
+                    fetch_text(
+                        notice.url,
+                        timeout_seconds=timeout_seconds,
+                        retries=1,
+                        ssl_context=ssl_context,
+                    )
+                )
+                if full_title:
+                    notice = replace(notice, title=full_title)
+            except Exception as exc:
+                print(
+                    f"재생에너지센터 전체 제목 확인 실패(목록 제목 사용): "
+                    f"{notice.notice_id}: {exc}",
+                    file=sys.stderr,
+                )
+        completed.append(notice)
+    return completed
+
+
 def collect_notices(monitor_config: dict[str, Any]) -> dict[str, Any]:
     """출처별로 수집한다. 한 출처의 실패가 다른 출처를 막지 않는다."""
     collectors: list[tuple[str, str, Any]] = [
@@ -919,6 +1066,7 @@ def collect_notices(monitor_config: dict[str, Any]) -> dict[str, Any]:
         (KPX_SOURCE_ID, KPX_SOURCE_NAME, fetch_kpx_notices),
         (KEPCO_SOURCE_ID, KEPCO_SOURCE_NAME, fetch_kepco_notices),
         (KEA_SOURCE_ID, KEA_SOURCE_NAME, fetch_kea_notices),
+        (KNREC_SOURCE_ID, KNREC_SOURCE_NAME, fetch_knrec_notices),
     ]
     unique: dict[str, Notice] = {}
     successful_source_ids: list[str] = []
