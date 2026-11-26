@@ -69,7 +69,75 @@ KEA_SAMPLE_HTML = """
 """
 
 
+KNREC_SAMPLE_HTML = """
+<table><caption>메일 구독 신청</caption><tbody>
+<tr><th>이메일</th><td colspan="3"><input type="text" id="EMAIL"></td></tr>
+<tr><th>소속</th><td colspan="3"><span>민간</span></td></tr>
+</tbody></table>
+<table>
+<caption>공지사항 리스트 관련된 표로 번호, 진행여부, 분류, 제목, 담당부서, 등록일, 첨부파일, 조회수로 구성되어있다.</caption>
+<thead><tr><th>번호</th><th>진행여부</th><th>분류</th><th>제목</th><th>담당부서</th><th>등록일</th><th>첨부파일</th><th>조회수</th></tr></thead>
+<tbody>
+<tr> <td><span class="table_noti_txt" style="text-align:center">공지</span><!-- <font color="red"><b>[공지]</b></font> --></td>
+<td><a href="./view.do?no=7303">진행</a></td> <td>[안내]</td>
+<td class="left"> <a href="./view.do?no=7303">
+ 2026년 하반기 육상풍력 고정가격계약 경쟁입찰 종합설명회 안내 </a> </td>
+<td> <a href="./view.do?no=7303"> RPS사업처 </a> </td> <td> 2026-11-25 </td>
+<td> <a href="javascript:;" class="ico_hwp" onclick="file_down('7303','1','notice')"><span>한글파일</span></a> </td>
+<td> 401 </td> </tr>
+<tr> <td><span class="table_noti_txt" style="text-align:center">공지</span></td>
+<td><a href="./view.do?no=6864">진행</a></td> <td>[안내]</td>
+<td class="left"> <a href="./view.do?no=6864"> 신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법 시행령 개정(예정)에 따른 공공건축물 재생에... </a> </td>
+<td> <a href="./view.do?no=6864"> 재생지원사업처 </a> </td> <td> 2026-08-05 </td> <td> </td> <td> 13169 </td> </tr>
+<tr> <td>499</td> <td><a href="./view.do?no=7223">종료</a></td>
+<td style="text-align:center">[안내]</td>
+<td style="text-align:left"><a href="./view.do?no=7223"> 태양광 수용성 관련 2차 설문조사 안내 </a></td>
+<td><a href="./view.do?no=7223">태양광기획처</a></td> <td> 2026-10-19 </td> <td> </td> <td> 3299 </td> </tr>
+</tbody></table>
+"""
+
+KNREC_DETAIL_HTML = """
+<html><head><title>재생에너지센터 | 자료실 | 알림/뉴스 | 공지사항 | 신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법 시행령 개정(예정)에 따른 공공건축물 재생에너지 설치의무화 제도 관련 안내(연료전지 제외)</title></head><body></body></html>
+"""
+
+
 class NoticeCheckerTests(unittest.TestCase):
+    def test_parse_knrec_notice(self) -> None:
+        notices = checker.parse_knrec_notices(KNREC_SAMPLE_HTML)
+        self.assertEqual(["7303", "6864", "7223"], [n.notice_id for n in notices])
+        first = notices[0]
+        self.assertEqual(checker.KNREC_SOURCE_ID, first.source_id)
+        self.assertEqual("공지", first.sequence)
+        self.assertEqual(
+            "2026년 하반기 육상풍력 고정가격계약 경쟁입찰 종합설명회 안내",
+            first.title,
+        )
+        self.assertEqual("RPS사업처", first.department)
+        self.assertEqual("2026-11-25", first.published_date)
+        self.assertEqual(
+            "https://www.knrec.or.kr/biz/pds/notice/view.do?no=7303", first.url
+        )
+        self.assertTrue(first.has_attachment)
+        regular = notices[2]
+        self.assertEqual("499", regular.sequence)
+        self.assertEqual("태양광기획처", regular.department)
+        self.assertFalse(regular.has_attachment)
+        self.assertTrue(checker.is_truncated_title(notices[1].title))
+        self.assertFalse(checker.is_truncated_title(first.title))
+
+    def test_parse_knrec_detail_title(self) -> None:
+        self.assertEqual(
+            "신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법 시행령 개정(예정)에 "
+            "따른 공공건축물 재생에너지 설치의무화 제도 관련 안내(연료전지 제외)",
+            checker.parse_knrec_detail_title(KNREC_DETAIL_HTML),
+        )
+        self.assertEqual(
+            "", checker.parse_knrec_detail_title("<title>다른 페이지</title>")
+        )
+
+    def test_knrec_registered_as_source(self) -> None:
+        self.assertIn(checker.KNREC_SOURCE_ID, checker.ALL_SOURCE_IDS)
+
     def test_parse_notice_table(self) -> None:
         notices = checker.parse_mcee_notices(SAMPLE_HTML)
         self.assertEqual(2, len(notices))
