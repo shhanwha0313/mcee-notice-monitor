@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-26T15:44:04+00:00",
+  "last_acknowledged_at": "2026-11-27T00:32:05+00:00",
   "seen": {
+    "korea_press_release:156791101": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156791101",
+      "sequence": "",
+      "title": "기업 자연자본 영향 공개 기준 구체화… 자연자본공시 지원연합에서 해법 모색",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-27",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791101",
+      "has_attachment": false
+    },
+    "korea_press_release:156791100": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156791100",
+      "sequence": "",
+      "title": "생성형 인공지능 시대 시험 공정성 지킨다… 기후부, 부정행위 차단 총력",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-27",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791100",
+      "has_attachment": false
+    },
+    "korea_press_release:156791125": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156791125",
+      "sequence": "",
+      "title": "(참고) ESS 중앙계약시장 14개소 선정",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-26",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791125",
+      "has_attachment": false
+    },
     "kepco_notice:2835": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -10255,7 +10291,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-26T15:44:04+00:00",
+  "last_acknowledged_check": "2026-11-27T00:32:05+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
