@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-29T16:29:40+00:00",
+  "last_acknowledged_at": "2026-11-29T22:52:33+00:00",
   "seen": {
+    "korea_press_release:156791328": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156791328",
+      "sequence": "",
+      "title": "국가생물종목록 6만 2,604종 통계, 그림과 도표로 한눈에 본다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-30",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791328",
+      "has_attachment": false
+    },
     "korea_press_release:156791279": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -10387,7 +10399,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-29T16:29:40+00:00",
+  "last_acknowledged_check": "2026-11-29T22:52:33+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
