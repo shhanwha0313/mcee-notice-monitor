@@ -4,8 +4,104 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-11-29T22:52:33+00:00",
+  "last_acknowledged_at": "2026-11-30T04:08:53+00:00",
   "seen": {
+    "kea_notice:24664": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24664",
+      "sequence": "1122",
+      "title": "KEA 사옥 지방이전 차입금 대환금리 제안 공모 안내",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-11-30",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24664",
+      "has_attachment": true
+    },
+    "korea_press_release:156791447": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156791447",
+      "sequence": "",
+      "title": "환경성 표시·광고 기준, 한 곳에서 확인하세요",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-30",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791447",
+      "has_attachment": false
+    },
+    "korea_press_release:156791446": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156791446",
+      "sequence": "",
+      "title": "석탄발전 전환 과정의 고용안전과 발전산업의 미래를 위한 대화기구 출범",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-30",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791446",
+      "has_attachment": false
+    },
+    "korea_press_release:156791445": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156791445",
+      "sequence": "",
+      "title": "12월 멸종위기 야생생물로 붉은박쥐 선정",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-30",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791445",
+      "has_attachment": false
+    },
+    "korea_press_release:156791444": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156791444",
+      "sequence": "",
+      "title": "수자원 광역관측을 위한 차세대중형위성 5호 상세설계 점검",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-11-30",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791444",
+      "has_attachment": false
+    },
+    "mcee_notice:1911400": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1911400",
+      "sequence": "11985",
+      "title": "「전열교환기 필터 내 화학물질의 유해성 및 위해성 검토 연구」 입찰 재공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-11-30",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1911400&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1910890": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1910890",
+      "sequence": "11984",
+      "title": "환경성 표시·광고 가이드라인",
+      "department": "기후에너지 환경교육팀",
+      "author": "성대용",
+      "published_date": "2026-11-30",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1910890&boardMasterId=39",
+      "has_attachment": true
+    },
+    "kepco_notice:2827": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2827",
+      "sequence": "1,916",
+      "title": "한전KDN(주) 비상임이사 후보자 모집 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-11-24",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2827",
+      "has_attachment": true
+    },
     "korea_press_release:156791328": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -10399,7 +10495,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-11-29T22:52:33+00:00",
+  "last_acknowledged_check": "2026-11-30T04:08:53+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
