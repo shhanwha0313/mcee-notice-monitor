@@ -4,8 +4,104 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-03T04:15:35+00:00",
+  "last_acknowledged_at": "2026-12-04T05:32:06+00:00",
   "seen": {
+    "korea_press_release:156792288": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156792288",
+      "sequence": "",
+      "title": "유해성에 맞게 개정된 취급시설 기준… 해설서로 이해부터 현장 적용까지 더 쉽게",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-04",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792288",
+      "has_attachment": false
+    },
+    "mcee_notice:1913480": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1913480",
+      "sequence": "11995",
+      "title": "「자연발생석면 영향조사(Ⅳ)」 입찰 재공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-12-04",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1913480&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1913340": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1913340",
+      "sequence": "11994",
+      "title": "「2027년 이지업(e-知 UP) 서비스」 입찰 재공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-12-04",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1913340&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1913330": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1913330",
+      "sequence": "11993",
+      "title": "「낙동강 유역 안전한 먹는 물 공급체계 구축사업(하류) 타당성조사 및 기본계획 수립 용역(보완)(I)」입찰 재공고(긴급)",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-12-04",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1913330&boardMasterId=39",
+      "has_attachment": true
+    },
+    "kepco_notice:2849": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2849",
+      "sequence": "1,927",
+      "title": "[2026년 하반기 대졸수준 채용] 예비합격자 명단 게시, 채용서류 반환 및 이의신청 안내",
+      "department": "안내",
+      "author": "한국전력공사",
+      "published_date": "2026-12-03",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2849",
+      "has_attachment": true
+    },
+    "korea_policy_news:148977139": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148977139",
+      "sequence": "",
+      "title": "첨단산업 전력·용수망 확충…전기차 지원 43만 대로 확대",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-03",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977139",
+      "has_attachment": false
+    },
+    "mcee_notice:1913180": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1913180",
+      "sequence": "11992",
+      "title": "실내환경관리센터 지정 공고",
+      "department": "환경보건정책과",
+      "author": "신현빈",
+      "published_date": "2026-12-03",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1913180&boardMasterId=39",
+      "has_attachment": true
+    },
+    "kepco_notice:2847": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2847",
+      "sequence": "1,925",
+      "title": "'26년 녹색프리미엄 다년도 입찰 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-12-02",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2847",
+      "has_attachment": true
+    },
     "kepco_notice:2848": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -10915,7 +11011,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-03T04:15:35+00:00",
+  "last_acknowledged_check": "2026-12-04T05:32:06+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
