@@ -4,8 +4,68 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-04T05:32:06+00:00",
+  "last_acknowledged_at": "2026-12-06T19:14:29+00:00",
   "seen": {
+    "mcee_notice:1913520": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1913520",
+      "sequence": "11997",
+      "title": "「지구적 기후 거버넌스 정책체계 연구」입찰 재공고",
+      "department": "운영지원과",
+      "author": "윤신영",
+      "published_date": "2026-12-07",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1913520&boardMasterId=39",
+      "has_attachment": true
+    },
+    "korea_press_release:156792443": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156792443",
+      "sequence": "",
+      "title": "유엔 물 회의서 물 외교의 지평 넓히고, 중동 녹색산업 수주 지원도 함께 나선다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-06",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792443",
+      "has_attachment": false
+    },
+    "korea_press_release:156792442": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156792442",
+      "sequence": "",
+      "title": "화성 불법매립 '구속 송치' 이어 연천도 적발… 업체 관계자 등 8명 추가 송치",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-06",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792442",
+      "has_attachment": false
+    },
+    "korea_press_release:156792441": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156792441",
+      "sequence": "",
+      "title": "섬마을 물 걱정 덜어줄 덕적도 지하수저류댐, 시범운영 시작",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-06",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792441",
+      "has_attachment": false
+    },
+    "kepco_notice:2839": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2839",
+      "sequence": "1,921",
+      "title": "154kV 여수-소라 기설송전선로 권원확보사업<2차> 보상협의(공시송달) 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-11-27",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2839",
+      "has_attachment": true
+    },
     "korea_press_release:156792288": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -11011,7 +11071,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-04T05:32:06+00:00",
+  "last_acknowledged_check": "2026-12-06T19:14:29+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
