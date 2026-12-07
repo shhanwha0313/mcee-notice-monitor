@@ -4,8 +4,80 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-07T01:28:52+00:00",
+  "last_acknowledged_at": "2026-12-07T10:30:11+00:00",
   "seen": {
+    "kepco_notice:2853": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2853",
+      "sequence": "1,929",
+      "title": "중소벤처 협력연구개발사업 접수과제 이의제기 공고 기간연장(BK동영테크)",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-12-07",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2853",
+      "has_attachment": false
+    },
+    "korea_press_release:156792579": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156792579",
+      "sequence": "",
+      "title": "재생에너지 100GW, 지역이 함께 뛴다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-07",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792579",
+      "has_attachment": false
+    },
+    "korea_press_release:156792559": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156792559",
+      "sequence": "",
+      "title": "섬진강의 아름다운 자연과 생태를 사진 속에 담다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-07",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792559",
+      "has_attachment": false
+    },
+    "korea_press_release:156792558": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156792558",
+      "sequence": "",
+      "title": "녹색제품 시장 확대, 산업의 녹색전환과 국민의 녹색생활 이끈다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-07",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792558",
+      "has_attachment": false
+    },
+    "korea_press_release:156792557": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156792557",
+      "sequence": "",
+      "title": "내년부터 유럽연합 탄소국경조정제도 비용 부담… 정부, 기업지원 위해 제14차 합동 설명회 개최",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-07",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792557",
+      "has_attachment": false
+    },
+    "mcee_notice:1913760": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1913760",
+      "sequence": "11999",
+      "title": "기후부 정보화기본계획 수립 관련 설문조사(~12.18. 금)",
+      "department": "정보화담당관",
+      "author": "노광일",
+      "published_date": "2026-12-07",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1913760&boardMasterId=39",
+      "has_attachment": false
+    },
     "kepco_notice:2851": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -11119,7 +11191,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-07T01:28:52+00:00",
+  "last_acknowledged_check": "2026-12-07T10:30:11+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
