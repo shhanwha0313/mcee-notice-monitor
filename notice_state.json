@@ -4,8 +4,56 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-06T19:14:29+00:00",
+  "last_acknowledged_at": "2026-12-07T01:28:52+00:00",
   "seen": {
+    "kepco_notice:2851": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2851",
+      "sequence": "1,929",
+      "title": "2026. 11월 구역전기사업자 부하시간대별 역송단가(SMP)",
+      "department": "단가",
+      "author": "한국전력공사",
+      "published_date": "2026-12-07",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2851",
+      "has_attachment": false
+    },
+    "korea_press_release:156792521": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156792521",
+      "sequence": "",
+      "title": "녹색사회로의 전환과 국민안전에 기여한 우수성과 11건에 3차 특별포상",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-07",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792521",
+      "has_attachment": false
+    },
+    "korea_press_release:156792471": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156792471",
+      "sequence": "",
+      "title": "국립생물자원관, 자생생물 연구성과로 양조 산업에 활력",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-07",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792471",
+      "has_attachment": false
+    },
+    "mcee_notice:1913720": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1913720",
+      "sequence": "11998",
+      "title": "「살생물제 안전관리제도 개선방안 마련 연구(Ⅱ) 용역」 입찰 공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-12-07",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1913720&boardMasterId=39",
+      "has_attachment": true
+    },
     "mcee_notice:1913520": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -11071,7 +11119,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-06T19:14:29+00:00",
+  "last_acknowledged_check": "2026-12-07T01:28:52+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
