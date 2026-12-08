@@ -4,8 +4,128 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-07T10:30:11+00:00",
+  "last_acknowledged_at": "2026-12-08T10:51:00+00:00",
   "seen": {
+    "kepco_notice:2855": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2855",
+      "sequence": "1,930",
+      "title": "2026년 계통연계형 태양광 인버터 시험비용 지원사업 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-12-08",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2855",
+      "has_attachment": true
+    },
+    "korea_policy_news:148977493": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148977493",
+      "sequence": "",
+      "title": "햇빛소득마을, 전력망 우선 접속 가능…12월 16일부터 시행",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-08",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977493",
+      "has_attachment": false
+    },
+    "korea_press_release:156792793": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156792793",
+      "sequence": "",
+      "title": "(참고) 동서울변환소 증설사업 협의서안 부결",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-08",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792793",
+      "has_attachment": false
+    },
+    "korea_press_release:156792765": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156792765",
+      "sequence": "",
+      "title": "물과 에너지 융합으로… 국민의 삶을 더 이롭게",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-08",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792765",
+      "has_attachment": false
+    },
+    "korea_press_release:156792726": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156792726",
+      "sequence": "",
+      "title": "야생포유류 삵에서 검출된 고병원성 조류인플루엔자 바이러스 분석결과 공개",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-08",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792726",
+      "has_attachment": false
+    },
+    "mcee_notice:1914240": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1914240",
+      "sequence": "12000",
+      "title": "재생에너지 출력기준 자율접속제도 시범사업 (재)공모",
+      "department": "계통운영혁신과",
+      "author": "신동혁",
+      "published_date": "2026-12-08",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1914240&boardMasterId=39",
+      "has_attachment": true
+    },
+    "kepco_notice:2852": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2852",
+      "sequence": "1,928",
+      "title": "서대문구 연희동 446-27 일원 지중화 확정지역 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-12-07",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2852",
+      "has_attachment": true
+    },
+    "kepco_notice:2850": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2850",
+      "sequence": "1,926",
+      "title": "2026년 11월 SMP 단가",
+      "department": "단가",
+      "author": "한국전력공사",
+      "published_date": "2026-12-07",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2850",
+      "has_attachment": false
+    },
+    "korea_fact_check:148977432": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148977432",
+      "sequence": "",
+      "title": "(설명) 기후부의 조직개편 안은 관계부처 협의 중으로 확정된 바가 없습니다.",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-07",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977432",
+      "has_attachment": false
+    },
+    "korea_fact_check:148977431": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148977431",
+      "sequence": "",
+      "title": "(설명) '27 재생에너지 예산, '26년보다 58% 증가",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-07",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977431",
+      "has_attachment": false
+    },
     "kepco_notice:2853": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -11191,7 +11311,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-07T10:30:11+00:00",
+  "last_acknowledged_check": "2026-12-08T10:51:00+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
