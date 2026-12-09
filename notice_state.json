@@ -4,8 +4,104 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-08T22:20:17+00:00",
+  "last_acknowledged_at": "2026-12-09T07:06:02+00:00",
   "seen": {
+    "kepco_notice:2857": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2857",
+      "sequence": "1,933",
+      "title": "중소기업 AI 전환선도를 위한 AX 역량 강화 프로그램 참여기업 모집 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-12-09",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2857",
+      "has_attachment": true
+    },
+    "korea_press_release:156792906": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156792906",
+      "sequence": "",
+      "title": "국립공원공단, 에너지 자립마을 조성 추진",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-09",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792906",
+      "has_attachment": false
+    },
+    "korea_press_release:156792859": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156792859",
+      "sequence": "",
+      "title": "2026년도 2차 태양광 경쟁입찰 공고",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-09",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792859",
+      "has_attachment": false
+    },
+    "mcee_notice:1914650": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1914650",
+      "sequence": "12003",
+      "title": "2026년도 아동·청소년 관련기관 대상 성범죄 경력자 점검·확인결과 공개",
+      "department": "운영지원과",
+      "author": "김선혜",
+      "published_date": "2026-12-09",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1914650&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1914580": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1914580",
+      "sequence": "12002",
+      "title": "신기술인증(제548호) 유효기간 연장 평가결과",
+      "department": "환경정책 기술담당관",
+      "author": "이상범",
+      "published_date": "2026-12-09",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1914580&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1914560": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1914560",
+      "sequence": "12001",
+      "title": "「탈탄소 시대 준비를 위한 중장기 에너지 정책 방향 수립 연구」 입찰 공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-12-09",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1914560&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1914550": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1914550",
+      "sequence": "12000",
+      "title": "「수도법」해설서 마련 및 수도정책 환경변화에 따른 개정방안 연구 입찰 공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-12-09",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1914550&boardMasterId=39",
+      "has_attachment": true
+    },
+    "kepco_notice:2854": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2854",
+      "sequence": "1,930",
+      "title": "경상북도 영양군 「 영양 북세천 ~ 동부천 수로 구조물 지중화사업」 확정지역 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-12-08",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2854",
+      "has_attachment": true
+    },
     "korea_press_release:156792838": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -11323,7 +11419,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-08T22:20:17+00:00",
+  "last_acknowledged_check": "2026-12-09T07:06:02+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
