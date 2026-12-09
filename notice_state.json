@@ -4,8 +4,80 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-09T07:06:02+00:00",
+  "last_acknowledged_at": "2026-12-09T22:22:38+00:00",
   "seen": {
+    "korea_press_release:156793049": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156793049",
+      "sequence": "",
+      "title": "섬·연안 야생생물 기능성 소재은행 문연다… 항산화 등 효능별로 맞춤 분양",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-10",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793049",
+      "has_attachment": false
+    },
+    "kepco_notice:2856": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2856",
+      "sequence": "1,931",
+      "title": "한전 재직자/퇴직자 증명서 발급관련 안내 (2026.11.24 ~ 별도 안내 시까지)",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-12-09",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2856",
+      "has_attachment": false
+    },
+    "korea_policy_news:148977599": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148977599",
+      "sequence": "",
+      "title": "2036년 폐기물 순환이용률 82.1%로…매립률은 절반으로 낮춘다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-09",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977599",
+      "has_attachment": false
+    },
+    "korea_fact_check:148977585": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148977585",
+      "sequence": "",
+      "title": "(설명) 정부는 안정적 전력공급을 최우선으로 에너지 대전환과 첨단산업 지원에 힘쓰고 있음",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-09",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977585",
+      "has_attachment": false
+    },
+    "korea_press_release:156792994": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156792994",
+      "sequence": "",
+      "title": "무채굴·순환으로 새로운 녹색문명 설계, 대한민국 '순환경제' 10년 대계(大計) 가동",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-09",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792994",
+      "has_attachment": false
+    },
+    "korea_press_release:156792993": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156792993",
+      "sequence": "",
+      "title": "제2차 격년투명성보고서(BTR) 국가기후위기대응위원회 심의·의결",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-09",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792993",
+      "has_attachment": false
+    },
     "kepco_notice:2857": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -11419,7 +11491,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-09T07:06:02+00:00",
+  "last_acknowledged_check": "2026-12-09T22:22:38+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
