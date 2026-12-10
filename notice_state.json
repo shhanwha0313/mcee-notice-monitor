@@ -4,8 +4,92 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-09T22:22:38+00:00",
+  "last_acknowledged_at": "2026-12-10T10:46:57+00:00",
   "seen": {
+    "kepco_notice:2861": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2861",
+      "sequence": "1,932",
+      "title": "하동군 「진교시장(진교리 302-4)」 지중화 확정지역 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-12-10",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2861",
+      "has_attachment": true
+    },
+    "korea_press_release:156793118": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156793118",
+      "sequence": "",
+      "title": "(참고) 원전 공론화위원회, 사흘간 시민참여단 숙의토론회 개최",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-10",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793118",
+      "has_attachment": false
+    },
+    "mcee_notice:1915160": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1915160",
+      "sequence": "12007",
+      "title": "2027년도 환경기술개발사업 추진계획 예고",
+      "department": "환경정책 기술담당관",
+      "author": "심효진",
+      "published_date": "2026-12-10",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1915160&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1915010": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1915010",
+      "sequence": "12006",
+      "title": "기후에너지환경부 재생에너지정책심의회 청년위원 공개모집 공고",
+      "department": "재생에너지 정책과",
+      "author": "고진희",
+      "published_date": "2026-12-10",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1915010&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1914950": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1914950",
+      "sequence": "12005",
+      "title": "에너지기술개발과제 환수금/제재부가금 체납사실 및 재산압류 공시송달 공고",
+      "department": "기후에너지 기술과",
+      "author": "석재원",
+      "published_date": "2026-12-10",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1914950&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1914870": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1914870",
+      "sequence": "12004",
+      "title": "2026회계연도 온실가스감축인지 결산서 및 기금결산서 작성지침 개정ㆍ배포",
+      "department": "기후에너지 재정과",
+      "author": "이창환",
+      "published_date": "2026-12-10",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1914870&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1914860": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1914860",
+      "sequence": "공지",
+      "title": "2026회계연도 온실가스감축인지 결산서 및 기금결산서 작성지침 개정ㆍ배포",
+      "department": "기후에너지재정과",
+      "author": "이창환",
+      "published_date": "2026-12-10",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1914860&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156793049": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -11491,7 +11575,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-09T22:22:38+00:00",
+  "last_acknowledged_check": "2026-12-10T10:46:57+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
