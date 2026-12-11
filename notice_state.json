@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-11T04:20:19+00:00",
+  "last_acknowledged_at": "2026-12-11T21:21:47+00:00",
   "seen": {
+    "korea_fact_check:148977782": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148977782",
+      "sequence": "",
+      "title": "(설명) 시민참여 토론회를 계획된 일정에 따라 충실히 진행하고 있습니다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-11",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977782",
+      "has_attachment": false
+    },
     "korea_press_release:156793291": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -11635,7 +11647,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-11T04:20:19+00:00",
+  "last_acknowledged_check": "2026-12-11T21:21:47+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
