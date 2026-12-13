@@ -4,8 +4,116 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-11T21:21:47+00:00",
+  "last_acknowledged_at": "2026-12-13T18:23:56+00:00",
   "seen": {
+    "korea_press_release:156793479": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156793479",
+      "sequence": "",
+      "title": "전기설비 안전성 강화 및 에너지산업 변화 대응을 위해 기술기준 제·개정 추진",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-13",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793479",
+      "has_attachment": false
+    },
+    "korea_press_release:156793478": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156793478",
+      "sequence": "",
+      "title": "다회용기 지원 성과는 나누고, 지역 우수사례는 전국으로 확산",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-13",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793478",
+      "has_attachment": false
+    },
+    "korea_press_release:156793477": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156793477",
+      "sequence": "",
+      "title": "신규 액화천연가스(LNG) 열병합발전소 선정을 위한 용량시장 본입찰 추진",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-13",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793477",
+      "has_attachment": false
+    },
+    "kepco_notice:2866": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2866",
+      "sequence": "1,934",
+      "title": "\"345kV 화성-서서울 기설송전선로 권원확보사업\" 편입토지 보상협의요청 안내 공고(공시송달)",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-12-11",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2866",
+      "has_attachment": true
+    },
+    "kepco_notice:2865": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2865",
+      "sequence": "1,933",
+      "title": "\"154kV안산-반월 기설송전선로 권원확보사업<2차>\" 편입토지 보상협의요청 안내 공고(공시송달)",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-12-11",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2865",
+      "has_attachment": true
+    },
+    "kepco_notice:2864": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2864",
+      "sequence": "1,932",
+      "title": "\"154kV 서서울2-소래 기설송전선로 권원확보사업\" 편입토지 보상협의요청 안내 공고(공시송달)",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-12-11",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2864",
+      "has_attachment": true
+    },
+    "kepco_notice:2863": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2863",
+      "sequence": "1,931",
+      "title": "\"345kV 곤지암-신충주 기설송전선로 권원확보사업<5차>\" 편입토지 보상협의요청 안내 공고(공시송달)",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-12-11",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2863",
+      "has_attachment": true
+    },
+    "kepco_notice:2862": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2862",
+      "sequence": "1,930",
+      "title": "\"345kV 곤지암-신충주 기설송전선로 권원확보사업<2차>\" 편입토지 보상협의요청 안내 공고(공시송달)",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-12-11",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2862",
+      "has_attachment": true
+    },
+    "kepco_notice:2859": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2859",
+      "sequence": "1,928",
+      "title": "남서울지역 3개 기설송전선로 권원확보사업 보상협의(공시송달) 공고",
+      "department": "공고",
+      "author": "한국전력공사",
+      "published_date": "2026-12-10",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2859",
+      "has_attachment": true
+    },
     "korea_fact_check:148977782": {
       "source_id": "korea_fact_check",
       "source_name": "정책브리핑 사실은 이렇습니다",
@@ -11647,7 +11755,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-11T21:21:47+00:00",
+  "last_acknowledged_check": "2026-12-13T18:23:56+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
