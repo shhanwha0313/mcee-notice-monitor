@@ -4,8 +4,56 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-13T18:23:56+00:00",
+  "last_acknowledged_at": "2026-12-14T08:15:10+00:00",
   "seen": {
+    "kea_notice:24666": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24666",
+      "sequence": "1123",
+      "title": "2026년 제2차 AI 기반 마이크로그리드 구축 사업 수정 공고",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-12-14",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24666",
+      "has_attachment": true
+    },
+    "korea_press_release:156793671": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156793671",
+      "sequence": "",
+      "title": "금강홍수통제소 새단장, 미래형 홍수재난 대응체계로 새로운 도약",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-14",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793671",
+      "has_attachment": false
+    },
+    "korea_press_release:156793622": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156793622",
+      "sequence": "",
+      "title": "낙동강 상류 복류수 실증실험 결과를 대구 시민과 직접 공유한다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-14",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793622",
+      "has_attachment": false
+    },
+    "mcee_notice:1915480": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1915480",
+      "sequence": "12010",
+      "title": "2026년 제2차 AI 기반 마이크로그리드 구축 사업 수정 공고",
+      "department": "분산에너지과",
+      "author": "김현규",
+      "published_date": "2026-12-14",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1915480&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156793479": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -11755,7 +11803,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-13T18:23:56+00:00",
+  "last_acknowledged_check": "2026-12-14T08:15:10+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
