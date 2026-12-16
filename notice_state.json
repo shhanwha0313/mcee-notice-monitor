@@ -4,8 +4,116 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-16T01:33:51+00:00",
+  "last_acknowledged_at": "2026-12-16T12:52:59+00:00",
   "seen": {
+    "kepco_notice:2870": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2870",
+      "sequence": "1,932",
+      "title": "AI비서 전화 상담 불가 안내",
+      "department": "안내",
+      "author": "한국전력공사",
+      "published_date": "2026-12-16",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2870",
+      "has_attachment": false
+    },
+    "kea_notice:24668": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24668",
+      "sequence": "1125",
+      "title": "2026년 LNG 용량시장 본입찰 사업자설명회 개최",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-12-16",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24668",
+      "has_attachment": true
+    },
+    "korea_policy_news:148978145": {
+      "source_id": "korea_policy_news",
+      "source_name": "정책브리핑 정책뉴스",
+      "notice_id": "148978145",
+      "sequence": "",
+      "title": "석탄발전 60기, 2040년까지 모두 폐지…전력수급 맞춰 단계적 전환",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-16",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978145",
+      "has_attachment": false
+    },
+    "korea_press_release:156794044": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156794044",
+      "sequence": "",
+      "title": "석탄발전 폐지 및 지원 로드맵 발표… 탄소중립과 정의로운 전환의 첫 이정표",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-16",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794044",
+      "has_attachment": false
+    },
+    "korea_press_release:156794017": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156794017",
+      "sequence": "",
+      "title": "댐 안전성 강화한다… 지진 등 복합재난 대비해 예산 81% 증액 투자",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-16",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794017",
+      "has_attachment": false
+    },
+    "korea_press_release:156794016": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156794016",
+      "sequence": "",
+      "title": "우수 생태관광 프로그램 인증제 도입, 전북 고창 등 5개 최초 인증 획득",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-16",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794016",
+      "has_attachment": false
+    },
+    "korea_press_release:156794015": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156794015",
+      "sequence": "",
+      "title": "시범적용 도시침수예보, 2030년까지 6개 광역 지방정부 자치구로 확대",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-16",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794015",
+      "has_attachment": false
+    },
+    "korea_press_release:156794006": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156794006",
+      "sequence": "",
+      "title": "경쟁에서 협력으로, 국내 인버터 7개사·한전, '케이-인버터' 합작법인 첫발",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-16",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794006",
+      "has_attachment": false
+    },
+    "mcee_notice:1916150": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1916150",
+      "sequence": "12013",
+      "title": "발전사업 허가취소 처분 공고",
+      "department": "사무국",
+      "author": "전종형",
+      "published_date": "2026-12-16",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1916150&boardMasterId=39",
+      "has_attachment": true
+    },
     "mcee_notice:1916080": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -11959,7 +12067,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-16T01:33:51+00:00",
+  "last_acknowledged_check": "2026-12-16T12:52:59+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
