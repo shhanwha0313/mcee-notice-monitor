@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-16T12:52:59+00:00",
+  "last_acknowledged_at": "2026-12-16T21:40:56+00:00",
   "seen": {
+    "korea_press_release:156794157": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156794157",
+      "sequence": "",
+      "title": "파도가 밀려오면 모래 속으로 '쏙'… 제주 바닷가서 두더지게 국내 첫 발견",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-17",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794157",
+      "has_attachment": false
+    },
     "kepco_notice:2870": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -12067,7 +12079,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-16T12:52:59+00:00",
+  "last_acknowledged_check": "2026-12-16T21:40:56+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
