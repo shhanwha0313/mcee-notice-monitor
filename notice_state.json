@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-17T04:36:15+00:00",
+  "last_acknowledged_at": "2026-12-17T07:06:17+00:00",
   "seen": {
+    "mcee_notice:1916520": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1916520",
+      "sequence": "12018",
+      "title": "「G20 에너지장관회의 아젠다 발굴 연구」입찰 공고(긴급)",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-12-17",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1916520&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1916500": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1916500",
+      "sequence": "12017",
+      "title": "「제11차 세계물포럼 한국관 설치 및 운영」 입찰 재공고",
+      "department": "운영지원과",
+      "author": "박인호",
+      "published_date": "2026-12-17",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1916500&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156794241": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -12583,7 +12607,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-17T04:36:15+00:00",
+  "last_acknowledged_check": "2026-12-17T07:06:17+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
