@@ -4,8 +4,68 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-17T04:10:48+00:00",
+  "last_acknowledged_at": "2026-12-17T04:36:15+00:00",
   "seen": {
+    "korea_press_release:156794241": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156794241",
+      "sequence": "",
+      "title": "어린이활동공간 환경안전관리 지원 대상은 넓히고 혜택은 키운다… 지원 예산 30% 증액",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-17",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794241",
+      "has_attachment": false
+    },
+    "korea_press_release:156794240": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156794240",
+      "sequence": "",
+      "title": "건설폐기물 재활용 확대… 건설폐기물법 하위법령 개정안 입법예고",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-17",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794240",
+      "has_attachment": false
+    },
+    "korea_press_release:156794239": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156794239",
+      "sequence": "",
+      "title": "탄소중립부터 자연회복·순환경제까지 한중일 환경산업 협력 모색",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-17",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794239",
+      "has_attachment": false
+    },
+    "korea_press_release:156794238": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156794238",
+      "sequence": "",
+      "title": "순환경제를 향한 한국 대표 청년의 목소리, 기후부 장관이 듣는다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-17",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794238",
+      "has_attachment": false
+    },
+    "korea_press_release:156794237": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156794237",
+      "sequence": "",
+      "title": "한중일, 기후위기 극복과 지속가능한 동북아 위해 머리 맞댄다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-17",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794237",
+      "has_attachment": false
+    },
     "knrec_notice:7364": {
       "source_id": "knrec_notice",
       "source_name": "한국에너지공단 재생에너지센터 공지사항",
@@ -12523,7 +12583,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-17T04:10:48+00:00",
+  "last_acknowledged_check": "2026-12-17T04:36:15+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
