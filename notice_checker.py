@@ -849,7 +849,10 @@ def fetch_text(
             data=encoded_data,
             headers={
                 "User-Agent": USER_AGENT,
-                "Accept": "text/html,application/xhtml+xml",
+                "Accept": (
+                    "text/html,application/xhtml+xml,"
+                    "application/xml;q=0.9,*/*;q=0.8"
+                ),
                 "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.7",
                 "Content-Type": "application/x-www-form-urlencoded",
             },
