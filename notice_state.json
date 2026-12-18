@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-18T00:06:15+00:00",
+  "last_acknowledged_at": "2026-12-18T01:06:05+00:00",
   "seen": {
+    "kepco_notice:2871": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2871",
+      "sequence": "1,933",
+      "title": "한국전력공사 강릉지역 송변전 제어동 증축 설계공모 질의회신",
+      "department": "설계공모",
+      "author": "한국전력공사",
+      "published_date": "2026-12-18",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2871",
+      "has_attachment": true
+    },
+    "mcee_notice:1916760": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1916760",
+      "sequence": "12022",
+      "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고",
+      "department": "환경정책 기술담당관",
+      "author": "권예진",
+      "published_date": "2026-12-18",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1916760&boardMasterId=39",
+      "has_attachment": true
+    },
     "mcee_notice:1916380": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -12691,7 +12715,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-18T00:06:15+00:00",
+  "last_acknowledged_check": "2026-12-18T01:06:05+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
