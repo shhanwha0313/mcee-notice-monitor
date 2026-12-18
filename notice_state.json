@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-17T21:36:13+00:00",
+  "last_acknowledged_at": "2026-12-18T00:06:15+00:00",
   "seen": {
+    "mcee_notice:1916380": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1916380",
+      "sequence": "12015",
+      "title": "환경보건 건강영향정보 분야 환경보건센터 지정 공고",
+      "department": "환경보건정책과",
+      "author": "문현진",
+      "published_date": "2026-12-18",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1916380&boardMasterId=39",
+      "has_attachment": false
+    },
+    "mcee_notice:1916370": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1916370",
+      "sequence": "12014",
+      "title": "권역형 환경보건센터 지정(재지정) 공고",
+      "department": "환경보건정책과",
+      "author": "문현진",
+      "published_date": "2026-12-18",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1916370&boardMasterId=39",
+      "has_attachment": false
+    },
     "korea_press_release:156794376": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -12667,7 +12691,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-17T21:36:13+00:00",
+  "last_acknowledged_check": "2026-12-18T00:06:15+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
