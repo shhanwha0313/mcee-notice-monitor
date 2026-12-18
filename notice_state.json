@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-18T01:06:05+00:00",
+  "last_acknowledged_at": "2026-12-18T02:36:14+00:00",
   "seen": {
+    "mcee_notice:1916820": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1916820",
+      "sequence": "12023",
+      "title": "2026년 난방 전기화사업 제3차 대상제품 공고",
+      "department": "열산업혁신과",
+      "author": "양해리",
+      "published_date": "2026-12-18",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1916820&boardMasterId=39",
+      "has_attachment": true
+    },
     "kepco_notice:2871": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -12715,7 +12727,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-18T01:06:05+00:00",
+  "last_acknowledged_check": "2026-12-18T02:36:14+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
