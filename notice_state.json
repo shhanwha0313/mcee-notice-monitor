@@ -4,8 +4,56 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-18T06:06:15+00:00",
+  "last_acknowledged_at": "2026-12-20T15:06:15+00:00",
   "seen": {
+    "korea_press_release:156794587": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156794587",
+      "sequence": "",
+      "title": "국립생물자원관, 국회와 함께 독도 생물다양성 보전과 미래 논의",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-20",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794587",
+      "has_attachment": false
+    },
+    "korea_press_release:156794586": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156794586",
+      "sequence": "",
+      "title": "찍고 보고 머무는 국립공원 여권 여행 즐겨요",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-20",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794586",
+      "has_attachment": false
+    },
+    "korea_press_release:156794585": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156794585",
+      "sequence": "",
+      "title": "자연과 사람이 어우러지는 생태여행, 경남 고성과 전북 부안 생태관광지역 신규 지정",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-20",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794585",
+      "has_attachment": false
+    },
+    "korea_press_release:156794584": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156794584",
+      "sequence": "",
+      "title": "규제 넘어 지원으로 냉매 전환 문턱 낮춘다… 친환경 냉매사용기기 교체 지원사업 본격 추진",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-20",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794584",
+      "has_attachment": false
+    },
     "korea_fact_check:148978318": {
       "source_id": "korea_fact_check",
       "source_name": "정책브리핑 사실은 이렇습니다",
@@ -12751,7 +12799,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-18T06:06:15+00:00",
+  "last_acknowledged_check": "2026-12-20T15:06:15+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
