@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-20T21:36:13+00:00",
+  "last_acknowledged_at": "2026-12-20T23:36:10+00:00",
   "seen": {
+    "kepco_notice:2872": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2872",
+      "sequence": "1,933",
+      "title": "2027년 1분기 연료비조정단가 산정내역",
+      "department": "알림",
+      "author": "한국전력공사",
+      "published_date": "2026-12-18",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2872",
+      "has_attachment": true
+    },
     "korea_press_release:156794617": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -12811,7 +12823,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-20T21:36:13+00:00",
+  "last_acknowledged_check": "2026-12-20T23:36:10+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
