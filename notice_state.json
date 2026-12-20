@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-20T15:06:15+00:00",
+  "last_acknowledged_at": "2026-12-20T21:36:13+00:00",
   "seen": {
+    "korea_press_release:156794617": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156794617",
+      "sequence": "",
+      "title": "버려지는 플라스틱을 고품질 원료로… 순환경제 규제특례 참여기업 모집",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-21",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794617",
+      "has_attachment": false
+    },
     "korea_press_release:156794587": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -12799,7 +12811,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-20T15:06:15+00:00",
+  "last_acknowledged_check": "2026-12-20T21:36:13+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
