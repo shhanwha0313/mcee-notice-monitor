@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-21T00:06:14+00:00",
+  "last_acknowledged_at": "2026-12-21T00:36:19+00:00",
   "seen": {
+    "korea_press_release:156794631": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156794631",
+      "sequence": "",
+      "title": "2026년 하반기 육상풍력 경쟁입찰 공고",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-21",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794631",
+      "has_attachment": false
+    },
+    "mcee_notice:1917100": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1917100",
+      "sequence": "12024",
+      "title": "2027년 친환경 냉매사용기기 교체 지원사업 공고",
+      "department": "대기환경정책과",
+      "author": "김수정",
+      "published_date": "2026-12-21",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1917100&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156794626": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -12847,7 +12871,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-21T00:06:14+00:00",
+  "last_acknowledged_check": "2026-12-21T00:36:19+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
