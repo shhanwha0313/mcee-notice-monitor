@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-21T00:36:19+00:00",
+  "last_acknowledged_at": "2026-12-21T01:59:43+00:00",
   "seen": {
+    "kpx_notice:78731": {
+      "source_id": "kpx_notice",
+      "source_name": "전력거래소 공지사항",
+      "notice_id": "78731",
+      "sequence": "566",
+      "title": "LNG 용량시장 정규사업 사업자설명회 개최",
+      "department": "선도시장팀",
+      "author": "선도시장팀",
+      "published_date": "2026-12-21",
+      "url": "https://www.kpx.or.kr/board.es?mid=a11201000000&bid=0042&act=view&list_no=78731&tag=&nPage=1",
+      "has_attachment": false
+    },
+    "mcee_notice:1917150": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1917150",
+      "sequence": "12025",
+      "title": "순환경제 기획형 규제샌드박스 사업자 모집 공고",
+      "department": "자원순환정책과",
+      "author": "이만성",
+      "published_date": "2026-12-21",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1917150&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156794631": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -12871,7 +12895,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-21T00:36:19+00:00",
+  "last_acknowledged_check": "2026-12-21T01:59:43+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
