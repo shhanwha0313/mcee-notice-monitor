@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-22T08:36:15+00:00",
+  "last_acknowledged_at": "2026-12-22T09:06:09+00:00",
   "seen": {
+    "korea_fact_check:148978531": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148978531",
+      "sequence": "",
+      "title": "(설명) 정부는 해상풍력 '35년 25GW 보급목표 달성을 차질없이 추진해 나가고 있음",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-22",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978531",
+      "has_attachment": false
+    },
+    "mcee_notice:1917650": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1917650",
+      "sequence": "12027",
+      "title": "신기술인증(제657호) 평가결과",
+      "department": "환경정책 기술담당관",
+      "author": "이상범",
+      "published_date": "2026-12-22",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1917650&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156795021": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -13075,7 +13099,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-22T08:36:15+00:00",
+  "last_acknowledged_check": "2026-12-22T09:06:09+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
