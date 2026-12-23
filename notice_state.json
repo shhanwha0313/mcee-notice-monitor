@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-23T07:06:16+00:00",
+  "last_acknowledged_at": "2026-12-23T07:36:13+00:00",
   "seen": {
+    "mcee_notice:1918040": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1918040",
+      "sequence": "12030",
+      "title": "2026년 AI 기반 분산에너지 특화지역 지원 사업 3차 공고",
+      "department": "분산에너지과",
+      "author": "김현규",
+      "published_date": "2026-12-23",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1918040&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_fact_check:148978632": {
       "source_id": "korea_fact_check",
       "source_name": "정책브리핑 사실은 이렇습니다",
@@ -13219,7 +13231,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-23T07:06:16+00:00",
+  "last_acknowledged_check": "2026-12-23T07:36:13+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
