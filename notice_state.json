@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-23T07:36:13+00:00",
+  "last_acknowledged_at": "2026-12-23T09:06:13+00:00",
   "seen": {
+    "kea_notice:24669": {
+      "source_id": "kea_notice",
+      "source_name": "한국에너지공단 공지사항",
+      "notice_id": "24669",
+      "sequence": "1126",
+      "title": "2026년 AI 기반 분산에너지 특화지역 지원 사업 3차 공고",
+      "department": "",
+      "author": "한국에너지공단",
+      "published_date": "2026-12-23",
+      "url": "https://www.energy.or.kr/front/board/View2.do?boardMngNo=2&boardNo=24669",
+      "has_attachment": true
+    },
     "mcee_notice:1918040": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -13231,7 +13243,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-23T07:36:13+00:00",
+  "last_acknowledged_check": "2026-12-23T09:06:13+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
