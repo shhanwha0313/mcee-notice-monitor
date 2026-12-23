@@ -4,8 +4,44 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-23T06:41:08+00:00",
+  "last_acknowledged_at": "2026-12-23T07:06:16+00:00",
   "seen": {
+    "korea_fact_check:148978632": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148978632",
+      "sequence": "",
+      "title": "(설명) 데이터센터 전기사용신청 철회 증가를 전력난·주민 반대 때문으로 단정하기는 어렵습니다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-23",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978632",
+      "has_attachment": false
+    },
+    "korea_press_release:156795189": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156795189",
+      "sequence": "",
+      "title": "북한 평산 우라늄공장 폐수 우려 관련, '26년 4분기 정기모니터링 결과 '이상 없음' 확인",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-23",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795189",
+      "has_attachment": false
+    },
+    "mcee_notice:1917990": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1917990",
+      "sequence": "12029",
+      "title": "「운행자동차 배출가스저감장치ㆍ저공해엔진 인증방법 및 절차 등에 관한 규정」(기후에너지환경부고시 제2026-318호, 2026.12.18) 일부개정 알림",
+      "department": "교통환경과",
+      "author": "박상우",
+      "published_date": "2026-12-23",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1917990&boardMasterId=39",
+      "has_attachment": true
+    },
     "kepco_notice:2879": {
       "source_id": "kepco_notice",
       "source_name": "한국전력 공지사항",
@@ -13183,7 +13219,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-23T06:41:08+00:00",
+  "last_acknowledged_check": "2026-12-23T07:06:16+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
