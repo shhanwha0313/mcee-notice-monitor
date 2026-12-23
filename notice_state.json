@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-23T03:36:20+00:00",
+  "last_acknowledged_at": "2026-12-23T04:06:18+00:00",
   "seen": {
+    "mcee_notice:1917870": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1917870",
+      "sequence": "12028",
+      "title": "「정부승인차액계약운영기준」(기후에너지환경부고시 제2026-340호, 2026.12.23.) 일부개정 알림",
+      "department": "전력시장제도기획단",
+      "author": "박성희",
+      "published_date": "2026-12-23",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1917870&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156795132": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -13159,7 +13171,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-23T03:36:20+00:00",
+  "last_acknowledged_check": "2026-12-23T04:06:18+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
