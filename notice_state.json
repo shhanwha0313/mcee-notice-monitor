@@ -4,8 +4,116 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-23T21:37:45+00:00",
+  "last_acknowledged_at": "2026-12-24T01:06:18+00:00",
   "seen": {
+    "mcee_notice:1917970": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1917970",
+      "sequence": "12037",
+      "title": "에너지기술개발사업 기술사업화 평가관리지침 일부개정예규안 행정예고",
+      "department": "기후에너지 기술과",
+      "author": "이명주",
+      "published_date": "2026-12-24",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1917970&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1917960": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1917960",
+      "sequence": "12036",
+      "title": "에너지기술개발사업 에너지공기업 수요연계형 기술개발사업 평가관리지침 일부개정예규안 행정예고",
+      "department": "기후에너지 기술과",
+      "author": "이명주",
+      "published_date": "2026-12-24",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1917960&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1917950": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1917950",
+      "sequence": "12035",
+      "title": "에너지기술개발사업 국제기술협력 평가관리지침 일부개정예규안 행정예고",
+      "department": "기후에너지 기술과",
+      "author": "이명주",
+      "published_date": "2026-12-24",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1917950&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1917940": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1917940",
+      "sequence": "12034",
+      "title": "에너지기술개발사업 실증연구 평가관리지침 일부개정예규안 행정예고",
+      "department": "기후에너지 기술과",
+      "author": "이명주",
+      "published_date": "2026-12-24",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1917940&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1917930": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1917930",
+      "sequence": "12033",
+      "title": "에너지기술개발사업 기반조성 평가관리지침 일부개정예규안 행정예고",
+      "department": "기후에너지 기술과",
+      "author": "이명주",
+      "published_date": "2026-12-24",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1917930&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1917920": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1917920",
+      "sequence": "12032",
+      "title": "에너지기술개발사업 기술개발 평가관리지침 일부개정예규안 행정예고",
+      "department": "기후에너지 기술과",
+      "author": "이명주",
+      "published_date": "2026-12-24",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1917920&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1917910": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1917910",
+      "sequence": "12031",
+      "title": "기술료 징수 및 관리에 관한 통합요령 일부개정고시안 행정예고",
+      "department": "기후에너지 기술과",
+      "author": "이명주",
+      "published_date": "2026-12-24",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1917910&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1917900": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1917900",
+      "sequence": "12030",
+      "title": "에너지기술개발장비 관리요령 일부개정고시안 행정예고",
+      "department": "기후에너지 기술과",
+      "author": "이명주",
+      "published_date": "2026-12-24",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1917900&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1917890": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1917890",
+      "sequence": "12029",
+      "title": "에너지기술개발사업 공통 운영요령 일부개정고시안 행정예고",
+      "department": "기후에너지 기술과",
+      "author": "이명주",
+      "published_date": "2026-12-24",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1917890&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156795292": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -13255,7 +13363,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-23T21:37:45+00:00",
+  "last_acknowledged_check": "2026-12-24T01:06:18+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
