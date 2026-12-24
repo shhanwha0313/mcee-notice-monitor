@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-24T01:06:18+00:00",
+  "last_acknowledged_at": "2026-12-24T04:36:14+00:00",
   "seen": {
+    "korea_fact_check:148978726": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148978726",
+      "sequence": "",
+      "title": "(설명) 전기요금은 단계적으로 현실화할 계획, 구체적인 내용은 정해진 바 없음",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-23",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978726",
+      "has_attachment": false
+    },
     "mcee_notice:1917970": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -13363,7 +13375,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-24T01:06:18+00:00",
+  "last_acknowledged_check": "2026-12-24T04:36:14+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
