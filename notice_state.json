@@ -4,8 +4,56 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-24T06:06:23+00:00",
+  "last_acknowledged_at": "2026-12-27T15:06:14+00:00",
   "seen": {
+    "korea_press_release:156795425": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156795425",
+      "sequence": "",
+      "title": "화장품·음료병 포장, 설계 단계부터 환경 부담 줄인다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-27",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795425",
+      "has_attachment": false
+    },
+    "korea_press_release:156795424": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156795424",
+      "sequence": "",
+      "title": "고효율에너지 기자재 품목 확대… 기기부문 고효율화로 에너지 절감 유도",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-27",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795424",
+      "has_attachment": false
+    },
+    "korea_press_release:156795423": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156795423",
+      "sequence": "",
+      "title": "70억 원 규모로 '2027년 케이-녹색기술 해외 현지실증' 신규 모집",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-27",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795423",
+      "has_attachment": false
+    },
+    "korea_press_release:156795422": {
+      "source_id": "korea_press_release",
+      "source_name": "정책브리핑 보도자료",
+      "notice_id": "156795422",
+      "sequence": "",
+      "title": "내년(2027년)부터 종이팩 분리배출 시행, 국민 불편 줄이고 재활용은 늘린다",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-27",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795422",
+      "has_attachment": false
+    },
     "mcee_notice:1918180": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -13387,7 +13435,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-24T06:06:23+00:00",
+  "last_acknowledged_check": "2026-12-27T15:06:14+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
