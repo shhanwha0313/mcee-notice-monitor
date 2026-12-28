@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-28T00:36:23+00:00",
+  "last_acknowledged_at": "2026-12-28T02:06:07+00:00",
   "seen": {
+    "mcee_notice:1918340": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1918340",
+      "sequence": "12042",
+      "title": "2026년 환경형 예비사회적기업 지정 공고",
+      "department": "녹색전환정책과",
+      "author": "민지혜",
+      "published_date": "2026-12-28",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1918340&boardMasterId=39",
+      "has_attachment": true
+    },
     "kpx_notice:78757": {
       "source_id": "kpx_notice",
       "source_name": "전력거래소 공지사항",
@@ -13459,7 +13471,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-28T00:36:23+00:00",
+  "last_acknowledged_check": "2026-12-28T02:06:07+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
