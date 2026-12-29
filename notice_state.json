@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-29T06:06:16+00:00",
+  "last_acknowledged_at": "2026-12-29T08:06:13+00:00",
   "seen": {
+    "mcee_notice:1918930": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1918930",
+      "sequence": "12049",
+      "title": "「 RISE ASIA 연계 국내협력 플랫폼 구축 방안 연구」입찰 공고",
+      "department": "운영지원과",
+      "author": "윤신영",
+      "published_date": "2026-12-29",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1918930&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1918900": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1918900",
+      "sequence": "12048",
+      "title": "저감장치 등 인증시험대행기관 지정 공고",
+      "department": "교통환경과",
+      "author": "박상우",
+      "published_date": "2026-12-29",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1918900&boardMasterId=39",
+      "has_attachment": false
+    },
     "korea_press_release:156795813": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -13735,7 +13759,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-29T06:06:16+00:00",
+  "last_acknowledged_check": "2026-12-29T08:06:13+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
