@@ -4,8 +4,56 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-28T21:36:38+00:00",
+  "last_acknowledged_at": "2026-12-29T01:41:00+00:00",
   "seen": {
+    "kepco_notice:2886": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2886",
+      "sequence": "1,936",
+      "title": "2026년 하반기 건설공사 자체 표준시장단가 지수",
+      "department": "단가",
+      "author": "한국전력공사",
+      "published_date": "2026-12-29",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2886",
+      "has_attachment": true
+    },
+    "kepco_notice:2885": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2885",
+      "sequence": "1,935",
+      "title": "2026년 하반기 전기공사 자체 표준시장단가 지수",
+      "department": "단가",
+      "author": "한국전력공사",
+      "published_date": "2026-12-29",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2885",
+      "has_attachment": true
+    },
+    "kepco_notice:2884": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2884",
+      "sequence": "1,934",
+      "title": "2026년 하반기 건설공사 자체 표준시장단가",
+      "department": "단가",
+      "author": "한국전력공사",
+      "published_date": "2026-12-29",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2884",
+      "has_attachment": true
+    },
+    "kepco_notice:2883": {
+      "source_id": "kepco_notice",
+      "source_name": "한국전력 공지사항",
+      "notice_id": "2883",
+      "sequence": "1,933",
+      "title": "2026년 하반기 전기공사 자체 표준시장단가",
+      "department": "단가",
+      "author": "한국전력공사",
+      "published_date": "2026-12-29",
+      "url": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2883",
+      "has_attachment": true
+    },
     "korea_press_release:156795685": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -13591,7 +13639,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-28T21:36:38+00:00",
+  "last_acknowledged_check": "2026-12-29T01:41:00+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
