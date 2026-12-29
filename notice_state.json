@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-29T03:36:17+00:00",
+  "last_acknowledged_at": "2026-12-29T04:06:22+00:00",
   "seen": {
+    "knrec_notice:7403": {
+      "source_id": "knrec_notice",
+      "source_name": "한국에너지공단 재생에너지센터 공지사항",
+      "notice_id": "7403",
+      "sequence": "공지",
+      "title": "재생에너지 금융지원사업 2027년 1/4분기 대출금리 공지",
+      "department": "재생지원사업처",
+      "author": "한국에너지공단 재생에너지센터",
+      "published_date": "2026-12-29",
+      "url": "https://www.knrec.or.kr/biz/pds/notice/view.do?no=7403",
+      "has_attachment": false
+    },
     "korea_press_release:156795755": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -13699,7 +13711,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-29T03:36:17+00:00",
+  "last_acknowledged_check": "2026-12-29T04:06:22+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
