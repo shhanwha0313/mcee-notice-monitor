@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-30T06:36:18+00:00",
+  "last_acknowledged_at": "2026-12-30T08:36:25+00:00",
   "seen": {
+    "korea_fact_check:148979051": {
+      "source_id": "korea_fact_check",
+      "source_name": "정책브리핑 사실은 이렇습니다",
+      "notice_id": "148979051",
+      "sequence": "",
+      "title": "(설명) 정부는 국내 전기차 산업생태계의 경쟁력을 높이는 방향으로 제도를 운영하고 있음",
+      "department": "기후에너지환경부",
+      "author": "정책브리핑",
+      "published_date": "2026-12-30",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148979051",
+      "has_attachment": false
+    },
     "mcee_notice:1919240": {
       "source_id": "mcee_notice",
       "source_name": "기후에너지환경부 공지·공고",
@@ -13903,7 +13915,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-30T06:36:18+00:00",
+  "last_acknowledged_check": "2026-12-30T08:36:25+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
