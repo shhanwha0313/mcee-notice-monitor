@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-30T08:36:25+00:00",
+  "last_acknowledged_at": "2026-12-30T15:06:12+00:00",
   "seen": {
+    "mcee_notice:1918500": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1918500",
+      "sequence": "12045",
+      "title": "(기후부고시2026-350호) 재생에너지 공급의무화제도 및 연료 혼합의무화제도 관리운영지침",
+      "department": "재생에너지 정책과",
+      "author": "원중필",
+      "published_date": "2026-12-31",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1918500&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_fact_check:148979051": {
       "source_id": "korea_fact_check",
       "source_name": "정책브리핑 사실은 이렇습니다",
@@ -13915,7 +13927,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-30T08:36:25+00:00",
+  "last_acknowledged_check": "2026-12-30T15:06:12+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
