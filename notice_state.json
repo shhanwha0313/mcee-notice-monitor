@@ -4,8 +4,32 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-30T06:06:17+00:00",
+  "last_acknowledged_at": "2026-12-30T06:36:18+00:00",
   "seen": {
+    "mcee_notice:1919240": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1919240",
+      "sequence": "12055",
+      "title": "집단에너지사업 허가신청사항 알림(용인 플랫폼시티, 언남기업형임대주택)",
+      "department": "열산업혁신과",
+      "author": "이한솔",
+      "published_date": "2026-12-30",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1919240&boardMasterId=39",
+      "has_attachment": true
+    },
+    "mcee_notice:1919230": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1919230",
+      "sequence": "12054",
+      "title": "(과학기술정보통신부 고시 제2026-86호 및 기후에너지환경부 고시 제2026-338호) 이산화탄소 활용 기술 및 제품 인증에 관한 고시 제정",
+      "department": "대기환경정책과",
+      "author": "황유민",
+      "published_date": "2026-12-30",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1919230&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156796053": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -13879,7 +13903,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-30T06:06:17+00:00",
+  "last_acknowledged_check": "2026-12-30T06:36:18+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
