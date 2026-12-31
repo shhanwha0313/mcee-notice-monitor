@@ -4,8 +4,20 @@
   "source_name": "기후에너지환경부 통합 모니터링",
   "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
   "initialized_at": "2026-08-18T14:55:30+09:00",
-  "last_acknowledged_at": "2026-12-30T22:06:18+00:00",
+  "last_acknowledged_at": "2026-12-31T00:06:19+00:00",
   "seen": {
+    "mcee_notice:1916390": {
+      "source_id": "mcee_notice",
+      "source_name": "기후에너지환경부 공지·공고",
+      "notice_id": "1916390",
+      "sequence": "12016",
+      "title": "2026년 제2차 물산업 우수제품등 지정 공고",
+      "department": "물산업협력과",
+      "author": "오경아",
+      "published_date": "2026-12-31",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1916390&boardMasterId=39",
+      "has_attachment": true
+    },
     "korea_press_release:156796151": {
       "source_id": "korea_press_release",
       "source_name": "정책브리핑 보도자료",
@@ -13939,7 +13951,7 @@
       "has_attachment": false
     }
   },
-  "last_acknowledged_check": "2026-12-30T22:06:18+00:00",
+  "last_acknowledged_check": "2026-12-31T00:06:19+00:00",
   "initialized_source_ids": [
     "kea_notice",
     "kepco_notice",
